@@ -1,0 +1,174 @@
+#!/bin/bash
+# hopper-watch.sh — Watches hopper/ for new PDFs and processes them one at a time.
+# Each PDF gets its own claude session. Serialized: file 2 waits for file 1 to finish.
+# Handles rate limits by backing off, and moves truly stuck files to manual-review/.
+
+set -euo pipefail
+
+# launchd has a minimal PATH — bring in homebrew, node, etc.
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
+BASEDIR="/Users/jrs/OBSIDIAN/basb/BASB/brainstorm/urogyn"
+HOPPER="$BASEDIR/hopper"
+MANUAL_REVIEW="$BASEDIR/manual-review"
+LOCKDIR="$BASEDIR/scripts/.hopper-watch.lock"
+LOGFILE="$BASEDIR/outputs/ingest.log"
+CLAUDE="/usr/local/bin/claude"
+FSWATCH="/opt/homebrew/bin/fswatch"
+
+# Rate limit backoff: start at 10 min, max 2 hours
+BACKOFF_FILE="$BASEDIR/scripts/.backoff_seconds"
+BACKOFF_MIN=600
+BACKOFF_MAX=7200
+
+log() {
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] $1" >> "$LOGFILE"
+}
+
+get_backoff() {
+    if [ -f "$BACKOFF_FILE" ]; then
+        cat "$BACKOFF_FILE"
+    else
+        echo "$BACKOFF_MIN"
+    fi
+}
+
+set_backoff() {
+    echo "$1" > "$BACKOFF_FILE"
+}
+
+reset_backoff() {
+    rm -f "$BACKOFF_FILE"
+}
+
+# PID file inside lock dir lets us detect stale locks
+acquire_lock() {
+    if mkdir "$LOCKDIR" 2>/dev/null; then
+        echo $$ > "$LOCKDIR/pid"
+        return 0
+    fi
+    if [ -f "$LOCKDIR/pid" ]; then
+        OLD_PID=$(cat "$LOCKDIR/pid" 2>/dev/null)
+        if [ -n "$OLD_PID" ] && ! kill -0 "$OLD_PID" 2>/dev/null; then
+            log "Clearing stale lock from PID $OLD_PID"
+            rm -rf "$LOCKDIR"
+            mkdir "$LOCKDIR" 2>/dev/null && echo $$ > "$LOCKDIR/pid" && return 0
+        fi
+    fi
+    return 1
+}
+
+release_lock() {
+    rm -rf "$LOCKDIR" 2>/dev/null
+}
+
+cleanup() {
+    release_lock
+    log "hopper-watch stopped."
+}
+trap cleanup EXIT INT TERM
+
+# Drain the hopper: process all PDFs one at a time, one session per file
+drain_hopper() {
+    if ! acquire_lock; then
+        log "Another drain is already running. Skipping."
+        return
+    fi
+
+    local consecutive_failures=0
+
+    while true; do
+        # Find the next PDF recursively
+        NEXT_PDF=$(find "$HOPPER" -name "*.pdf" -type f 2>/dev/null | sort | head -1)
+
+        if [ -z "$NEXT_PDF" ]; then
+            log "Hopper empty. Done."
+            reset_backoff
+            break
+        fi
+
+        FILENAME=$(basename "$NEXT_PDF")
+        REL_PATH="${NEXT_PDF#$BASEDIR/}"
+        log "Processing: $FILENAME ($REL_PATH)"
+
+        PROMPT="Run /ingest on this specific PDF: $REL_PATH — Follow the ingest skill workflow. The PDF is at $REL_PATH. After ingest succeeds, run /compile to incrementally update the wiki."
+
+        # Capture claude output to check for rate limiting
+        cd "$BASEDIR"
+        CLAUDE_OUTPUT=$($CLAUDE -p "$PROMPT" --allowedTools "Read,Write,Edit,Bash,Glob,Grep" 2>&1) || true
+        EXIT_CODE=$?
+
+        # Append output to log
+        echo "$CLAUDE_OUTPUT" >> "$LOGFILE"
+
+        # Check for rate limit signals in output or exit code
+        if echo "$CLAUDE_OUTPUT" | grep -qi "rate.limit\|too many requests\|usage limit\|token limit\|try again later\|capacity\|overloaded"; then
+            WAIT=$(get_backoff)
+            WAIT_MIN=$((WAIT / 60))
+            log "RATE LIMITED. Backing off for ${WAIT_MIN} minutes."
+
+            # Double the backoff for next time, up to max
+            NEXT_BACKOFF=$((WAIT * 2))
+            if [ "$NEXT_BACKOFF" -gt "$BACKOFF_MAX" ]; then
+                NEXT_BACKOFF=$BACKOFF_MAX
+            fi
+            set_backoff "$NEXT_BACKOFF"
+
+            # File stays in hopper — will retry after backoff
+            release_lock
+            sleep "$WAIT"
+
+            # Try again after backoff
+            drain_hopper
+            return
+        fi
+
+        if [ "$EXIT_CODE" -eq 0 ]; then
+            log "Completed: $FILENAME"
+            consecutive_failures=0
+            reset_backoff
+        else
+            log "ERROR processing: $FILENAME (exit code $EXIT_CODE)"
+            consecutive_failures=$((consecutive_failures + 1))
+
+            # 3 consecutive failures might indicate a broader issue (rate limit not caught above)
+            if [ "$consecutive_failures" -ge 3 ]; then
+                WAIT=$(get_backoff)
+                WAIT_MIN=$((WAIT / 60))
+                log "3 consecutive failures. Possible rate limit. Backing off for ${WAIT_MIN} minutes."
+                set_backoff $((WAIT * 2 > BACKOFF_MAX ? BACKOFF_MAX : WAIT * 2))
+                release_lock
+                sleep "$WAIT"
+                drain_hopper
+                return
+            fi
+        fi
+
+        # Safety: if the file is STILL in hopper after claude exited successfully,
+        # move it out to prevent infinite loops
+        if [ -f "$NEXT_PDF" ]; then
+            mkdir -p "$MANUAL_REVIEW"
+            mv "$NEXT_PDF" "$MANUAL_REVIEW/$FILENAME"
+            log "STUCK: $FILENAME still in hopper after claude exited. Moved to manual-review/."
+        fi
+
+        # Clean up empty subdirectories in hopper
+        find "$HOPPER" -mindepth 1 -type d -empty -delete 2>/dev/null
+
+        # Brief pause between sessions
+        sleep 5
+    done
+
+    release_lock
+}
+
+log "hopper-watch started. Monitoring $HOPPER"
+
+# Initial drain on startup (catch anything already in the hopper)
+drain_hopper
+
+# Watch for new files recursively, drain on each event
+$FSWATCH -r --event Created --event MovedTo "$HOPPER" | while read -r event; do
+    log "Change detected: $event"
+    drain_hopper
+done

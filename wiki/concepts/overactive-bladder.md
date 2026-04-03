@@ -1,0 +1,122 @@
+---
+title: "Overactive Bladder"
+aliases: ["OAB", "urgency urinary incontinence", "UUI"]
+category: "conditions"
+related: ["[[Antimuscarinic Medications]]", "[[Beta-3 Adrenergic Agonists]]", "[[Sacral Neuromodulation]]", "[[Percutaneous Tibial Nerve Stimulation]]", "[[Pelvic Floor Muscle Training]]", "[[Patient-Reported Outcomes in Urogynecology]]", "[[Female Bladder Pain Syndrome]]", "[[Anticholinergic Burden and Cognitive Impairment]]", "[[Blood-Brain Barrier and OAB Pharmacology]]", "[[Polypharmacy in Older Women]]", "[[OnabotulinumtoxinA for OAB]]", "[[Weight Loss and Urinary Incontinence]]"]
+sources: ["[[sanses-2023]]", "[[khullar-2025]]", "[[kaufman-2025]]", "[[dengler-2023]]", "[[augs-2021]]", "[[yazdany-2020]]", "[[burgio-2007b]]", "[[brubaker-2008b]]", "[[peters-2009]]"]
+last_updated: 2026-04-03
+---
+
+# Overactive Bladder
+
+## Overview
+Overactive bladder (OAB) is a common syndrome affecting more than 34 million Americans, with prevalence of 16.9% among women that increases with age to more than 30% in those ≥65 years. Symptoms include sudden and frequent urge to urinate, unintentional urinary loss (urgency urinary incontinence [UUI]), and nocturia. OAB is associated with multiple medical comorbidities, decreased quality of life, and projected costs of approximately $82.6 billion in 2020.
+
+## Evidence
+
+### From [[sanses-2023]]
+- OAB in older adults is associated with frailty, multimorbidity, and functional, physical, and cognitive impairments
+- The 2021 AUGS/PFD Research Foundation State-of-the-Science (SOS) Conference produced a 5-initiative action plan: (1) new treatment paradigm, (2) research gaps and priorities, (3) health equity and diversity, (4) foster community and decrease stigma, (5) partnerships with health care professionals, industry, and government
+- Current AUA/SUFU guidelines use a linear escalating treatment algorithm: lifestyle interventions → BT/PFMT → pharmacology (antimuscarinics, β-3 agonists) → advanced therapies (onabotulinumtoxin A, SNS, PTNS), but insurers enforce this rigidly, requiring failed antimuscarinic medication before covering advanced therapies
+- The SOS Conference proposed shifting to an individualized, patient-centered treatment model with shared decision making centered on patient and care partner treatment goals (Figure 2 in source)
+- Patient education, [[Pelvic Floor Muscle Training|behavioral therapy and PFMT]] are foundational and should be continued throughout treatment; other treatments are individualized based on shared decision making
+- OAB pathophysiology is multifactorial with changes in and beyond the bladder; central barriers include incomplete understanding of "idiopathic" OAB pathophysiology, inability to identify OAB phenotypes, and lack of data to tailor interventions to phenotype
+- Cognition, gait, and balance deficits in older women are associated with OAB and UUI — no RCT to date comparing holistic PFMT approaches combining strength and mobility exercises in older women
+- Emerging therapeutic targets include PIEZO mechanotransduction channels, ADRB3 gene polymorphisms, purine nucleoside phosphorylase enzyme inhibitors, and neuroimaging biomarkers
+- Up to 75% of women with UI never seek care; medical education offers little to no training on UI; national performance measure for UI screening remained unchanged at 59% from 2013–2017
+- Stigma associated with UI rated higher than depression or cancer diagnosis
+- OAB and UI are not prioritized by decision makers because costs are estimated from billing databases that are grossly inadequate for stigmatized and underreported conditions
+- Racial and ethnic disparities exist in OAB prevalence, care-seeking, and treatment; broad classifications and underrepresentation in research limit understanding
+
+### From [[khullar-2025]]
+- OAB is a key differential diagnosis for [[Female Bladder Pain Syndrome|FBPS]]: OAB is urinary urgency usually accompanied by frequency and nocturia, with or without urgency urinary incontinence, in the absence of UTI or other obvious pathology — pain is not a defining feature
+- Voiding diary characteristics help distinguish: FBPS patients have a relatively constant voiding pattern with shorter intervals, smaller voided volumes, and smaller maximal bladder capacities compared to OAB patients
+- About 15% of BPS patients have detrusor overactivity on urodynamics, making it challenging to use NIDDK urodynamic criteria to distinguish FBPS from OAB
+
+## Clinical Practice
+Current guidelines (AUA/SUFU 2012, updated 2019) recommend a stepwise approach, but the 2021 AUGS SOS Conference advocates for individualized treatment selection. Key guidance includes: avoid long-term oxybutynin; use [[Antimuscarinic Medications|antimuscarinics]] with reduced blood-brain barrier penetration (trospium, darifenacin); prescribe [[Beta-3 Adrenergic Agonists]] in preference to antimuscarinics when cost allows; consider [[Percutaneous Tibial Nerve Stimulation|PTNS]] early due to minimal invasiveness; use multimodal multidisciplinary approaches; and emphasize patient/care partner treatment goals.
+
+## Open Questions
+- Can an OAB treatment approach tailored to a specific phenotype be developed based on clinical, demographic, physical/environmental, and social determinants?
+- What are the shared risk factors between OAB and cognitive/mobility impairment, and how do they respond to treatments?
+- What is the true comprehensive economic burden of OAB (most estimates derived from 1998–2008)?
+- How to activate patients to seek care for a condition they are hesitant to acknowledge?
+- Whether focusing education efforts on OAB screening, comorbidity evaluation, or treatment options has the most impact in primary care
+
+### From [[kaufman-2025]]
+- Urinary symptoms of [[Genitourinary Syndrome of Menopause|GSM]] (urgency, frequency, nocturia, dysuria) overlap significantly with OAB, making identification and treatment complex
+- The AUA/SUFU Guideline on Diagnosis and Treatment of Idiopathic OAB directs clinicians to assess for signs of GSM on physical exam during OAB workup and recommends local low-dose [[Vaginal Estrogen|vaginal estrogen]]
+- In GSM patients with comorbid OAB, clinicians may offer local low-dose vaginal estrogen to improve genitourinary symptoms *(Expert Opinion)*
+- Tseng et al.: significant improvement (p<0.001) in daytime urinary frequency, UDI-6, and IIQ-7 scores with tolterodine plus estrogen vs tolterodine alone over 11 months; no difference in urgency incontinence episodes
+- Nelken et al.: improvement at 12 weeks with vaginal estradiol ring and oral oxybutynin, with no significant difference between groups
+- A singular limitation of the GSM guideline is the lack of high-level data on GSM treatment for commonly coexistent OAB symptoms
+
+### From [[dengler-2023]]
+- OAB affects approximately 17% of women and increases to 30% in those ≥65 years; defined as "urinary urgency, usually accompanied by frequency and nocturia, with or without urgency incontinence, in the absence of UTI or other obvious pathology"
+- OAB is associated with depression, anxiety, falls, increased utilization of health care, and incontinence product needs; impact may be more pronounced in older persons with concurrent functional impairments and increased risk of cognitive decline
+- Lower urinary tract symptoms including UI and OAB have been associated with dementia in administrative database studies; lower performance in executive control and division of attention demonstrated in cross-sectional studies of community dwelling adults with OAB and UUI
+- Shared modifiable dementia risk factors (hypertension, obesity, physical inactivity, social isolation, depression) are also associated with incontinence and OAB — clinicians treating OAB symptoms may have an opportunity for dementia risk reduction
+- Neuroimaging biomarkers: women with UUI show hyperactivation of right insular cortex, supplemental motor area/anterior cingulate cortex, and medial prefrontal cortex; hippocampal atrophy and white matter hyperintensities associated with nonneurogenic UUI
+- No neuroimaging studies exist in women with cognitive impairment or dementia reporting OAB symptoms — a major evidence gap
+- OAB treatment efficacy in cognitively impaired individuals is limited; this population is systematically excluded from clinical trials
+- Current AUA/SUFU guidelines recommend "caution in prescribing antimuscarinics or β3-adrenoreceptor agonists in the frail OAB patient" due to lack of data, possible reduced efficacy, and greater ADE risk
+- SOS panel suggests screening tools for older OAB patients: Edmonton Frail Scale, Montreal Cognitive Assessment (MoCA), Mini-Cog, "Timed Up and Go" test
+- Emerging targets: purine metabolome ([[Purine Metabolome and PNPase|PNPase inhibition]]), [[Mechanotransduction Channels in the LUT|mechanotransduction channels]] (PIEZO, TRP, K2P), [[Gene Therapy for OAB|gene therapy]] (URO-902/hMaxi-K)
+- LURN network deep phenotyping initiative examining multi-domain factors: urologic, food/fluid intake, bowel function, metabolic risk, psychosocial, adverse childhood events, sleep, physical activity, cognition, central sensitization
+
+### From [[augs-2021]]
+- OAB prevalence: 12% to 17% in the general population; significantly impacts quality of life
+- Underlying pathophysiology: detrusor overactivity (DO), defined by involuntary detrusor contraction during filling cystometrogram
+- First-line: behavioral therapies (fluid management, bladder training, urge suppression, [[Pelvic Floor Muscle Training|pelvic floor muscle strengthening]])
+- Second-line pharmacotherapy: AUA/SUFU guideline recommends [[Antimuscarinic Medications|antimuscarinic]] or [[Beta-3 Adrenergic Agonists|β-3 agonists]]; extended-release formulations preferred for lower dry mouth rates
+- Third-line: [[OnabotulinumtoxinA for OAB|intradetrusor onabotulinumtoxin A]] or [[Sacral Neuromodulation|neuromodulation]] — should be considered for patients not desiring medications due to anticholinergic adverse effects
+- AUGS consensus: providers should counsel on cognitive impairment risks when prescribing anticholinergics and consider alternative medications in patients at risk (see [[Anticholinergic Burden and Cognitive Impairment]])
+
+### From [[yazdany-2020]]
+**Weight loss and OAB/UUI (AUGS Systematic Review)**
+- **High-certainty evidence:** No difference in UUI prevalence at 1 to 2.9 years with BWL (RR 0.92, 95% CI 0.77–1.12 from DPP; RR 0.93, 95% CI 0.70–1.23 from Look AHEAD)
+- Moderate-certainty evidence of 1–2 fewer UUI episodes per week at 6 months with BWL vs education
+- No difference in daytime urinary frequency, nocturia, or urgency between BWL and education groups at 6 months in PRIDE secondary analysis
+- Significant improvements vs baseline in nocturia (51% → 41%, P=0.009) and urgency (62% → 43%, P<0.001) in the overall cohort, but not attributable to weight loss specifically
+- SWL cohort: Palleschi et al showed OABq SF improvement after sleeve gastrectomy (12.18 ± 3.2 vs 16.8 ± 1.1, P<0.001)
+- See [[Weight Loss and Urinary Incontinence]] for full evidence
+
+### From [[burgio-2007b]]
+**CARE Trial — Prolapse repair and urge symptoms (n=305 stress-continent women, 1 year)**
+- [[Sacrocolpopexy|Sacrocolpopexy]] alone resolved bothersome irritative symptoms (urgency, frequency, nocturia, urge incontinence) in 74.6% of women who had them preoperatively — demonstrating that prolapse itself is a major contributor to OAB-type symptoms
+- Mean UDI irritative subscale score decreased from 19.6 ± 16.3 to 9.1 ± 10.6 (P < .001)
+- De novo bothersome irritative symptoms were uncommon: only 9.2% of previously asymptomatic women
+- Prophylactic [[Retropubic Colposuspension|Burch colposuspension]] reduced urge incontinence compared to no-Burch (14.5% vs 26.8%, P = .048), although no differences were seen in the composite urge endpoint or overall irritative symptom burden
+- **Clinical implication**: OAB-type symptoms in women with [[Pelvic Organ Prolapse|POP]] may be largely mechanical in etiology; prolapse repair should be considered before initiating anticholinergic or other OAB-specific therapies in women with concurrent prolapse
+
+### From [[brubaker-2008b]]
+**CARE Trial — 2-Year Urge Symptom Outcomes After [[Sacrocolpopexy|Sacrocolpopexy]] ± Burch (N=302)**
+- Extends [[burgio-2007b]] (1-year) to 2 years: trend toward fewer urgency symptoms in [[Retropubic Colposuspension|Burch]] group persists — urge composite endpoint 32.0% vs 44.5% (P=.085)
+- MESA urge score lower in Burch group at 2 years: 13.7±15.5 vs 18.1±19.2 (P=.030)
+- Treatment for urge incontinence significantly lower in Burch group at 2 years: 0.7% vs 4.5% (P=.035)
+- Prevalence of urge symptoms regardless of bother was high in both groups (75.5% vs 78.7%) but remained stable from baseline through 2 years — confirming that [[Pelvic Organ Prolapse|prolapse]] repair does not worsen urge symptoms overall
+- Individual bothersome urge symptoms at 2 years (Burch vs control): urge incontinence 6.8% vs 12.3%, urgency 0.7% vs 0.6%, frequency 7.5% vs 7.5%, enuresis 8.8% vs 16.1%, nocturia 17.0% vs 24.5% — none individually significant except treatment for urge incontinence
+- **Clinical implication**: complements 1-year data showing prolapse repair improves OAB-type symptoms; concomitant Burch may provide additional benefit for urge symptoms, though the mechanism is unclear
+
+### From [[peters-2009]]
+**OrBIT Trial — PTNS vs Tolterodine ER for OAB (RCT, n=100, 12 weeks)**
+- 100 adults with ≥8 voids/day randomized to 12 weekly PTNS treatments vs 4 mg daily extended-release tolterodine at 11 US centers
+- Both treatments significantly reduced OAB symptoms from baseline: voids/day (−2.4 PTNS, −2.5 tolterodine), nocturia, urge incontinence, urgency episodes (all p <0.01 within groups)
+- No significant between-group differences on objective voiding diary measures
+- Patient-perceived improvement was significantly greater for PTNS: 79.5% reported cure or improvement vs 54.8% for tolterodine (p = 0.01)
+- OAB-q quality of life improved significantly in both groups (p <0.001 for all subscales)
+- Mean OAB symptom duration was ~9.5 years in both groups, confirming this was a refractory population
+- Supports positioning [[Percutaneous Tibial Nerve Stimulation|PTNS]] as a viable alternative to [[Antimuscarinic Medications|antimuscarinic therapy]] with a more favorable side effect profile
+
+## See Also
+- [[Antimuscarinic Medications]] — first-line pharmacotherapy with cognitive impairment concerns
+- [[Beta-3 Adrenergic Agonists]] — preferred pharmacotherapy alternative
+- [[Sacral Neuromodulation]] — third-line advanced bladder therapy
+- [[Percutaneous Tibial Nerve Stimulation]] — minimally invasive neuromodulation
+- [[Pelvic Floor Muscle Training]] — foundational conservative therapy
+- [[Genitourinary Syndrome of Menopause]] — commonly coexists; urinary symptoms overlap
+- [[Vaginal Estrogen]] — may improve genitourinary symptoms in GSM patients with comorbid OAB
+- [[Anticholinergic Burden and Cognitive Impairment]] — central concern in OAB pharmacotherapy for older women
+- [[Blood-Brain Barrier and OAB Pharmacology]] — mechanism underlying differential cognitive risk of antimuscarinics
+- [[Polypharmacy in Older Women]] — "subtract before adding" principle for OAB prescribing
+- [[OnabotulinumtoxinA for OAB]] — advanced therapy with age-dependent outcomes
