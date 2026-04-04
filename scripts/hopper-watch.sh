@@ -15,6 +15,7 @@ LOCKDIR="$BASEDIR/scripts/.hopper-watch.lock"
 LOGFILE="$BASEDIR/outputs/ingest.log"
 CLAUDE="/usr/local/bin/claude"
 FSWATCH="/opt/homebrew/bin/fswatch"
+MARKITDOWN="$BASEDIR/venv/bin/markitdown"
 
 # Rate limit backoff: start at 10 min, max 2 hours
 BACKOFF_FILE="$BASEDIR/scripts/.backoff_seconds"
@@ -152,9 +153,27 @@ drain_hopper() {
 
         FILENAME=$(basename "$NEXT_PDF")
         REL_PATH="${NEXT_PDF#$BASEDIR/}"
+
+        # Pre-convert PDF to markdown for faster LLM processing
+        MD_FILE="${NEXT_PDF%.pdf}.md"
+        MD_REL_PATH="${MD_FILE#$BASEDIR/}"
+        if [ -x "$MARKITDOWN" ]; then
+            log "Pre-converting: $FILENAME → markdown"
+            if $MARKITDOWN "$NEXT_PDF" -o "$MD_FILE" 2>/dev/null; then
+                log "Pre-conversion complete: $MD_REL_PATH"
+            else
+                log "Pre-conversion failed for $FILENAME, falling back to raw PDF"
+                rm -f "$MD_FILE"
+            fi
+        fi
+
         log "Processing: $FILENAME ($REL_PATH)"
 
-        PROMPT="Run /ingest on this specific PDF: $REL_PATH — Follow the ingest skill workflow. The PDF is at $REL_PATH. After ingest succeeds, run /compile to incrementally update the wiki."
+        if [ -f "$MD_FILE" ]; then
+            PROMPT="Run /ingest on this specific PDF: $REL_PATH — Follow the ingest skill workflow. The PDF is at $REL_PATH. A pre-converted markdown version is available at $MD_REL_PATH — use it for text/table extraction (read it instead of the PDF pages), but still read pages 1-3 of the PDF for metadata and to verify table accuracy. After ingest succeeds, run /compile to incrementally update the wiki."
+        else
+            PROMPT="Run /ingest on this specific PDF: $REL_PATH — Follow the ingest skill workflow. The PDF is at $REL_PATH. After ingest succeeds, run /compile to incrementally update the wiki."
+        fi
 
         # Capture claude output to check for rate limiting
         cd "$BASEDIR"
@@ -215,7 +234,8 @@ drain_hopper() {
             log "STUCK: $FILENAME still in hopper after claude exited. Moved to manual-review/."
         fi
 
-        # Clean up empty subdirectories in hopper
+        # Clean up pre-converted markdown and empty subdirectories in hopper
+        rm -f "$MD_FILE"
         find "$HOPPER" -mindepth 1 -type d -empty -delete 2>/dev/null
 
         # Brief pause between sessions
