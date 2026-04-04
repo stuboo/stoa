@@ -3,7 +3,7 @@ title: "Paravaginal Repair"
 aliases: ["paravaginal defect repair", "lateral defect repair"]
 category: "procedures"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Anterior Colporrhaphy]]", "[[Levator Ani]]"]
-sources: ["[[meriwether-2020]]", "[[acog-augs-2019]]", "[[ashton-miller-2001]]", "[[ersoy-2004]]", "[[albright-2005]]", "[[rahn-2007]]"]
+sources: ["[[meriwether-2020]]", "[[acog-augs-2019]]", "[[ashton-miller-2001]]", "[[ersoy-2004]]", "[[albright-2005]]", "[[rahn-2007]]", "[[lamblin-2016]]", "[[arenholt-2017]]"]
 last_updated: 2026-04-03
 ---
 
@@ -93,6 +93,25 @@ Paravaginal repair is the approximation of the lateral fibromuscular layer of th
 - Needle perforation of the perivesical venous plexus (plexus of Santorini) during retropubic space suturing is common and often unavoidable; hemostasis with figure-of-8 stitches through paravaginal tissue risks entrapping or kinking the contralateral ureter if bladder retraction is inadequate
 - Supports [[Intraoperative Cystoscopy|intraoperative cystoscopy]] after PVDR to confirm ureteral patency; stent placement recommended if defect or repair is in close proximity to the ureter
 
+### From [[lamblin-2016]]
+**Literature review (61 studies) — paravaginal repair in context of lateral [[Cystocele|cystocele]] classification**
+
+- Lateral cystocele results from ligamentous–fascial and pelviperineal muscular defect at the [[Arcus Tendineus Fasciae Pelvis|ATFP]] level
+- The ligamentous–fascial defect involves inferior and anterior [[Pubocervical Fascia|PCF]] elements forming a transverse hammock (outside to inside: [[Tendinous Arch of Levator Ani|ATLA]] → pelvic aponeurosis covering [[Levator Ani|LAM]] → ATFP)
+- Richardson et al.: >90% of paravaginal defects = detachment of PCF and vaginal wall at ATFP
+- On clinical examination: PCF is thickened with transverse folds, indicating uni- or bilateral paravaginal defect
+- DeLancey's theory: lateral cystocele also involves the ATLA, not just the ATFP — both structures contribute to the lateral support hammock
+- MRI can detect the specific lesion structure underlying lateral cystocele, opening the way to targeted repair with refined indications
+
+### From [[arenholt-2017]]
+**Review (152 articles) — implications for paravaginal repair indications**
+
+- [[Paravaginal Defect|Paravaginal defect]] diagnosis by physical exam is unreliable (kappa=0.16) — this directly impacts patient selection for paravaginal repair
+- 53–77% of anterior wall descent is explained by apical descent; paravaginal defects and apical descent may be "manifestations of the same phenomenon" (Larson 2011) — supporting the view that apical correction may address many presumed paravaginal defects
+- 3D stress MRI at maximal Valsalva is the most objective current method for confirming a lateral defect preoperatively, but inter-examiner agreement remains limited
+- ~50% of women with paravaginal defects have co-existing [[Levator Ani|levator ani]] defects — isolated paravaginal repair may be insufficient when levator dysfunction coexists
+- The paravaginal defect is an anatomic observation whose clinical implication in cystocele development is "yet to be fully clarified"
+
 ## Clinical Practice
 Paravaginal repair is specifically indicated for lateral anterior vaginal wall defects with detachment from the ATFP. However, clinical diagnosis of isolated paravaginal defects on exam is unreliable, and many anterior defects improve with adequate apical support alone. This limits the standalone use of paravaginal repair. It should not be confused with anti-incontinence procedures despite the retropubic approach.
 
@@ -102,6 +121,7 @@ Paravaginal repair is specifically indicated for lateral anterior vaginal wall d
 - Comparative outcomes of vaginal vs abdominal/laparoscopic approach
 
 ## See Also
+- [[Paravaginal Defect]] — the anatomic defect that paravaginal repair addresses; diagnosis is unreliable on exam
 - [[Anterior Colporrhaphy]] — midline repair of anterior wall, distinct from lateral defect repair
 - [[Levator Ani]] — the ATFP provides attachment for the anterior vaginal wall
 - [[Native Tissue Repair]] — broader category

@@ -68,12 +68,64 @@ cleanup() {
 }
 trap cleanup EXIT INT TERM
 
+# Recovery: find sources ingested but never compiled (e.g., session died mid-ingest)
+recover_uncompiled() {
+    local wiki_index="$BASEDIR/wiki/INDEX.md"
+    local sources_dir="$BASEDIR/sources"
+
+    [ -f "$wiki_index" ] || return 0
+    [ -f "$sources_dir/INDEX.md" ] || return 0
+
+    # Extract compiled slugs from wiki/INDEX.md comment
+    local compiled
+    compiled=$(sed -n 's/.*sources_compiled: //p' "$wiki_index" | tr ',' '\n' | sed 's/ //g;s/ *-->//' | grep -v '^$' | sort)
+
+    # Extract all source slugs from source files (not INDEX)
+    local all_sources
+    all_sources=$(ls "$sources_dir"/*.md 2>/dev/null | xargs -I{} basename {} .md | grep -v INDEX | sort)
+
+    # Find uncompiled sources
+    local uncompiled
+    uncompiled=$(comm -23 <(echo "$all_sources") <(echo "$compiled"))
+
+    if [ -n "$uncompiled" ]; then
+        local count
+        count=$(echo "$uncompiled" | wc -l | tr -d ' ')
+        log "RECOVERY: Found $count source(s) ingested but never compiled: $(echo $uncompiled | tr '\n' ' ')"
+
+        PROMPT="Run /compile to incrementally update the wiki. There are uncompiled sources that need processing. Follow the compile skill workflow."
+        cd "$BASEDIR"
+        CLAUDE_OUTPUT=$($CLAUDE -p "$PROMPT" --allowedTools "Read,Write,Edit,Bash,Glob,Grep" 2>&1) || true
+        echo "$CLAUDE_OUTPUT" >> "$LOGFILE"
+
+        if echo "$CLAUDE_OUTPUT" | grep -qi "rate.limit\|too many requests\|usage limit\|token limit\|try again later\|capacity\|overloaded"; then
+            log "RECOVERY: Rate limited during compile. Will retry next drain cycle."
+            return 1
+        fi
+
+        log "RECOVERY: Compile session completed."
+    fi
+    return 0
+}
+
 # Drain the hopper: process all PDFs one at a time, one session per file
 drain_hopper() {
     if ! acquire_lock; then
         log "Another drain is already running. Skipping."
         return
     fi
+
+    # Before processing new PDFs, recover any sources that were ingested but never compiled
+    recover_uncompiled || {
+        log "Recovery failed (rate limit). Backing off."
+        release_lock
+        local wait
+        wait=$(get_backoff)
+        set_backoff $((wait * 2 > BACKOFF_MAX ? BACKOFF_MAX : wait * 2))
+        sleep "$wait"
+        drain_hopper
+        return
+    }
 
     local consecutive_failures=0
 
@@ -85,6 +137,17 @@ drain_hopper() {
             log "Hopper empty. Done."
             reset_backoff
             break
+        fi
+
+        # Wait for in-progress downloads (.crdownload = Chrome partial download)
+        if [ -f "${NEXT_PDF}.crdownload" ]; then
+            log "Download in progress: $(basename "$NEXT_PDF"). Waiting 30s..."
+            sleep 30
+            # Still downloading? Skip this cycle and re-scan
+            if [ -f "${NEXT_PDF}.crdownload" ]; then
+                log "Still downloading: $(basename "$NEXT_PDF"). Will retry next cycle."
+                continue
+            fi
         fi
 
         FILENAME=$(basename "$NEXT_PDF")
@@ -166,6 +229,15 @@ log "hopper-watch started. Monitoring $HOPPER"
 
 # Initial drain on startup (catch anything already in the hopper)
 drain_hopper
+
+# Periodic recovery check every hour in background
+(
+    while true; do
+        sleep 3600
+        log "Periodic recovery check."
+        drain_hopper
+    done
+) &
 
 # Watch for new files recursively, drain on each event
 $FSWATCH -r --event Created --event MovedTo "$HOPPER" | while read -r event; do

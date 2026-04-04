@@ -2,9 +2,9 @@
 title: "Perineal Membrane"
 aliases: ["urogenital diaphragm", "perineal membrane complex"]
 category: "anatomy"
-related: ["[[Levator Ani]]", "[[Endopelvic Fascia]]", "[[Rectocele]]", "[[Perineal Repair]]", "[[Pelvic Organ Prolapse]]", "[[Midurethral Sling]]", "[[Urethral Sphincter Complex]]"]
-sources: ["[[delancey-1999]]", "[[bonnet-2005]]", "[[rahn-2006]]"]
-last_updated: 2026-04-03
+related: ["[[Levator Ani]]", "[[Endopelvic Fascia]]", "[[Rectocele]]", "[[Perineal Repair]]", "[[Pelvic Organ Prolapse]]", "[[Midurethral Sling]]", "[[Urethral Sphincter Complex]]", "[[Perineal Body]]"]
+sources: ["[[delancey-1999]]", "[[bonnet-2005]]", "[[rahn-2006]]", "[[larson-2010]]", "[[giraudet-2018b]]", "[[fitzpatrick-1996]]"]
+last_updated: 2026-04-04
 ---
 
 # Perineal Membrane
@@ -75,10 +75,35 @@ The perineal membrane provides the primary connective tissue support for the dis
 ## Open Questions
 - Breaking strength tests comparing support with and without midline perineal membrane separation (proposed by DeLancey but not yet completed at time of publication)
 - Whether obstetric practices that avoid mechanical disruption of the perineal body connective tissue can prevent perineal rectocele
-- MRI characterization of perineal membrane integrity in living women
+- ~~MRI characterization of perineal membrane integrity in living women~~ — partially addressed by [[larson-2010]]: perineal membrane visible on sagittal MRI, cranial to vestibular bulb, inserting into [[Perineal Body|perineal body]] at mid region (not well seen on axial)
+
+### From [[larson-2010]]
+**3T thin-slice MRI (n=11 asymptomatic women) — perineal membrane visualization**
+
+- Perineal membrane not well seen on axial MRI
+- On sagittal images, visible cranial to vestibular bulb, inserting into [[Perineal Body|perineal body]] at the mid region (R1.0)
+- This represents the first MRI visualization of the perineal membrane in living women, partially addressing the open question from cadaver studies
+
+### From [[giraudet-2018b]]
+**Cadaver MRI 3D reconstruction — deep transverse perineus muscle**
+
+- The insertion of the deep transverse perineus muscle on the ischium could not be perfectly displayed on MRI
+- This muscle appeared to insert partly on the pubococcygeus muscle and on the ischiocavernosus muscle
+- Its fibers seemed to cross the [[Perineal Body|perineal body]]
+- The deep transverse perineus muscle could be identified and traced, in contrast to [[delancey-1999]] which found no discrete deep transverse perineal muscle — the discrepancy may reflect differing definitions or the cadaver MRI tracing approach vs gross dissection
+
+### From [[fitzpatrick-1996]]
+**Cadaveric study — perineal membrane as caudal boundary during [[Needle Bladder Neck Suspension|needle bladder neck suspension]]**
+
+- The plane of dissection for entry into the [[Retropubic Space Anatomy|space of Retzius]] is cephalad to the perineal membrane
+- The dorsal clitoral vessels and nerve lie within the perineal membrane, caudal to the plane of dissection
+- If vaginal entry into the space of Retzius is made too far caudally (lower one-third of the urethra), the perineal membrane is perforated — this risks injury to dorsal clitoral vessels and the striated urogenital sphincter muscles (compressor urethrae and urethrovaginal sphincter) embedded within it
+- Entry opposite the mid- and upper-third of the urethra avoids the perineal membrane entirely
+- This finding is consistent with [[bonnet-2005]] and [[rahn-2006]], which confirmed the perineal membrane as an anatomic boundary separating caudal structures (clitoral neurovascular bundle) from cranial operative planes
 
 ## See Also
 - [[Endopelvic Fascia]] — provides Level II support; continuous with upper extent of perineal membrane
 - [[Levator Ani]] — connected to upper surface of perineal membrane; separation allows muscles to splay apart
+- [[Perineal Body]] — the central connection between right and left halves of perineal membrane
 - [[Rectocele]] — distal rectocele results from perineal membrane disruption
 - [[Perineal Repair]] — surgical reconstruction of perineal body and membrane

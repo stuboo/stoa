@@ -3,8 +3,8 @@ title: "POP-Q Staging"
 aliases: ["POP-Q", "Pelvic Organ Prolapse Quantification", "POPQ", "POP-Q examination"]
 category: "diagnostics"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Sacrocolpopexy]]", "[[Pessary]]"]
-sources: ["[[acog-augs-2019]]", "[[nager-2009]]", "[[barber-2009]]"]
-last_updated: 2026-04-02
+sources: ["[[acog-augs-2019]]", "[[nager-2009]]", "[[barber-2009]]", "[[handa-2009]]", "[[haylen-2016]]", "[[barber-2016]]", "[[carberry-2025]]", "[[haylen-2022c]]"]
+last_updated: 2026-04-04
 ---
 
 # POP-Q Staging
@@ -69,8 +69,69 @@ The Pelvic Organ Prolapse Quantification (POP-Q) system is the only validated me
 - Missing data was 24–25% for POP-Q-requiring definitions vs 0–10% for symptom-based definitions, relevant for trial design
 - See [[Surgical Success Definitions for POP]] for full analysis
 
+### From [[handa-2009]]
+**CAPSIS — POP-Q Distribution in Primiparous Women 6–12 Months Postpartum (N=253)**
+- POP-Q stage distribution: 15% stage 0, 52% stage I, 32% stage II, 0.4% stage III — demonstrating that a substantial minority of primiparous women already have stage II support within the first year
+- Anterior wall (point Aa) showed the most differentiation by delivery mode: all 39 cesarean-without-labor women had Aa ≥ −2 cm (at least 2 cm above hymen), while median Aa in both vaginal groups was −2 cm (at least 50% had prolapse at or beyond that point)
+- Apical and posterior compartment measures were similar across all three delivery cohorts
+- Examiners were masked to delivery type, strengthening the validity of the POP-Q assessments
+- Earlier postpartum studies using POP-Q found higher stage II prevalence (52–67%), likely because examinations were performed at 5–22 weeks before full recovery — timing of the POP-Q relative to delivery significantly affects findings
+
+### From [[barber-2016]]
+**BMJ Clinical Review — POP-Q as the Standard Grading System**
+- POP-Q is the POP grading system with the highest reliability and is the most widely used internationally
+- Defines anterior, posterior, and apical segment prolapse in centimetres relative to the vaginal hymen
+- Five-point staging system (Stage 0–4): Stage 0 = no prolapse; Stage 1 = most distal portion >1 cm proximal to hymen; Stage 2 = ≤1 cm proximal or distal to hymen; Stage 3 = >1 cm beyond hymen but protrudes no further than 2 cm less than total vaginal length; Stage 4 = complete vaginal eversion
+- Split-speculum exam (Sims or posterior blade of Graves) used to assess anterior and posterior vaginal descent separately
+
 ## Clinical Practice
 The POP-Q examination should be performed before any surgical treatment for POP. It facilitates consistent reporting, communication between providers (especially for recurrent prolapse), and meaningful comparison of preoperative and postoperative anatomic outcomes. The exam is performed with a split speculum (separate posterior blade) while the patient performs Valsalva, examining anterior wall, then turning blade to assess posterior wall and perineal body while the patient strains.
+
+### From [[haylen-2016]]
+**IUGA/ICS Joint Terminology Report — POP-Q and Simplified POP-Q Definitions**
+
+**POP-Q measurement definitions (consensus):**
+- Fixed point of reference: the hymen (plane of the hymen = 0)
+- Six defined points measured in cm relative to hymen (negative = above/proximal, positive = below/distal)
+- Anterior vaginal wall: Point Aa (3 cm proximal to external urethral meatus, range -3 to +3), Point Ba (most distal portion of upper anterior wall, range -3 to +C)
+- Superior vagina: Point C (most dependent edge of cervix or vaginal cuff), Point D (posterior fornix — omitted in absence of cervix; differentiates cervical elongation from suspensory failure when C >> D)
+- Posterior vaginal wall: Point Ap (3 cm proximal to posterior hymen, range -3 to +3), Point Bp (most distal portion of upper posterior wall, range -3 to +Ap)
+- Other landmarks: genital hiatus (GH — middle of external urethral meatus to posterior margin of hymen), total vaginal length (TVL — posterior fornix to hymen when C or D reduced to normal position), perineal body (PB — posterior margin of hymen to mid-anal opening)
+- All points measured on maximal straining (except TVL)
+- Recorded on a 3×3 grid: [Aa, Ba, C] / [GH, PB, TVL] / [Ap, Bp, D]
+- NB: Intraoperative measurements with traction can differ significantly from clinic Valsalva measurements; measurements directly after removing a vaginal pessary are unreliable and will underestimate POP
+
+**Simplified POP-Q (validated alternative):**
+- Uses only 4 points (Ba, Bp, C, D) instead of 9 — eliminates Aa, Ap, GH, PB, TVL
+- No Stage 0; combined with Stage 1
+- Staging otherwise follows the same I–IV system as full POP-Q
+- Performed in dorsal lithotomy position with patient forcefully bearing down, performing Valsalva or coughing
+
+**Appendix — Proposed Stage II subdivision (not adopted):**
+- Stage IIA: most distal prolapse -1 to 0 (to the hymen but not beyond)
+- Stage IIB: most distal prolapse >0 to +1 (beyond hymen but not more than +1)
+- Not adopted at this time to maintain the current strictly anatomical definition of the "sign of POP," but felt to potentially reflect a clinical difference between the two subdivisions in terms of symptoms
+
+### From [[carberry-2025]]
+**AUGS Best Practice Statement — POP-Q as the standard (2025)**
+- POP-Q is recommended by AUGS, SGS, IUGA, and ICS for recording prolapse stage
+- The 9-item POP-Q is a topographical assessment of vaginal support measuring specific points on the vaginal surface in relation to the hymen on maximal strain
+- A validated 4-item "simplified" POP-Q closely approximates the original 9-item system
+- Positioning at 45-degree semirecumbent angle may allow a more accurate assessment; if patient symptoms exceed exam findings, repeat in standing position
+- Dorsal lithotomy may mask severity; anatomic prolapse assessment should be done with an empty bladder
+- 30% of women with advanced prolapse (Aa, Ba, or C measurements of +1 or greater) have hydronephrosis — imaging of upper urinary tracts may be helpful in select patients
+
+### From [[haylen-2022c]]
+**Review of mid-vaginal surgical anatomy — POP-Q and PR-Q for MV prolapse assessment**
+
+- [[Mid-Vagina|MV]] prolapse staging uses POP-Q. Anterior MV prolapse is quantified using POP-Q (points Aa, Ba, C); posterior MV prolapse can be assessed with POP-Q (points Ap, Bp, C) or PR-Q
+- **PR-Q (Posterior Repair Quantification)** is an intraoperative complement to POP-Q for level-specific posterior defect assessment:
+  - MVL (mid-vaginal laxity, undisplaced): laxity of vaginal mucosa at midpoint with VV held undisplaced
+  - RVFL (recto-vaginal fascial laxity): laxity of rectovaginal fascia at midpoint with mucosa opened and VV undisplaced
+  - PVVD (posterior vaginal vault descent): Level I defect marker
+  - PG (perineal gap): Level III defect marker
+- POP-Q can be used clinically or intraoperatively (no instrumentation needed clinically); PR-Q is intraoperative only
+- In 300 posterior repairs, POP-Q Ap improved from mean 1.0 to −2.9 cm; Bp from 1.0 to −2.9 cm; Point C from −0.9 to −6.3 cm; GH from 3.7 to 2.6 cm
 
 ## Open Questions
 - Whether simplified POP-Q measurements (e.g., Ba, C, Bp only) are sufficient for clinical practice vs full 9-point exam
@@ -79,4 +140,4 @@ The POP-Q examination should be performed before any surgical treatment for POP.
 
 ## See Also
 - [[Pelvic Organ Prolapse]] — primary condition assessed
-- [[Patient-Reported Outcomes in Urogynecology]] — subjective measures that complement POP-Q
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — subjective measures that complement POP-Q

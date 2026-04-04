@@ -2,7 +2,7 @@
 title: "AUGS AQUIRE Registry"
 aliases: ["AQUIRE", "AQUIRE Quality Registry", "AUGS AQUIRE Quality Improvement Registry"]
 category: "outcomes"
-related: ["[[Pelvic Organ Prolapse]]", "[[Patient-Reported Outcomes in Urogynecology]]", "[[Mesh Complications]]"]
+related: ["[[Pelvic Organ Prolapse]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]", "[[Mesh Complications]]"]
 sources: ["[[siddiqui-2020]]"]
 last_updated: 2026-04-02
 ---
@@ -33,6 +33,6 @@ AQUIRE serves as the primary national quality improvement infrastructure for uro
 - Integration pathway for electronic PRO collection within the AQUIRE infrastructure
 
 ## See Also
-- [[Patient-Reported Outcomes in Urogynecology]] — PRO tools being developed for the registry
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — PRO tools being developed for the registry
 - [[Pelvic Organ Prolapse]] — primary condition for the prolapse module
 - [[Mesh Complications]] — complication tracking within registry framework

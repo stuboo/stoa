@@ -2,7 +2,7 @@
 title: "Postmarket Surveillance"
 aliases: ["postmarketing surveillance", "device surveillance", "FDA surveillance", "522 studies"]
 category: "outcomes"
-related: ["[[Surgical Innovation and Technology Adoption]]", "[[Mesh Complications]]", "[[AUGS AQUIRE Registry]]", "[[Patient-Reported Outcomes in Urogynecology]]"]
+related: ["[[Surgical Innovation and Technology Adoption]]", "[[Mesh Complications]]", "[[AUGS AQUIRE Registry]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]"]
 sources: ["[[tarnay-2023]]"]
 last_updated: 2026-04-02
 ---
@@ -68,4 +68,4 @@ Longitudinal postmarket surveillance should play a critical role in the implemen
 - [[Surgical Innovation and Technology Adoption]] — the broader framework in which postmarket surveillance operates
 - [[Mesh Complications]] — the clinical problem that exposed the inadequacy of existing surveillance
 - [[AUGS AQUIRE Registry]] — urogynecology-specific quality and outcomes registry
-- [[Patient-Reported Outcomes in Urogynecology]] — critical data for registry-based surveillance
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — critical data for registry-based surveillance

@@ -3,8 +3,8 @@ title: "Postoperative Ileus and Small Bowel Obstruction"
 aliases: ["ileus", "SBO", "small bowel obstruction", "postoperative ileus", "paralytic ileus", "adhesive small bowel obstruction"]
 category: "conditions"
 related: ["[[Sacrocolpopexy]]", "[[Pelvic Organ Prolapse]]", "[[Enhanced Recovery After Surgery]]", "[[Preoperative Evaluation]]"]
-sources: ["[[whitehead-2007]]"]
-last_updated: 2026-04-03
+sources: ["[[whitehead-2007]]", "[[latthe-2022]]"]
+last_updated: 2026-04-04
 ---
 
 # Postoperative Ileus and Small Bowel Obstruction
@@ -59,6 +59,36 @@ Postoperative ileus and small bowel obstruction (SBO) are gastrointestinal compl
 - No hepatitis, jaundice, liver failure, or GI bleeding
 
 **Key insight**: all 4 re-operations were for bowel entrapment at the abdominal wall incision — not related to mesh, presacral dissection, or peritoneal closure. This suggests abdominal wall fascial closure technique may be more important than mesh-related factors in preventing the most serious GI complications.
+
+### From [[latthe-2022]]
+**AUGS-IUGA Consensus — POI/SBO prevention within ERAS (GRADE-rated)**
+
+**Incidence rates by procedure:**
+- POI and SBO after post-hysterectomy vaginal vault surgery with uterosacral ligament suspension: 0.1% and 0.8%, respectively
+- POI and SBO after [[Sacrocolpopexy|sacrocolpopexy]] (open and robotic-assisted): 5.1% and 0.7%, respectively
+
+**SBO risk factors:**
+- Pelvic adhesive disease, perioperative transfusion, concurrent appendectomy, operative time >170 min, non-white race, uterine weight >250 g, prior abdominal or pelvic surgery, increasing age
+- Constipation ranked comparably to ICU admission or other major surgical complications as a "very severe" adverse event by pelvic floor disorder patients
+
+**Preoperative bowel preparation:**
+- Mechanical bowel preparation (with or without oral antibiotics) has NOT been shown to reduce POI or SBO in women undergoing vaginal, laparoscopic, or open hysterectomy (*Grade: Strong, Quality: Moderate*)
+
+**Prevention strategies (Strong recommendation, High quality of evidence):**
+- Coffee consumption after laparoscopic gynecological surgery associated with decreased time to flatus, defecation, and food tolerance, and less POI
+- Sugar-free chewing gum after laparoscopic surgery: quicker return of gut function (flatus + defecation) and lower PONV scores
+- Early feeding: Cochrane review found shorter time to bowel sounds and passage of flatus with no difference in PONV, abdominal distension, nasogastric tube use, or time to first bowel movement
+- Euvolemia and opioid-sparing analgesia
+
+**Laxative regimens:**
+- Docusate sodium + Senokot: hastens return of gut function after pelvic reconstructive surgery (*Grade: Strong, Quality: High*)
+- Docusate sodium + polyethylene glycol 3350: does NOT hasten return of gut function
+- Docusate with senna decreases time to first bowel movement (RCT)
+
+**PONV prevention (related to ileus):**
+- Female gender, non-smoking status, and postoperative opioids are risk factors (Apfel score); many urogynecology patients are moderate- to high-risk
+- Preoperative dexamethasone in vaginal reconstructive surgery significantly reduces postoperative nausea (0.4 vs 0.7, p = 0.04)
+- Simplified PONV algorithm: prophylaxis escalates by number of risk factors (0 RF → no prophylaxis; 1 RF → mono/combination; 2 RF → 2-combination; 3–4 RF → 3-combination ± TIVA/regional anesthesia)
 
 ## Clinical Practice
 - Preoperative counseling should include the ~5% risk of ileus/SBO SAE after open abdominal sacrocolpopexy, with 1.2% risk of re-operation

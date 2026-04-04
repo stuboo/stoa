@@ -3,8 +3,8 @@ title: "Voiding Trial"
 aliases: ["VT", "trial of void", "voiding trial methods", "backfill voiding trial", "force of stream"]
 category: "diagnostics"
 related: ["[[Postoperative Urinary Retention]]", "[[Catheter Management]]", "[[Midurethral Sling]]", "[[Pelvic Organ Prolapse]]", "[[Stress Urinary Incontinence]]"]
-sources: ["[[mcdermott-2023]]"]
-last_updated: 2026-04-02
+sources: ["[[mcdermott-2023]]", "[[reagan-2025]]"]
+last_updated: 2026-04-03
 ---
 
 # Voiding Trial
@@ -52,6 +52,14 @@ A voiding trial (VT) is a postoperative assessment of a patient's ability to emp
 
 **Same-day vs next-day VT (100% consensus)**
 - Earlier VT time after surgery for POP or SUI, particularly catheter removal <=2 d versus >2 d, is associated with shorter duration of catheterization, shorter time to spontaneous void, and lower rates of UTI, but with increased risk of failed VT
+
+### From [[reagan-2025]]
+**AUGS White Paper (2025 Update) — Voiding assessment recommendations**
+
+- Adequate voiding after reconstructive pelvic surgery should be ensured before patient discharge
+- Subjective assessment of urinary force of stream is a safe and reliable option after isolated [[Midurethral Sling|mid-urethral sling]]
+- Retrograde filling of the bladder (in OR or PACU) is feasible after more complex pelvic reconstructive surgery; retrograde filling preferred by patients over passive filling and may decrease PACU time
+- VTs are more likely to succeed at longer intervals postoperatively and when patients no longer require narcotic pain medication
 
 ## Clinical Practice
 Perform a VT before discharge after all POP/SUI procedures. Choose any method (autofill, backfill, force of stream) based on institutional preference and resources. Use consistent passing criteria within your institution, recognizing that no single threshold has been shown superior. Consider earlier VT timing (<=2 days) to reduce catheterization duration and UTI risk, accepting a higher initial failure rate. Do not routinely repeat multiple VTs before discharge.

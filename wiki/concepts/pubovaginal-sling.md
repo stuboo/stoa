@@ -3,8 +3,8 @@ title: "Pubovaginal Sling"
 aliases: ["PVS", "fascial sling", "autologous sling", "rectus fascia sling", "fascia lata sling", "sling on a string"]
 category: "procedures"
 related: ["[[Stress Urinary Incontinence]]", "[[Midurethral Sling]]", "[[Retropubic Colposuspension]]", "[[Voiding Dysfunction]]", "[[Mesh Complications]]"]
-sources: ["[[collins-2020]]", "[[erekson-2023]]", "[[albo-2007]]"]
-last_updated: 2026-04-03
+sources: ["[[collins-2020]]", "[[erekson-2023]]", "[[albo-2007]]", "[[brubaker-2012]]", "[[kobashi-2017]]", "[[lukacz-2017]]", "[[breen-2018]]", "[[wieslander-2020]]", "[[wu-2021b]]", "[[vaidya-2022]]"]
+last_updated: 2026-04-04
 ---
 
 # Pubovaginal Sling
@@ -77,6 +77,66 @@ A pubovaginal sling (PVS) is an abdomino-vaginal surgery that uses a length of f
 - Operative parameters were similar: blood loss (229 vs 238 ml), operative time (136 vs 138 min)
 - **Technique**: Autologous rectus fascia strip placed beneath proximal urethra, ends passed retropubically and secured to rectus fascia or to each other
 
+### From [[brubaker-2012]]
+**E-SISTEr — 5-Year Outcomes of Fascial Sling vs Burch (N=482)**
+- Long-term extension of SISTEr ([[albo-2007]]): 482 of 655 original participants followed ≥5 years
+- **5-year continence (strict composite)**: fascial sling 30.8% (95% CI 24.7–36.9%) vs [[Retropubic Colposuspension|Burch]] 24.1% (18.5–29.7%), p=0.002
+- Sling superiority driven primarily by retreatment: only 2% of sling patients required surgical SUI retreatment vs 12% Burch (p<0.0001)
+- MESA self-report continence also favored sling: 42% vs 31% (p=0.02); voiding diary was not significantly different
+- **Satisfaction**: sling 83% vs Burch 73% (p=0.04); among continent women, 97% of sling patients satisfied
+- **[[Voiding Dysfunction|Voiding dysfunction]]**: more common in sling group (7 patients requiring treatment vs 1 Burch), consistent with 2-year SISTEr data; 4 sling patients required surgery for voiding dysfunction
+- Adverse events similar between groups (~10%); predominantly recurrent UTI (72/75 events)
+- Despite low strict continence rates, most women remained satisfied — UDI and IIQ scores showed sustained improvement from baseline in both groups
+- **Clinical implication**: autologous fascial sling provides modestly better long-term continence than Burch with lower retreatment, but the voiding dysfunction tradeoff persists through 5 years
+
+### From [[kobashi-2017]]
+**AUA/SUFU Guideline — PVS as first-line surgical option**
+- Autologous fascia PVS is one of four recommended surgical options for index patients with [[Stress Urinary Incontinence|SUI]] (**Strong Recommendation, Grade A**), alongside [[Midurethral Sling|MUS]], [[Retropubic Colposuspension|Burch colposuspension]], and [[Urethral Bulking|bulking agents]]
+- Single center studies: 85–92% success with 3–15 years of follow-up
+- SISTEr trial data cited: fascial sling favored over Burch for effectiveness and need for re-treatment (66% vs 49%)
+- **Statement 17**: In patients with SUI and a fixed, immobile urethra ("intrinsic sphincter deficiency"), physicians should offer PVS, RMUS, or urethral bulking agents (Expert Opinion); for non-mobile urethra, PVS may be preferred
+- For patients undergoing concomitant surgery for pelvic prolapse repair and SUI, physicians may perform any incontinence procedure including PVS (Conditional Recommendation, Grade C)
+
+### From [[lukacz-2017]]
+**JAMA review — pubovaginal sling in context of SUI treatment (2017)**
+- SISTER trial (n=655): PVS vs Burch colposuspension showed higher stress-incontinence-specific success for PVS (66% vs 49%, P < .001) but higher morbidity (6.1% vs 0% voiding dysfunction requiring reoperation)
+- Currently the midurethral sling has become the most commonly performed anti-incontinence operation, largely replacing both PVS and Burch colposuspension for routine cases
+
+### From [[breen-2018]]
+**Fascial sling at time of [[Vesicovaginal Fistula|VVF]] repair**
+- For fistulas within 2.5 cm of the external urethral opening, [[Stress Urinary Incontinence|SUI]] is the most common post-repair problem
+- Traditional approach: place fascial sling at least 6 months after fistula healing to avoid compromising the repair
+- Recent studies attempted sling placement at time of fistula repair:
+  - Retrospective review (Asher-Walsh et al.): 18% de novo fistulas with fascia lata slings and 12% with rectus fascial slings
+  - Randomized study (Pope, unpublished): rectus sling in 10 patients, pubococcygeus sling in 11; 3/10 rectus sling and 1/11 pubococcygeus sling had fistula breakdown
+- If sling is placed at time of VVF repair, it must be completely tension-free to avoid fistula breakdown
+- A deliberately obstructive sling may be required in some patients but can only be performed as a staged procedure
+- **Artificial sling materials are not recommended** in fistula patients due to higher erosion risk
+
+### From [[wieslander-2020]]
+**AUGS Clinical Guidance Document — [[Pregnancy After Pelvic Floor Surgery|Pregnancy After Pubovaginal Sling]] (Level III evidence)**
+- Case series of 9 women who completed pregnancies after autologous pubovaginal sling for urinary continence
+- Pregnancies occurred 1–3 years after surgery; 7 of 9 delivered vaginally
+- 8 of the women with good outcomes reported unchanged continence postpartum
+- Women with pubovaginal slings may be at risk of urethral obstruction during pregnancy, particularly in the second trimester
+
+### From [[wu-2021b]]
+**NEJM Clinical Practice review — pubovaginal sling comparative data (2021)**
+- PVS uses autologous rectus fascia (or fascia lata) harvested through abdominal incision
+- Similar cure rates to [[Midurethral Sling|midurethral sling]] (67% vs 74%; moderate-quality evidence from 6 trials)
+- Higher perioperative complications, urgent/frequent urination, and longer hospital stays than MUS
+- Lower bladder/urethral perforation risk than midurethral sling (2.3–5.2% vs 3.6–10.1% retropubic MUS)
+- Voiding difficulties including retention: 7.5–15.4% (vs 2.7–10.2% retropubic MUS)
+- Suture/sling exposure: 5.4%; wound infection: 2.6%
+- Repeat surgery rate: 1.8% at 5 years (vs 2.2% at 1 yr for retropubic MUS)
+- New-onset urgency/UUI: 8.6%
+
+### From [[vaidya-2022]]
+- **Concurrent use with [[Urethral Diverticulum|urethral diverticulectomy]]**: 51/172 patients who underwent diverticulectomy had concurrent pubovaginal sling placement (38 autologous fascia, 13 cadaveric fascia) at 3 Mayo Clinic sites (2003–2018)
+- **Safety**: No sling erosions, fistulas, or significant infections reported in the concurrent sling group
+- **De novo SUI**: 6.6% (8/121) of patients who underwent concurrent diverticulectomy + sling went on to have subsequent incontinence surgery, consistent with prior literature
+- **Recurrence of diverticulum**: 4 of 14 total recurrences were from the concurrent sling group
+
 ## Clinical Practice
 The pubovaginal sling is a durable anti-incontinence procedure particularly suited for complicated or recurrent [[Stress Urinary Incontinence|SUI]], patients who prefer to avoid synthetic mesh, and women in whom other techniques have failed. The autologous rectus fascia sling is the most commonly used variant. Patients should be counseled about the higher rate of voiding dysfunction compared to [[Midurethral Sling|midurethral slings]], the donor-site morbidity from graft harvesting, and the need for an abdominal incision. The procedure requires general or regional anesthesia.
 
@@ -91,3 +151,4 @@ The pubovaginal sling is a durable anti-incontinence procedure particularly suit
 - [[Retropubic Colposuspension]] — alternative non-sling anti-incontinence procedure
 - [[Voiding Dysfunction]] — more common after PVS than after MUS
 - [[Mesh Complications]] — synthetic sling variants carry erosion risk; autologous grafts have lower exposure rates
+- [[Vesicovaginal Fistula]] — fascial slings used cautiously at time of VVF repair for juxta-urethral fistulas

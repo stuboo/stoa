@@ -3,8 +3,8 @@ title: "Enhanced Recovery After Surgery"
 aliases: ["ERAS", "enhanced recovery pathways", "fast-track surgery"]
 category: "procedures"
 related: ["[[Postoperative Opioid Prescribing]]", "[[Pelvic Organ Prolapse]]", "[[Sacrocolpopexy]]", "[[Native Tissue Repair]]", "[[Midurethral Sling]]", "[[Preoperative Evaluation]]", "[[Preoperative Nutritional Optimization]]"]
-sources: ["[[reagan-2021]]", "[[mcdermott-2023]]", "[[chrouser-2020]]", "[[chrouser-2020b]]", "[[smith-2020]]", "[[stoffel-2020]]"]
-last_updated: 2026-04-03
+sources: ["[[reagan-2021]]", "[[reagan-2025]]", "[[mcdermott-2023]]", "[[chrouser-2020]]", "[[chrouser-2020b]]", "[[smith-2020]]", "[[stoffel-2020]]", "[[acog-2018]]", "[[latthe-2022]]"]
+last_updated: 2026-04-04
 ---
 
 # Enhanced Recovery After Surgery
@@ -50,6 +50,21 @@ Enhanced Recovery After Surgery (ERAS) pathways are evidence-based, protocol-dri
 - ACOG Committee Opinion No. 750
 - AUGS guidance on improving surgical care and recovery
 - Individual institutional ERAS programs
+
+### From [[reagan-2025]]
+**AUGS White Paper (2025 Update) — ERAS/ISCR guidance specific to urogynecology**
+
+- Level I evidence supports that enhanced recovery pathways are associated with improved perioperative outcomes and should be considered the standard of care in gynecologic surgery
+- The term ERAS is trademarked by the Enhanced Recovery Society; "Improving Surgical Care and Recovery" (ISCR) is synonymous
+- Improved compliance with ERAS/ISCR guidelines is associated with improvement in clinical outcomes
+- Full-scale implementation requires involvement of administration, anesthesia, nursing, patient caregivers, and hospital support personnel — not just surgeons
+- ERAS/ISCR protocols benefit both minor and complex surgical procedures
+- AUGS-IUGA published a joint clinical consensus statement (2022) on enhanced recovery after urogynecologic surgery providing a deeper literature review than this white paper
+
+**Urogynecology-specific ERAS/ISCR applications highlighted:**
+- [[Catheter Management]] — catheter removal within 24 hours for most patients; same-day removal reasonable; self-directed at-home removal is safe alternative
+- [[Postoperative Opioid Prescribing]] — multimodal pain regimens enable many patients to discharge without opioids; preemptive analgesia (paracervical block) recommended for vaginal hysterectomy
+- Geriatric considerations (age ≥65) — shortened fasting, regional anesthesia when possible, delirium screening with Confusion Assessment Method, fall precautions, same-day discharge for appropriate patients
 
 ### From [[mcdermott-2023]]
 **ERAS relevance to [[Postoperative Urinary Retention|POUR]] prevention**
@@ -100,6 +115,108 @@ Enhanced Recovery After Surgery (ERAS) pathways are evidence-based, protocol-dri
 - Quality improvement methodologies (MFI, Six Sigma, LEAN) provide systematic approaches for implementing and sustaining ERAS protocols
 - [[Safety Culture in Surgery|Safety culture]] and team communication are prerequisites for successful ERAS adoption — briefings, debriefings, and SBAR communication training support protocol adherence
 - Surgeon and team [[Nontechnical Skills in Surgery|nontechnical skills]] contribute to ERAS effectiveness through coordinated perioperative care
+
+### From [[acog-2018]]
+**ACOG Committee Opinion No. 750 — Definitive ERAS guideline for gynecologic surgery (endorsed by AUGS)**
+
+**Comprehensive ERAS protocol for gynecologic surgery:**
+
+| Phase | Component | Recommendation |
+|---|---|---|
+| **Preoperative** | Education | Dedicated preoperative counseling; patient-tailored handouts; designated "Enhanced Recovery" nurse |
+| | Optimization | Tobacco cessation ≥4 weeks; alcohol cessation for hazardous drinkers; identify/correct anemia |
+| | Fasting | Light meal up to 6 hours before; clear liquids up to 2 hours before; carbohydrate loading drink day of surgery; eliminate oral mechanical bowel prep |
+| **Intraoperative** | Analgesia | Celecoxib 400 mg PO + acetaminophen 1,000 mg PO + gabapentin 600 mg PO before OR; regional anesthesia; opioids IV ± ketamine/ketorolac; TAP block vs local wound infiltration |
+| | POP-specific | Spinal block with bupivacaine + hydromorphone (40–100 mcg); sedation vs light general anesthetic |
+| | Nausea/vomiting | Transdermal scopolamine 1.5 mg patch (high risk); dexamethasone 8 mg IV; ondansetron 4 mg IV |
+| | Fluids | Decrease crystalloid; increase colloid if needed; euvolemia goal; Ringer's lactate preferred over normal saline |
+| | Temperature | Maintain normothermia — even 1°C decrease increases wound infections, arrhythmias, blood loss |
+| | Infection | First-gen cephalosporin or amoxicillin-clavulanic acid ≤60 min before incision; dose increase for BMI ≥30; vaginal cleansing with 4% chlorhexidine gluconate or povidone-iodine |
+| **Postoperative** | Activity | Evening of surgery: OOB >2 hours; POD1+: OOB >8 hours; up in chair for all meals |
+| | Diet | Regular diet + chewing gum 4 hours post-op; ≥800 mL oral intake day of surgery; discontinue IV fluids within 24 hours |
+| | Analgesia | Stepwise multimodal: scheduled ketorolac/NSAIDs → acetaminophen → gabapentin → oral opioids PRN → IV/PCA only for refractory pain |
+| | Catheters | Remove urinary catheter within 24 hours; monitor for voiding difficulty after pelvic procedures |
+| | Discharge | Criteria-based: full mobilization, tolerating solids, oral analgesia; flatus NOT required; written discharge instructions |
+
+**Key outcomes evidence:**
+- Meta-analysis of 6 RCTs: implementing ≥4 of 17 ERAS components in colorectal surgery → LOS reduction >2 days and complication rates reduced by nearly 50%
+- Benefits replicated across gynecologic surgeries: open and minimally invasive, benign and oncologic
+- One cohort study (n=100, vaginal hysterectomy): ERAS reduced LOS by >50% and increased same-day discharge fivefold
+- ERAS associated with cost savings; a dedicated "gynecology school" preoperative education session yielded nearly 10% cost savings
+- **No increase in readmission, mortality, or reoperation rates**
+
+**Implementation requirements:**
+- Comprehensive program — success requires multiple components implemented together
+- Must be embedded as standard model of care for sustainability
+- Requires senior clinical leadership, interdisciplinary teamwork, organizational safety culture, and outcomes measurement
+- Institutions should examine infrastructure and patient flow through all perioperative phases
+
+### From [[latthe-2022]]
+**AUGS-IUGA Joint Clinical Consensus Statement — Most comprehensive urogynecology-specific ERAS guideline (GRADE-rated)**
+
+**Scope:** 25+ GRADE-rated recommendations spanning the entire perioperative pathway, developed by joint AUGS-IUGA writing group. Literature search: PubMed, CINAHL, Web of Science, Scopus, Cochrane (2001–2021).
+
+**High-evidence ERAS components (Strong recommendation, High quality of evidence):**
+- Preoperative fasting: 6 h for solids, 2 h for clear fluids including oral carbohydrate drinks
+- No routine bowel preparation before urogynecologic surgery (2 urogynecology-specific trials confirmed no benefit)
+- Complete reversal of neuromuscular blockade at end of operation
+- Intraoperative multimodal analgesia (acetaminophen, ketorolac, lidocaine infusions, dexmedetomidine, regional techniques)
+- Antithrombotic prophylaxis based on individual VTE risk assessment (Caprini score)
+- [[Surgical Site Infection Prevention|SSI prophylaxis]]: alcohol-based skin prep, vaginal cleansing, first-gen cephalosporin within 60 min, normothermia (≥36.0°C), avoid drains/nasogastric tubes, glucose <200 mg/dL
+- Perioperative acetaminophen and NSAIDs for postoperative pain (Strong/High)
+- Incisional injection of local anesthetic at time of surgery (Strong/High)
+- PONV: risk assessment with Apfel score; preoperative dexamethasone reduces PONV in vaginal reconstructive surgery (nausea level 0.4 vs 0.7, p = 0.04)
+- Prevention of ileus: coffee, chewing gum, euvolemia, opioid-sparing analgesia, early feeding; docusate sodium + Senokot (not docusate + PEG 3350) hastens return of gut function
+- Catheter removal within 3–48 h with PVR monitoring
+
+**Gabapentinoid exclusion (updated from [[acog-2018]]):**
+- Gabapentinoids (gabapentin, pregabalin) excluded from AUGS-IUGA ERAS recommendations despite inclusion in earlier ERAS protocols
+- Modest effect on postoperative pain and opioid requirements
+- Associated with respiratory depression significant enough to warrant intervention; FDA 2019 Drug Safety Communication added warnings
+- When coadministered with opioids, potentiate CNS and respiratory depression
+
+**Same-day discharge (SDD) within ERAS:**
+- SDD feasible and safe with no increase in postoperative complications or healthcare resource utilization
+- 64% achieved SDD for vaginal hysterectomy + prolapse repair (pilot study); no increase in ED/unplanned office visits
+- ≥80% patients undergoing MIS [[Sacrocolpopexy|sacrocolpopexy]] achieved SDD with no differences in complications vs POD 1 discharge
+- Elderly women had similar SDD outcomes compared to younger counterparts
+- *Grade: Strong | Quality of evidence: Moderate*
+
+**Preoperative carbohydrate loading:**
+- Carbohydrate loading (≤50 g clear liquid) reduces thirst, hunger, pain, agitation; minimizes IV fluid needs
+- Safe in non-brittle type 2 diabetics (no increased aspiration or hyperglycemia risk)
+- Patients with delayed gastroparesis should fast overnight or ≥8 h
+
+**Perioperative fluid management:**
+- Goal: euvolemia; balanced salt solutions (Plasma-Lyte, lactated Ringer's) over normal saline to avoid hyperchloremic acidosis
+- Intraoperative rate: 2 mL/kg/h for laparoscopic and vaginal surgery with crystalloid/colloid boluses for MAP <60 mmHg or <20% baseline
+- Postoperative IV rate: 40 mL/h adequate including in elderly; discontinue when tolerating oral hydration
+
+**Standardized anesthetic protocol:**
+- Sevoflurane/desflurane preferred over isoflurane (fast-on, fast-off); propofol-based TIVA decreases PONV risk
+- Lung-protective ventilation: ~6 cc/kg ideal body weight, plateau pressure <30 cmH₂O (may be difficult with pneumoperitoneum/steep Trendelenburg)
+- Residual neuromuscular blockade increases respiratory complications, LOS, and mortality — must be fully reversed
+
+**Implementation, compliance, and audit:**
+- Compliance >70% showed protective effect for complications and shorter LOS in gynecological oncology; likely generalizable to urogynecology
+- Compliance increased from 19% to 77% over 12-month study period in urogynecology-specific ERAS
+- Dedicated ERAS coordinator or perioperative nurse offsets upfront cost via reduced LOS and complications
+- *Grade: Strong | Quality of evidence: Low*
+
+**ERAS in the older population:**
+- Systematic review/meta-analysis of 1174 older patients: lower postoperative morbidity (p < 0.001) and shorter hospital LOS (p = 0.002) vs non-ERAS standard of care
+- ERAS protocol is safe and feasible in older patients
+- *Grade: Strong | Quality of evidence: Moderate*
+
+**Minimally invasive surgical access within ERAS:**
+- MIS approaches (vaginal, laparoscopic, robotic-assisted) should be considered over abdominal approaches when feasible
+- Vaginal hysterectomy: lowest overall cost with excellent outcomes
+- *Grade: Strong | Quality of evidence: Moderate*
+
+**Vaginal packing:**
+- Meta-analysis of 4 RCTs: no apparent net benefits after vaginal hysterectomy for pain, satisfaction, bleeding, or infection
+- Routine vaginal packing and drains not recommended following vaginal surgery
+- *Grade: Strong | Quality of evidence: Moderate*
 
 ## Clinical Practice
 Implement ERAS protocols for all FPMRS procedures. Core elements include multimodal opioid-sparing analgesia, preoperative patient education on pain expectations, and standardized perioperative care bundles. Protocols should be tailored to patient-level characteristics including pain risk factors. ERAS pathways vary across institutions; choose components supported by evidence and adapt to local resources.

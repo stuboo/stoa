@@ -3,8 +3,8 @@ title: "Colpocleisis"
 aliases: ["obliterative repair", "obliterative procedure", "Le Fort colpocleisis", "total colpectomy", "partial colpocleisis"]
 category: "procedures"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Stress Urinary Incontinence]]", "[[Midurethral Sling]]"]
-sources: ["[[acog-augs-2019]]", "[[meriwether-2020]]", "[[mcdermott-2023]]", "[[chang-2025]]", "[[ferrando-2023]]"]
-last_updated: 2026-04-02
+sources: ["[[acog-augs-2019]]", "[[meriwether-2020]]", "[[mcdermott-2023]]", "[[chang-2025]]", "[[ferrando-2023]]", "[[haylen-2016]]", "[[barber-2016]]", "[[cohen-2018]]", "[[carberry-2025]]", "[[breen-2018]]"]
+last_updated: 2026-04-03
 ---
 
 # Colpocleisis
@@ -72,6 +72,43 @@ Colpocleisis is an obliterative surgical procedure that narrows, shortens, or co
 - Global Physical Health improved (P < 0.001) but Global Mental Health did not (P = 0.23)
 - Low complication rate; no mesh exposure, reoperation, or death
 
+### From [[cohen-2018]]
+**AUGS Consensus Statement — cystoscopy during obliterative repairs**
+- Lower genitourinary tract injury is a risk during obliterative repairs, supporting the recommendation for [[Intraoperative Cystoscopy|universal cystoscopy]] during colpocleisis
+- In 92 patients undergoing obliterative repairs with routine intraoperative cystoscopy: **4.4% incidence of ureteral obstruction**; all cases reversed intraoperatively via removal of sutures
+- In 245 women undergoing vaginal obliterative procedures (Le Fort colpocleisis, colpectomy, or vaginal hysterectomy and colpectomy): genitourinary tract injury rate **0.8% to 1.5%**
+- Universal cystoscopy recommended for all POP reconstructive operations including obliterative repairs (exception: isolated posterior compartment procedures only)
+
+### From [[barber-2016]]
+**BMJ Clinical Review — Obliterative Procedures**
+- Obliterative procedures (colpocleisis, Le Fort partial colpocleisis) close the vaginal canal, permanently precluding future vaginal intercourse
+- Usually reserved for women who are elderly, medically compromised, and no longer sexually active
+- Associated with low operative risk and very low risk of recurrence
+
+### From [[haylen-2016]]
+**IUGA/ICS Joint Terminology Report — Obliterative Procedure Definitions**
+
+- **Colpocleisis** (Greek: kolpō + kleisis closure): operation for obliterating the lumen of the vagina
+  - *Le Fort partial colpocleisis*: usually performed in a woman with a uterus who is no longer sexually active; can be performed in the absence of a uterus with vaginal eversion; denuding vagina of skin both anteriorly and posteriorly in a rectangular shape, sewing cut edges together leaving bilateral epithelium-lined tunnels for drainage
+  - *Labhardt procedure*: removal of a 1 cm horse shoe shape of vaginal epithelium over the posterior fourchette; by closing the incision and building up the perineum, an extremely high posterior repair almost closing the vagina is created
+- **Total colpectomy** (Greek: kolpō + ektomē excision): total excision of the vagina in a woman with no uterus and vaginal eversion; vagina totally denuded of skin, typically in sections, then reduced by successive purse-string sutures, avoiding the bladder neck region
+
+### From [[carberry-2025]]
+**AUGS Best Practice Statement — Obliterative surgery counseling (2025)**
+- Obliterative surgery is only an option for women who are certain they will not desire vaginal intercourse in the future because the surgery significantly shortens and narrows the vagina; the change is irreversible
+- High level of efficacy with fewer complications and less blood loss compared to reconstructive approaches
+- Can be performed under regional or, in some cases, local anesthesia — desirable for women with serious medical comorbidities
+- Can be performed with uterus in place (LeFort colpocleisis) or in patients with prior hysterectomy (colpectomy)
+- Concomitant hysterectomy can be performed if required, although this may increase the risk of complications
+
+### From [[breen-2018]]
+**Colpocleisis as management option for radiation-induced [[Vesicovaginal Fistula|VVF]]**
+- Colpocleisis is one of three management options for radiation-induced VVFs (alongside conventional repair with interpositional flap and urinary diversion)
+- By closing the lower vagina away from the irradiated area, tissues with better blood supply are utilized, making healing more likely
+- However, if the whole vagina has been radiated, tissues may still fail to heal
+- If the vagina looks pale, it is worth attempting colpocleisis; if tissue appears like slough, it is likely not worth attempting
+- Generally considered a safe and straightforward procedure that is well accepted by patients
+
 ## Clinical Practice
 Colpocleisis is an underutilized procedure that offers excellent outcomes for appropriately selected patients. It is particularly valuable for elderly women with advanced prolapse and significant comorbidities. Preoperative counseling must clearly address the irreversibility of the procedure and the permanent loss of vaginal coital function. Preoperative gynecologic screening (Pap, HPV, endometrial evaluation) should be completed before Le Fort procedures since cervical/uterine access is severely limited postoperatively.
 
@@ -85,3 +122,4 @@ Colpocleisis is an underutilized procedure that offers excellent outcomes for ap
 - [[Pelvic Organ Prolapse]] — primary condition treated
 - [[Native Tissue Repair]] — alternative vaginal approach preserving vaginal function
 - [[Stress Urinary Incontinence]] — concomitant anti-incontinence procedures often added
+- [[Vesicovaginal Fistula]] — colpocleisis as management option for radiation-induced VVF

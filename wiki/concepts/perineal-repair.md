@@ -3,7 +3,7 @@ title: "Perineal Repair"
 aliases: ["perineorrhaphy", "perineal plication", "perineal body repair"]
 category: "procedures"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Posterior Colporrhaphy]]", "[[Levator Plication]]", "[[Colpocleisis]]", "[[Rectocele]]", "[[Perineal Membrane]]", "[[Levator Ani]]"]
-sources: ["[[meriwether-2020]]", "[[ferrando-2023]]", "[[delancey-1999]]"]
+sources: ["[[meriwether-2020]]", "[[ferrando-2023]]", "[[delancey-1999]]", "[[haylen-2022]]"]
 last_updated: 2026-04-03
 ---
 
@@ -65,6 +65,42 @@ Perineal repair (perineorrhaphy) is the approximation of the muscular/tendon com
 - A perineal [[Rectocele|rectocele]] occurs when the perineal body has separated from the Level II supports — must be addressed by reuniting the separated fibers of the perineal membrane, not by plicating the rectovaginal fascia
 - Loss of perineal membrane connection allows the [[Levator Ani|levator ani]] muscles to move apart; reuniting the separated ends restores muscles to their normal positions
 - The connective tissue of the perineal body can recover from stretching (as with cervical dilation during labor) as long as there is no mechanical disruption — mechanical disruption of this connective tissue during birth is the mechanism that prevents healing
+
+### From [[haylen-2022]]
+**Cadaver anatomy + histology of perineorrhaphy specimens (n=50) + anatomical outcomes (n=50)**
+
+**Proposed simple perineorrhaphy technique:**
+- Excise the perineal gap (PG) — the thinned-out medial area where the labia minora meet the perineum, representing obstetric damage — and reconstitute to achieve a preobstetric appearance
+- The PG is the area of the perineum most affected by vaginal deliveries: thinning occurs anteriorly, medially, and inferiorly
+
+**Histological safety (n=50 excised specimens):**
+- Excised perineorrhaphy specimens (mean width 2.7 cm, mean depth 1.5 cm) consisted of squamous epithelium with loose underlying connective tissue
+- **No important structures** (ligaments, muscles) were found histologically — excision is safe
+- Macroscopically: no significant abnormality
+- Microscopically: only 6/50 (12%) completely normal; 44/50 (88%) showed minor changes:
+  - Mild keratosis: 24 (48%)
+  - Inflammation: 24 (48%)
+  - Scarring in connective tissue: 17 (34%)
+  - [[Lichen Sclerosus|Lichen sclerosus]]: 6 (12%)
+- 60% had multiple changes; 43% had both epithelial and connective tissue abnormalities
+- The 88% rate of histological changes likely represents PB disruption, episiotomy sequelae, and other childbirth perineal trauma
+
+**Anatomical outcomes (n=50 consecutive posterior repairs):**
+
+| Marker | Pre-OP (cm) | Post-OP (cm) | Change |
+|---|---|---|---|
+| Perineorrhaphy width (PW) | 2.9 (1.5–5.5) | 0.0 | 100% ↓ |
+| Perineorrhaphy depth (PD) | 1.6 (0.8–2.0) | 0.0 | 100% ↓ |
+| Perineal length (PL) | 2.9 (1.5–4.5) | 3.7 (2.0–5.5) | 27.6% ↑ |
+| Mid-perineal thickness (MPT) | 0.7 (0.4–1.1) | 1.1 (1.0–1.6) | 57.1% ↑ |
+| Genital hiatus (GH) | 3.9 (2.3–6.5) | 2.7 (2.0–4.5) | 30.8% ↓ |
+| Total posterior vaginal length | 9.2 (6.0–12.5) | 8.9 (5.7–11.5) | 3.3% ↓ |
+| Total vaginal length | 7.5 (3.5–11.5) | 7.2 (4.0–9.5) | 4.0% ↓ |
+| Posterior vestibule length | 1.7 | 1.7 | 0.0% |
+
+- **Key finding**: Considerable anatomical benefits with minimal impact on vaginal length; PVL unchanged, confirming the procedure is confined to the perineal area
+- Level III provides the second greatest posterior vaginal defect (PG mean 2.9 cm) after Level I (mean 6.0 cm)
+- The authors propose perineorrhaphy should be a routine component of posterior POP repair to provide Level III support and reduce recurrence
 
 ## Clinical Practice
 Perineal repair is frequently performed at the end of posterior vaginal wall repairs and obliterative procedures. When performed concurrently with posterior colporrhaphy, both procedures should be specified separately — "colpoperineorrhaphy" or "colpoperineoplasty" should NOT be used to designate both procedures together. The specific perineal body components integrated should be documented in the operative report.

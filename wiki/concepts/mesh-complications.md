@@ -2,8 +2,8 @@
 title: "Mesh Complications"
 aliases: ["mesh adverse events", "mesh-related complications", "transvaginal mesh complications"]
 category: "conditions"
-related: ["[[Pelvic Organ Prolapse]]", "[[Patient-Reported Outcomes in Urogynecology]]", "[[Sacrocolpopexy]]", "[[Postmarket Surveillance]]", "[[Surgical Innovation and Technology Adoption]]"]
-sources: ["[[siddiqui-2020]]", "[[augs-2013]]", "[[tarnay-2023]]", "[[acog-2017]]", "[[augs-sufu-2021]]", "[[andy-2025]]", "[[acog-augs-2019]]", "[[rardin-2020]]", "[[erekson-2023]]", "[[chang-2025]]", "[[nygaard-2004]]", "[[chen-2007]]", "[[brubaker-2008b]]", "[[bradley-2008]]", "[[cundiff-2008]]"]
+related: ["[[Pelvic Organ Prolapse]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]", "[[Sacrocolpopexy]]", "[[Postmarket Surveillance]]", "[[Surgical Innovation and Technology Adoption]]"]
+sources: ["[[siddiqui-2020]]", "[[augs-2013]]", "[[tarnay-2023]]", "[[acog-2017]]", "[[augs-sufu-2021]]", "[[andy-2025]]", "[[acog-augs-2019]]", "[[rardin-2020]]", "[[erekson-2023]]", "[[chang-2025]]", "[[nygaard-2004]]", "[[chen-2007]]", "[[brubaker-2008b]]", "[[bradley-2008]]", "[[cundiff-2008]]", "[[albo-2012]]", "[[nygaard-2013]]", "[[barber-2016]]", "[[kobashi-2017]]", "[[shah-2020]]", "[[nager-2021]]", "[[chernyak-2021]]"]
 last_updated: 2026-04-03
 ---
 
@@ -303,7 +303,7 @@ This is the definitive document referenced in [[siddiqui-2020]] as the planned A
 **Anterior trocar risks (bladder and obturator vessel injury):**
 - Anterior superior trocar to bladder: mean 0.7 cm (95% CI, 0.5-0.9); no perforations
 - Anterior inferior trocar to bladder: mean 1.3 cm (95% CI, 0.8-1.9)
-- Both anterior trocars within 0.8 cm of medial branch of [[Obturator Region Anatomy|obturator vessels]]; 1 of 32 trocar passes penetrated the vessel
+- Both anterior trocars within 0.8 cm of medial branch of [[obturator-anatomy|obturator vessels]]; 1 of 32 trocar passes penetrated the vessel
 - Anterior superior trocar to ureter (at bladder insertion): 2.5 cm (95% CI, 2.0-2.9)
 
 **Posterior trocar risks (rectal and vascular injury):**
@@ -333,6 +333,75 @@ This is the definitive document referenced in [[siddiqui-2020]] as the planned A
 - Multifilament vaginal sutures may theoretically increase bacterial ascension risk to the mesh, though the study lacked power to confirm
 - Polyester (Mersilene) and polypropylene mesh had similar erosion rates (7.5% vs 5.1%, both P = .49)
 
+### From [[albo-2012]]
+**TOMUS Trial — 24-Month [[Midurethral Sling|MUS]] Mesh Complication Data (Retropubic vs Transobturator)**
+- Mesh exposure rates at 24 months were not significantly different between retropubic (4.4%) and transobturator (2.7%) groups (p=0.26)
+- Temporal pattern differed by approach: retropubic slings had more mesh exposures in the first 12 months, while transobturator slings had more in the 13-24 month period — underscoring the need for long-term follow-up beyond the first postoperative year
+- Mesh erosion requiring intervention (Grades III-IV): retropubic 3.0% vs transobturator 2.0% (p=0.45) — no significant difference
+- All participants underwent standardized pelvic examination at 24 months specifically to evaluate mesh complications, strengthening the reliability of these exposure/erosion rates compared to studies relying on symptom-driven detection alone
+- Findings are consistent with the ~2% MUS exposure rate cited by [[augs-sufu-2021]] and the 3.6% exposure rate from the [[erekson-2023]] multicenter cohort, supporting that mesh complications after [[Midurethral Sling|MUS]] for [[Stress Urinary Incontinence|SUI]] remain in a low and clinically acceptable range regardless of approach
+
+### From [[nygaard-2013]]
+**Long-term mesh erosion after [[Sacrocolpopexy|abdominal sacrocolpopexy]] (CARE/E-CARE, 7-year follow-up)**
+- Estimated probability of mesh erosion by Kaplan-Meier: **10.5% (95% CI 6.8, 16.1) at 6.18 years** (time of last reported erosion)
+- By year 2 (CARE): 3 suture erosions and 17 mesh erosions; by year 7 (E-CARE): 6 additional mesh erosions and 1 suture erosion
+- Total 23 women with mesh erosions (11 urethropexy, 12 no urethropexy — no difference by treatment group)
+- Erosions occurred with all mesh types placed
+- Management of 23 mesh erosions: 15 underwent excision in the OR (13 vaginal, 2 abdominal), 4 treated with estrogen cream, 4 asymptomatic
+- All suture erosions managed by office excision
+- **New erosions continued to appear throughout the follow-up period** — demonstrates ongoing risk beyond the early postoperative period and mandates long-term surveillance
+- 11/36 (31%) of additional pelvic floor surgeries by year 7 were for mesh complications
+
+### From [[barber-2016]]
+**BMJ 2016 Clinical Review — Regulatory context and indications for vaginal mesh**
+- FDA issued two public health notifications regarding vaginal mesh for [[Pelvic Organ Prolapse|POP]]: 2008 and 2011
+- Erosion/exposure of mesh into the vagina or other viscera is the most common mesh-specific complication
+- Complications from mesh include vaginal bleeding, pelvic pain, dyspareunia, and bowel or bladder dysfunction
+- 2014: Scottish government called for suspension of synthetic mesh use for POP; UK MHRA concluded benefits of POP mesh devices outweigh risks — illustrating divergent regulatory responses
+- Over the five years preceding 2016, vaginal mesh device use declined substantially worldwide; many devices are no longer commercially available
+- Vaginal mesh repair should be performed by specialists and reserved for high-risk patients: recurrent prolapse (particularly anterior segment) or medical comorbidities precluding more invasive or lengthier open and endoscopic procedures
+- Transabdominal mesh ([[Sacrocolpopexy|sacrocolpopexy]]) is NOT under similar scrutiny — lower mesh complication risk and a more favorable risk-benefit profile
+
+### From [[kobashi-2017]]
+**AUA/SUFU Guideline — Mesh counseling and avoidance requirements**
+- **Statement 10**: Prior to selecting synthetic [[Midurethral Sling|MUS]] procedures for the surgical treatment of [[Stress Urinary Incontinence|SUI]], physicians **must** discuss the specific risks and benefits of mesh as well as the alternatives to a mesh sling, including the FDA safety communication (Clinical Principle)
+- Physicians should not place a mesh sling if the urethra is inadvertently injured at the time of planned MUS procedure (Statement 15, Clinical Principle) — given risks of mesh erosion when placed near fresh incision
+- Physicians should not utilize synthetic MUS in patients undergoing concomitant urethral diverticulectomy, repair of urethrovaginal fistula, or urethral mesh excision (Statement 18, Clinical Principle) — mesh should not be placed in close proximity to fresh opening into the genitourinary tract
+- **Statement 19**: Physicians should strongly consider avoiding mesh in patients at risk for poor wound healing — radiation therapy, significant scarring, severe atrophy, poor tissue quality (Expert Opinion); compromised vaginal epithelium is critical in prevention of mesh exposures
+- Diabetic women planning sling surgery should be counseled regarding higher risk for mesh erosion and reduced effectiveness compared with non-diabetic counterparts
+
+### From [[shah-2020]]
+**Cadaver study (n=16; TOT subset n=4) — anatomic risks of thigh dissection for TOT mesh excision**
+- Thigh dissection for refractory TOT-related groin pain requires navigating variable muscular and intricate neurovascular anatomy of the medial thigh
+- The TOT mesh passes through the gracilis tendon (100%), obturator externus (100%), and variably through adductor magnus (75%) and adductor brevis (25%) — mesh excision involves sequential detachment of these muscles from the pubis and inferior pubic ramus
+- The closest obturator nerve branch was a median of 20 mm from the mesh (range 5–31 mm); deeper disseminating branches within adductor muscles traveled as close as 5 mm from the sling trajectory
+- Sensory afferents (L1–L4 lumbar nerves) and motor efferents of the obturator nerve travel along the superficial and deep surfaces of the adductor muscles and may be disrupted during excision; these neuromuscular connections are typically not reapproximated
+- Although no postoperative sensory or motor deficits have been reported in the limited available literature on thigh dissection for mesh excision, the risks should be considered and discussed with patients preoperatively
+- Mesh resection should be a last resort for refractory TOT-related groin pain (see [[obturator-anatomy|Obturator Region Anatomy]] for full anatomic measurements)
+
+### From [[nager-2021]]
+**SUPeR Trial — 5-Year Mesh Safety Data for Uphold LITE Hysteropexy (PFDN, N=183 safety population)**
+
+- Mesh exposure rate: **8% (7/91)** — unchanged from 3-year report; all 7 exposures discovered by 18 months (3 at 6 weeks, 3 at 6 months, 1 at 18 months)
+- Management: all treated with vaginal estrogen cream; 1 patient had office mesh trimming; only 2 exposures still present at 60 months
+- **No mesh exposures required reoperation** through 5 years of follow-up
+- Mesh erosion: 0/91 (0%)
+- Midurethral sling mesh exposure: 0/43 (0%) in hysteropexy group vs 2/47 (4%) in hysterectomy group
+- No vaginal scarring (3/90 [3%] vs 0/91 [0%], P = 0.12) or vaginal shortening (0% both) attributable to mesh
+- Granulation tissue >12 weeks was significantly **less** common in the mesh hysteropexy group than the native tissue hysterectomy group: 1% vs 12% (P = 0.003)
+- Suture exposure >12 weeks also **less** common: 3% vs 21% (P < 0.001)
+- The 8% exposure rate was similar to or slightly lower than the 12% rate in a 2016 Cochrane Review of [[Transvaginal Mesh|transvaginal mesh]] for prolapse
+- These data provide the longest RCT follow-up of a transvaginal mesh device for POP and demonstrate that mesh exposure in this specific application was manageable and stable over time
+
+### From [[chernyak-2021]]
+**Post-operative imaging for mesh/sling complications (SAR/AUA/AUGS opinion):**
+- Imaging is most valuable in patients that present with recurrent pelvic floor dysfunction or with complications of surgery and are unaware of the type of repair procedure they have had, when operative records are not available for review, or in patients with persistent symptoms after reported sling or mesh removal
+- Imaging is extremely useful for pre-surgical planning prior to removal and allows for more informed patient counseling about expected benefits and risk of injury to surrounding structures
+- **[[MR Defecography|MRI]]**: superior to [[Pelvic Floor Ultrasound|ultrasound]] for detection of retropubic and distant components or complications of urethral slings and mesh; can detect superior extension of infection along [[Sacrocolpopexy|SC]] mesh with concomitant osteomyelitis at sacrum; can detect fistulae, abscesses, bladder wall erosion of sling material in retropubic space; detects SC mesh detachment (discontinuity or thinning); superior for assessment of proximity of synthetic material to bladder base or rectal wall
+- **[[Pelvic Floor Ultrasound|Ultrasound]]**: superior to MRI for assessment of mesh components in sub-urethral space; can locate sling material in relation to urethra, predict sling type, and assess for erosion into adjacent structures; sling appears as hyperechoic liner with characteristic mesh weave pattern; can identify multiple slings and assess sling configuration at rest/straining; can identify transvaginal mesh including folding, detachment, and erosion; may differentiate synthetic from biologic/native tissue repair
+- [[Fluoroscopic Defecography|Fluoroscopy]]: limited role — synthetic materials not directly visualized; MRI and ultrasound are more routinely employed
+- MRI and ultrasound are complementary; both examinations may be needed for complete evaluation
+
 ## Clinical Practice
 Management of mesh complications is now guided by the AUGS-IUGA Joint Position Statement ([[rardin-2020]]), which provides evidence-graded treatment algorithms stratified by device type (MUS, TVM, SCP) and complication (exposure, pain, infection). Key principles: (1) asymptomatic type 1 mesh exposure can be observed; (2) when pain and exposure coexist, pain drives management; (3) repetitive trimming is discouraged as it may make complete removal impossible; (4) office-based trimming has high failure rates (50–75%) and surgical intervention is usually required for symptomatic exposures; (5) patients must be counseled that residual pain persists in 18–50% even after excision; (6) mesh removal should never be performed in asymptomatic patients without specific indication. ACOG/AUGS Committee Opinion No. 694 ([[acog-2017]]) provides complementary management guidance. Referral to high-volume FPMRS centers with multidisciplinary expertise is recommended.
 
@@ -351,7 +420,7 @@ Management of mesh complications is now guided by the AUGS-IUGA Joint Position S
 - [[Midurethral Sling]] — most common mesh procedure with specific complication profiles
 - [[Voiding Dysfunction]] — common post-sling complication requiring stepwise management
 - [[Pelvic Organ Prolapse]] — primary condition for which mesh is used surgically
-- [[Patient-Reported Outcomes in Urogynecology]] — PRO tools needed for mesh complication tracking
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — PRO tools needed for mesh complication tracking
 - [[Sacrocolpopexy]] — procedure with specific mesh complication profiles including osteomyelitis
 - [[Postmarket Surveillance]] — surveillance systems whose limitations were exposed by the mesh crisis
 - [[Surgical Innovation and Technology Adoption]] — AUGS framework developed in response to mesh experience

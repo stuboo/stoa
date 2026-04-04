@@ -28,9 +28,10 @@ Process exactly ONE PDF from `hopper/` into a structured markdown file in `sourc
 5. Read remaining PDF pages in chunks of 15 for full content extraction.
 6. Write structured markdown to `sources/{first-author-year}.md` using the format below.
    - If a file with that name already exists (different paper, same first author and year), append a letter: `smith-2024b.md`, `smith-2024c.md`, etc.
-7. Update `sources/INDEX.md` — append one row to the table. Format: `| [[slug]] | title | year | first_author | study_type | doi | tags | summary |`. Use `—` if no DOI is available. The title and first_author columns are required for dedup when DOI is absent.
-8. Move the PDF to `raw/`, flattening the path: `mv hopper/subfolder/file.pdf raw/file.pdf`
+7. **Immediately after writing the source file**, update `sources/INDEX.md` — append one row to the table. Format: `| [[slug]] | title | year | first_author | study_type | doi | tags | summary |`. Use `—` if no DOI is available. The title and first_author columns are required for dedup when DOI is absent.
+8. **Immediately after updating INDEX**, move the PDF to `raw/`, flattening the path: `mv hopper/subfolder/file.pdf raw/file.pdf`
    - If a file with that name already exists in `raw/`, prefix with the subfolder: `raw/subfolder-file.pdf`
+   - **Steps 6→7→8 must happen back-to-back before any other work.** If the session dies after step 6 but before 7 or 8, the source file becomes an orphan. Prioritize completing these three steps as a unit.
 9. If the subfolder in `hopper/` is now empty, remove it to keep hopper clean.
 10. Report: "Ingested {filename} → sources/{slug}.md. {N} PDFs remaining in hopper."
 

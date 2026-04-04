@@ -2,8 +2,8 @@
 title: "Pudendal Neurovascular Bundle"
 aliases: ["pudendal nerve", "pudendal artery", "pudendal vein", "pudendal canal", "Alcock canal"]
 category: "anatomy"
-related: ["[[Levator Ani]]", "[[Paravaginal Repair]]", "[[Sacrospinous Ligament Fixation]]", "[[Birth-Related Pelvic Floor Injury]]", "[[Midurethral Sling]]", "[[Obturator Region Anatomy]]"]
-sources: ["[[ersoy-2004]]", "[[delmas-2005]]", "[[lazarou-2008]]", "[[roshanravan-2007]]", "[[chen-2007]]"]
+related: ["[[Levator Ani]]", "[[Paravaginal Repair]]", "[[Sacrospinous Ligament Fixation]]", "[[Birth-Related Pelvic Floor Injury]]", "[[Midurethral Sling]]", "[[obturator-anatomy|Obturator Region Anatomy]]"]
+sources: ["[[ersoy-2004]]", "[[delmas-2005]]", "[[lazarou-2008]]", "[[roshanravan-2007]]", "[[chen-2007]]", "[[pahwa-2016]]", "[[florian-rodriguez-2016]]", "[[katrikh-2017]]"]
 last_updated: 2026-04-03
 ---
 
@@ -103,6 +103,55 @@ The pudendal neurovascular bundle (pudendal nerve, artery, and vein) courses aro
 - Despite the 2.6 cm mean distance, the ischiorectal fossa is a fat-filled space where bleeding from injured pudendal branches could be difficult to detect before substantial blood loss occurs
 - Compare with [[lazarou-2008]] pudendal nerve-to-IS distance of 0.6 cm: the TVM posterior trocar enters at 2.5 cm medial to IS, maintaining a safer distance from the pudendal nerve than SSLF sutures placed near IS
 
+### From [[florian-rodriguez-2016]]
+**Cadaver study (n=14 female, unembalmed) — gluteal approach nerve distances from ischial spine**
+
+**Pudendal nerve position from gluteal perspective:**
+- In 82% of cadavers, the pudendal nerve was the closest structure to the tip of the ischial spine (median distance 0 mm; range 0-8 mm)
+- In all specimens, the pudendal nerve coursed medial to the ischial spine
+- In the remaining 18%, the internal pudendal artery was the closest structure (median 4 mm; range 0-8 mm)
+- Pudendal nerve width: 4 mm (range, 1.5-8 mm)
+
+**Comparison with other nerves at ischial spine level:**
+- Inferior gluteal nerve: median 28.5 mm (range 6-53 mm) from IS
+- Posterior femoral cutaneous nerve: median 21 mm (range 5-40 mm) from IS
+- Sciatic nerve: median 24 mm (range 13-36 mm) from IS
+- The pudendal nerve is by far the closest nerve to the IS, confirming [[lazarou-2008]] findings
+
+**Clinical implication:**
+- The pudendal nerve's intimate relationship with the ischial spine (median 0 mm distance) means that suture placement too close to the IS risks pudendal nerve injury
+- However, S2 dermatome distribution (posterior thigh) does not match the typical buttock pain pattern after [[Sacrospinous Ligament Fixation|SSLF]], suggesting pudendal nerve injury is not the primary cause of post-SSLF gluteal pain
+- S3/S4 nerve branches coursing between the SSL and sacrotuberous ligament (found in 85% of specimens) are the more likely culprit for gluteal pain
+
+### From [[pahwa-2016]]
+**Case series + literature review — pudendal vascular injury during [[Sacrospinous Ligament Fixation|SSLF]]**
+
+**Pudendal venous plexus as a source of SSLF hemorrhage:**
+- Hypogastric and pudendal venous plexi are the most common venous sources of bleeding during SSLF
+- In the literature review, pudendal vein injury was specifically identified in 2 cases (Carey and Slack; treated with hydrostatic balloon catheter + packing × 48 h) and pudendal artery in 2 cases (Imparato et al, Abdel-Fattah et al; treated with suture ligation)
+- Internal pudendal artery injury identified in 1 postoperative case (Abdel-Fattah et al) — managed by vaginal surgical exploration, evacuation of infralevator hematoma, and suture of injured vessel
+- Venous bleeding may respond to directed vaginal compression (minimum 10 min) and topical hemostatic agents; arterial bleeding may require CT angiography-guided embolization
+- The nonvisual palpation technique commonly used for SSLF poses an additional obstacle to identifying and treating hemorrhage — vascular injuries adjacent to the SSL are not easily accessible via laparotomy
+
+### From [[katrikh-2017]]
+**Cadaver study (n=25 pelvises, 50 hemipelvises) — pudendal nerve and internal pudendal artery distances from Capio-placed sutures**
+
+**Pudendal nerve:**
+- Median distance from suture 1: 27.1 mm (range 9.6–37.7; CI 21.7–29.0)
+- Median distance from suture 2: 28.6 mm (range 11.2–38.5; CI 23.9–31.1)
+- Associated with the **lateral third** of SSL in 67% (31/46), middle third in 24%, medial third in 9%
+- 67% of pudendal nerves began just above the lateral third of the SSL
+- Originates where S3 gains contributions from S2 and S4
+
+**Internal pudendal artery:**
+- Median distance from suture 1: 30.0 mm (range 13.6–47.3; CI 24.6–31.3)
+- Median distance from suture 2: 31.8 mm (range 15.4–47.3; CI 27.7–34.9)
+- 61% located just superior to ischial spine; width 4.0 mm (range 1.8–7; CI 3.6–4.2)
+
+**Key finding:**
+- The pudendal nerve was **farther** from placed sutures than the nerves to coccygeus and [[Levator Ani|levator ani]], confirming that pelvic floor motor nerves are at higher entrapment risk than the pudendal nerve during [[Sacrospinous Ligament Fixation|SSLF]]
+- Sutures placed at traditional two-fingerbreadth distance (~20–25 mm from IS) did not damage any neurovascular structures
+
 ## Clinical Practice
 Suture placement during [[Paravaginal Repair|paravaginal repair]] should not extend closer than 1.5–2 cm to the ischial spine to avoid pudendal neurovascular injury. Beyond 2 cm anteriorly, the pudendal bundle is more remote from the surgical field and suture placement is safer. Similarly, [[Sacrospinous Ligament Fixation|sacrospinous ligament fixation]] sutures should be placed at least 2 cm medial to the ischial spine to minimize pudendal nerve injury risk. Pudendal nerve injury during vaginal delivery contributes to [[Birth-Related Pelvic Floor Injury|pelvic floor denervation]] and long-term pelvic floor dysfunction.
 
@@ -117,5 +166,6 @@ Suture placement during [[Paravaginal Repair|paravaginal repair]] should not ext
 - [[Sacrospinous Ligament Fixation]] — pudendal nerve at risk during suture placement
 - [[Birth-Related Pelvic Floor Injury]] — pudendal denervation from vaginal delivery
 - [[Midurethral Sling]] — outside-in TOT approach protects pudendal nerve via bone; inside-out carries risk
-- [[Obturator Region Anatomy]] — pudendal pedicle lies 1 cm below obturator foramen border
+- [[obturator-anatomy|Obturator Region Anatomy]] — pudendal pedicle lies 1 cm below obturator foramen border
 - [[Inferior Rectal Nerve]] — variant arising directly from sacral plexus (not from PN) present in 40% of cadavers
+- [[Coccygeus-Sacrospinous Ligament Complex]] — pudendal nerve courses over superior border with no space in 71%

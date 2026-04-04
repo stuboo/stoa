@@ -3,8 +3,8 @@ title: "Microscopic Hematuria"
 aliases: ["MH", "asymptomatic microscopic hematuria", "AMH", "microhematuria"]
 category: "diagnostics"
 related: ["[[Pelvic Organ Prolapse]]", "[[Female Bladder Pain Syndrome]]", "[[Recurrent Urinary Tract Infection]]"]
-sources: ["[[jeppson-2021]]", "[[acog-augs-2017]]"]
-last_updated: 2026-04-02
+sources: ["[[jeppson-2021]]", "[[acog-augs-2017]]", "[[barocas-2020]]"]
+last_updated: 2026-04-03
 ---
 
 # Microscopic Hematuria
@@ -58,6 +58,55 @@ Microscopic hematuria (MH) is the presence of >=3 red blood cells per high-power
 - **Key recommendation:** In low-risk, never-smoking women <50 without gross hematuria and with <25 RBC/HPF, urinary tract malignancy risk ≤0.5% — evaluation may cause more harm than benefit
 - **Female-specific contamination sources:** menstruation, urogenital tract atrophy, [[Pelvic Organ Prolapse]]
 
+### From [[barocas-2020]]
+**AUA/SUFU Guideline — Systematic review of 5 SRs and 91 primary studies (2010–2019)**
+
+This is the current definitive guideline for MH evaluation, introducing a **risk-stratification system** that replaces the one-size-fits-all approach of the 2012 AUA guideline.
+
+#### Definition (Statements 1–2)
+- MH defined as >3 RBC/HPF on microscopic evaluation of a single, properly collected specimen (Strong Recommendation; Grade C)
+- Dipstick alone is insufficient — positive dipstick must prompt formal microscopy (Strong Recommendation; Grade C)
+
+#### Initial Evaluation (Statements 3–8)
+- History and physical exam focusing on risk factors for malignancy, medical renal disease, and gynecologic/non-malignant genitourinary causes
+- **Anticoagulation does NOT change evaluation** — patients on antiplatelet/anticoagulant agents should receive the same workup (Strong Recommendation; Grade C)
+- Gynecologic sources (vaginal atrophy, [[Pelvic Organ Prolapse]]) may confound MH diagnosis — clinicians can consider catheterized urine specimens in these women
+- Repeat UA after resolution of diagnosed gynecologic or non-malignant source; if MH persists, perform risk-based urologic evaluation
+- UTI-attributed hematuria requires post-treatment UA with microscopy to confirm resolution (Strong Recommendation; Grade C)
+- Refer for nephrology evaluation if proteinuria, dysmorphic RBCs, cellular casts, or renal insufficiency present; risk-based urologic evaluation should still proceed
+
+#### AUA Microhematuria Risk Stratification System (Statement 9)
+
+| Low (ALL criteria met) | Intermediate (ANY one criterion) | High (ANY one criterion) |
+|---|---|---|
+| Women <50 yrs; Men <40 yrs | Women 50-59 yrs; Men 40-59 yrs | Women or Men ≥60 yrs |
+| Never smoker or <10 pack-years | 10-30 pack-years | >30 pack-years |
+| 3-10 RBC/HPF on single UA | 11-25 RBC/HPF on single UA | >25 RBC/HPF on single UA |
+| No risk factors for urothelial cancer | Additional risk factors for urothelial cancer | History of gross hematuria |
+| | Previously low-risk, no prior eval, 3-25 RBC/HPF on repeat UA | Previously low-risk, no prior eval, >25 RBC/HPF on repeat UA |
+
+**Additional urothelial cancer risk factors:** irritative LUTS, prior pelvic radiation, prior cyclophosphamide/ifosfamide chemo, family history of urothelial cancer or Lynch Syndrome, occupational benzene/aromatic amine exposure, chronic indwelling foreign body.
+
+#### Risk-Based Evaluation (Statements 10–16)
+- **Low-risk:** Shared decision-making — repeat UA within 6 months OR cystoscopy + renal ultrasound (Moderate Recommendation; Grade C)
+- **Low-risk with persistent MH on repeat UA:** Reclassify as intermediate or high-risk; proceed with appropriate evaluation (Strong Recommendation; Grade C)
+- **Intermediate-risk:** Cystoscopy + renal ultrasound (Strong Recommendation; Grade C)
+- **High-risk:** Cystoscopy + CT urogram (multiphasic with urothelial imaging preferred) (Strong Recommendation; Grade C)
+  - MR urography if CT urography contraindicated
+  - Retrograde pyelography + non-contrast imaging if both CT and MR contraindicated
+- White light cystoscopy is standard for bladder evaluation (Moderate Recommendation; Grade C)
+- Family history of RCC or genetic renal tumor syndrome (von Hippel-Lindau, Birt-Hogg-Dube, hereditary papillary RCC, hereditary leiomyomatosis RCC, tuberous sclerosis) → upper tract imaging regardless of risk category
+
+#### Urinary Markers (Statements 17–18)
+- **Do NOT use urine cytology or urine-based tumor markers** in initial MH evaluation (Strong Recommendation; Grade C)
+- Cytology may be considered after negative workup for persistent MH with irritative voiding symptoms or CIS risk factors (Expert Opinion)
+
+#### Follow-Up (Statements 19–22)
+- After negative evaluation: repeat UA within 12 months (Conditional Recommendation; Grade C)
+- Prior negative evaluation + subsequent negative UA: may discontinue further evaluation (Conditional Recommendation; Grade C)
+- Persistent/recurrent MH after negative evaluation: shared decision-making regarding additional evaluation
+- Gross hematuria, significant MH increase, or new urologic symptoms after negative evaluation: initiate further evaluation (Moderate Recommendation; Grade C)
+
 ## Definition Variability
 - Most studies used >=3 RBCs/HPF but definitions varied:
   - Some required >=2 occasions with minimum 2-week gap
@@ -69,21 +118,22 @@ Microscopic hematuria (MH) is the presence of >=3 red blood cells per high-power
 ## Clinical Practice
 
 ### Current Guidelines
-- **ACOG/AUGS (2017, [[acog-augs-2017]]):** Asymptomatic, low-risk, never-smoking women aged 35-50 should undergo evaluation only if >25 RBCs/HPF. Based on evidence that malignancy risk ≤0.5% in this group; evaluation may cause more harm than benefit. Encourages future guideline organizations to perform sex-specific analysis
-- **AUA (2012):** MH defined as >=3 RBCs/HPF; recommends evaluation of both upper and lower urinary tracts regardless of gender
+- **AUA/SUFU (2020, [[barocas-2020]]):** Current definitive guideline. Risk-stratified approach based on age, sex, smoking, RBC count, and additional risk factors. Low-risk patients may choose shared decision-making between repeat UA vs cystoscopy + renal US. Intermediate-risk: cystoscopy + renal US. High-risk: cystoscopy + CT urogram. Anticoagulation does not change workup. Do not use urine cytology/tumor markers initially.
+- **ACOG/AUGS (2017, [[acog-augs-2017]]):** Asymptomatic, low-risk, never-smoking women aged 35-50 should undergo evaluation only if >25 RBCs/HPF. Based on evidence that malignancy risk ≤0.5% in this group; evaluation may cause more harm than benefit. Encourages future guideline organizations to perform sex-specific analysis. Predates the AUA/SUFU risk stratification system.
 - **CUA (2009):** Requires positive results on separate occasions; evaluation for patients >=40 with cystoscopy, renal ultrasound, and urine cytology
 
 ### Evaluation Components
-- Lower tract: cystoscopy
-- Upper tract: CT urography, renal ultrasound, or intravenous urography
-- Common benign causes in women to exclude first: infection, calculi, menstruation, vaginal atrophy
+- Lower tract: white light cystoscopy (blue light cystoscopy generalizability to MH population uncertain per [[barocas-2020]])
+- Upper tract by risk: renal ultrasound (low/intermediate risk) or CT urography (high risk per [[barocas-2020]]); MR urography if CT contraindicated
+- Common benign causes in women to exclude first: infection, calculi, menstruation, vaginal atrophy, [[Pelvic Organ Prolapse]]
+- Urine cytology: NOT recommended for initial evaluation; may consider after negative workup for persistent MH with irritative voiding symptoms or CIS risk factors
 
 ## Open Questions
-- Should MH evaluation guidelines be gender-specific given that cancer incidence is 4-fold higher in men for bladder cancer and 2-fold higher for renal cancer?
-- What is the optimal age threshold for initiating MH workup in women?
-- Do risk stratification variables (age, smoking, MH degree) improve PPV enough to justify targeted screening?
-- What are the cost-effectiveness and harms (anxiety, unnecessary procedures) of MH screening in women?
-- Per [[acog-augs-2017]], USPSTF concluded evidence insufficient to assess balance of benefits and harms of screening for bladder cancer in asymptomatic adults; ACOG/AUGS call for sex-specific evidence generation
+- The AUA/SUFU risk stratification system ([[barocas-2020]]) uses age-specific thresholds for men vs women but does not fully separate male/female evaluation pathways. Should MH guidelines be further gender-specific given 4-fold higher bladder cancer incidence in men?
+- Validation of the AUA risk stratification system is needed — the Panel acknowledges variability in risk within each group ([[barocas-2020]])
+- What are the cost-effectiveness and harms (anxiety, unnecessary procedures, radiation) of MH screening in women? CT radiation may cause up to 2% of future malignancies iatrogenically, greatest risk in women <40 ([[acog-augs-2017]])
+- Utility of new automated UA instruments, urinary biomarkers, and enhanced cystoscopy (blue light) for MH populations — recognized as future research priorities ([[barocas-2020]])
+- Per [[acog-augs-2017]], USPSTF concluded evidence insufficient to assess balance of benefits and harms of screening for bladder cancer in asymptomatic adults
 
 ## See Also
 - [[Pelvic Organ Prolapse]] — POP listed as a priori risk factor but insufficient data to assess impact on MH-associated malignancy risk

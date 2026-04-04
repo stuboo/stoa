@@ -3,8 +3,8 @@ title: "Posterior Colporrhaphy"
 aliases: ["posterior vaginal repair", "posterior repair", "posterior colporrhaphy with graft", "posterior vaginal repair with graft", "site-specific posterior vaginal repair", "site-specific posterior colporrhaphy"]
 category: "procedures"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Rectocele]]", "[[Perineal Repair]]", "[[Levator Plication]]", "[[Mesh Complications]]", "[[Endopelvic Fascia]]", "[[Perineal Membrane]]", "[[Levator Ani]]"]
-sources: ["[[meriwether-2020]]", "[[acog-augs-2019]]", "[[delancey-1999]]", "[[kleeman-2005]]", "[[handa-2007]]", "[[bradley-2007b]]"]
-last_updated: 2026-04-03
+sources: ["[[meriwether-2020]]", "[[acog-augs-2019]]", "[[delancey-1999]]", "[[kleeman-2005]]", "[[handa-2007]]", "[[bradley-2007b]]", "[[grimes-2014]]", "[[barber-2016]]", "[[pratt-2018]]", "[[maldonado-2020]]", "[[haylen-2022]]", "[[haylen-2022c]]"]
+last_updated: 2026-04-04
 ---
 
 # Posterior Colporrhaphy
@@ -93,6 +93,56 @@ Four distinct terms for posterior vaginal wall surgery:
 - Resolution rates for pre-existing bothersome symptoms were similar between groups (Table 3, no significant between-group differences)
 - Non-significant trend toward more [[Dyspareunia|dyspareunia]] with posterior repair (33.3% vs 19.3%, P = .07) — consistent with findings from [[handa-2007]]
 - Posterior procedures were at surgeon's discretion, not randomized — confounding by indication is likely (more severe baseline posterior compartment symptoms in the posterior procedure group)
+
+### From [[grimes-2014]]
+**E-CARE: Questioning the need for concomitant posterior repair at sacrocolpopexy**
+- Among women undergoing open abdominal [[Sacrocolpopexy|sacrocolpopexy]] (ASC), concomitant PR was performed at surgeon's discretion in 29/90 participants
+- PR types: sacrocolpoperineopexy with perineorrhaphy (76%), perineorrhaphy alone (21%), sacrocolpoperineopexy only (3%)
+- **Women with baseline posterior prolapse (Ap≥0) who did NOT receive PR had 96% sustained anatomic resolution at 5 years from apical suspension alone**
+- The +PR group had the highest reoperation rate (14%, 4/29 underwent repeat PR) and recurrent pPOP rate (27% of those with baseline pPOP)
+- Only 31% of the +PR group had both pPOP and [[Obstructed Defecation|OD]] symptoms at baseline; 38% had neither — indicating the decision to perform PR was not consistently symptom- or anatomy-driven
+- All 4 women who required reoperation in the +PR group had received concomitant PR at the index procedure
+- The decision to perform concomitant PR was not standardized; PR technique, posterior graft arm length/width, and suture number for sacrocolpoperineopexy were not protocolized
+- **Supports a conservative approach**: deferring concomitant posterior repair at the time of ASC may limit surgical duration and morbidity without compromising posterior compartment outcomes
+
+### From [[barber-2016]]
+**BMJ clinical review on pelvic organ prolapse**
+
+- Posterior colporrhaphy success rates for correcting posterior vaginal prolapse: **80–95%**
+- Resolution or improvement in bowel symptoms can be expected in most women after posterior colporrhaphy and pelvic reconstruction
+- New bowel symptoms develop in **11%** of women after posterior colporrhaphy
+- Polypropylene mesh has not been associated with improved outcomes for posterior vaginal POP surgery and is **not recommended**
+
+### From [[pratt-2018]]
+**Surgical approaches for [[Obstructed Defecation|obstructed defecation]] in the posterior compartment:**
+- **Transvaginal approach** (indication: posterior compartment prolapse): native tissue posterior colporrhaphy with or without site-specific repair, [[Levator Plication|levator plication]]; graft-augmented posterior colporrhaphy
+- **Transanal approach** (indication: posterior compartment prolapse, rectal prolapse, [[Intussusception|rectal intussusception]]): Delorme procedure, transanal rectal resection (STARR), perineal proctosigmoidectomy (Altemeier)
+- **Transabdominal approach** (indication: multicompartment prolapse, rectal prolapse, rectal intussusception): sacral colpopexy/colpoperineopexy, ventral rectopexy ± sigmoidectomy
+- Mesh-augmented posterior repair: 71–88% reduction in [[Defecatory Dysfunction|defecatory symptoms]] at 1 year (digital assistance, straining, incomplete evacuation); symptom improvement remained at 5 years with persistent bowel symptoms in 17–19%
+
+### From [[maldonado-2020]]
+**Cadaver study (n=11) — anatomic basis for what is plicated during posterior repair**
+- Given the absence of a discrete fascial layer between the vagina and rectum in the midsegment, native tissue repair of the posterior vaginal wall in the midsegment likely uses fibromuscular tissue derived from either splitting of the posterior vaginal wall and/or the anterior rectal wall — not a discrete fascial sheet
+- This is consistent with [[kleeman-2005]], who showed the "fascia" used during posterior repair is actually the separated adventitia and fibromuscular wall of the vagina
+- Findings reinforce that the terms "rectovaginal fascia repair" and "rectovaginal septum plication" are anatomically inaccurate descriptions of posterior colporrhaphy
+
+### From [[haylen-2022]]
+**Level III defects and the case for routine perineorrhaphy with posterior repair**
+- Level III (the [[Vaginal Introitus|vaginal introitus]]) provides the second greatest posterior vaginal defect (perineal gap mean 2.9 cm) after Level I (mean 6.0 cm)
+- The authors propose that vaginal introital surgery ([[Perineal Repair|perineorrhaphy]]) should be a key part of surgery for a majority of POP — including as a routine component of posterior repair
+- Including a Level III repair (perineorrhaphy) augments posterior support to simultaneous anterior vaginal and vaginal vault repairs and may reduce POP recurrence
+- See [[Perineal Repair]] for detailed anatomical and histological data supporting this approach
+
+### From [[haylen-2022c]]
+**Review of mid-vaginal surgical anatomy — quantitative posterior repair data (n=300)**
+
+- Posterior Level II ([[Mid-Vagina|MV]]) defects are the smallest: MVL mean 1.3 cm pre-op, reducing to 0.2 cm post-op (85% reduction) — far smaller than Level I (PVVD mean 6.0 cm) and Level III (perineal gap mean 2.9 cm)
+- RVFL (recto-vaginal fascial laxity) mean 1.1 cm; 76% required prererectal plicatory sutures (if RVFL > 0.5 cm)
+- Vaginal skin excision was required in 96% of posterior repairs but limited to <0.5 cm bilaterally in 67% of cases — limiting excision reduces [[Dyspareunia|dyspareunia]] risk
+- If Level I and III defects are simultaneously addressed (SSC for PVVD ≥ 5 cm; perineal gap excision), Level II repair involves smaller dissection and relatively limited work
+- The "cure" of a rectocele does not require extensive dissection or layered repair of a perceived large Level II rectovaginal fascia defect and accompanying extensive vaginal skin excision
+- High cure rates (99% reduction in PVVD — 6.5 to 0.06 cm mean) for Level I defects using SSC
+- Mesh is not recommended in the posterior compartment
 
 ## Clinical Practice
 Posterior colporrhaphy via vaginal approach is the evidence-based standard for symptomatic posterior vaginal wall prolapse. The vaginal approach is superior to transanal approach (Level A). Synthetic mesh and biologic grafts do not improve outcomes and should not be used routinely for posterior repair. If [[Perineal Repair|perineal repair]] and/or [[Levator Plication|levator plication]] are performed concurrently, they should be documented as separate procedures.

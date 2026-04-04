@@ -3,8 +3,8 @@ title: "Recurrent Urinary Tract Infection"
 aliases: ["rUTI", "recurrent UTI", "frequent UTI"]
 category: "conditions"
 related: ["[[Vaginal Estrogen]]", "[[Overactive Bladder]]", "[[Stress Urinary Incontinence]]", "[[Asymptomatic Bacteriuria]]", "[[Urinary Microbiome]]", "[[Antibiotic Stewardship in Urogynecology]]", "[[Preventive Therapy for UTI]]", "[[Genitourinary Syndrome of Menopause]]"]
-sources: ["[[dieter-2021]]", "[[kaufman-2025]]", "[[anger-2019]]"]
-last_updated: 2026-04-02
+sources: ["[[dieter-2021]]", "[[kaufman-2025]]", "[[faubion-2020]]", "[[anger-2019]]", "[[rahn-2014]]", "[[ferrante-2021]]"]
+last_updated: 2026-04-04
 ---
 
 # Recurrent Urinary Tract Infection
@@ -66,12 +66,46 @@ Recurrent urinary tract infection (rUTI) is defined as ≥2 separate episodes of
 - Repeat cultures if symptoms persist after antimicrobial therapy (*Expert Opinion*)
 - Evaluate for alternative diagnoses (OAB, [[Female Bladder Pain Syndrome|bladder pain syndrome]], [[Genitourinary Syndrome of Menopause|GSM]], pelvic floor myofascial pain, vulvar dermatitis) if symptoms persist after microbiological cure
 
+### From [[faubion-2020]]
+**NAMS 2020 Position Statement — Vaginal Estrogen for rUTI Prevention**
+- Recurrent UTI defined as ≥2 culture-proven UTIs in 6 months or ≥3 culture-proven UTIs in 1 year; commonly affects postmenopausal women and is a component of [[Genitourinary Syndrome of Menopause|GSM]]
+- Treatment of GSM with [[Vaginal Estrogen|vaginal ET]] reduces the frequency of recurrent UTIs:
+  - Conjugated equine estrogen cream or low-dose estradiol vaginal ring reduced frequency of recurrent UTIs in a small RCT
+  - Vaginal estriol cream (0.5 mg): significant decrease in UTI episodes per year (0.5 compared with 5.9)
+  - Low-dose estradiol ring: prolonged time to next recurrence and decreased number of recurrences per year (RR 0.64)
+- [[Pessary]] users often advised to use vaginal ET to facilitate pessary use and limit complications (vaginal discharge, erosions); lower discontinuation rates and less vaginal discharge when treated with concurrent vaginal ET
+- [[Ospemifene]] shown to reduce recurrent UTIs in a 6-month retrospective observational study — a potential additional benefit of this oral SERM
+
+### From [[rahn-2014]]
+**SGS Systematic Review — Vaginal Estrogen for UTI Prevention**
+- 14 placebo-controlled studies of [[Vaginal Estrogen|vaginal estrogen]] (n=4,232): UTI frequency was reduced with vaginal estrogen use (moderate-quality evidence)
+- The SGS recommends application of vaginal estrogen for recurrent UTI with or without urogenital atrophy complaints (Grade 1B — one of the strongest recommendations in the guideline)
+- Agents studied for rUTI: estradiol vaginal ring and estriol products
+- Insufficient data to determine whether one vaginal estrogen formulation is superior to another for reducing UTI frequency
+- When vaginal estrogen was compared directly with antibiotic prophylaxis (oral nitrofurantoin 100 mg daily), the antibiotic was superior for preventing symptomatic recurrent infection
+- No data on UTI frequency were presented in the 5 studies comparing vaginal estrogen with systemic estrogen
+
 ### From [[dieter-2021]]
 - Only 33% of women referred for rUTI to urogynecology actually met culture-proven diagnostic criteria
 - Risk factors for culture-proven rUTI: dysuria (aOR 2.27), malodorous urine (aOR 2.96), older age (aOR 1.34/decade), history of gynecologic cancer (aOR 4.07)
 - Most common UTI symptoms at presentation: frequency (50%), dysuria (46%), urgency (43%)
 - First positive cultures predominantly *E. coli* (57%) and *Klebsiella* (14%)
 - Of those treated, 49% had a second UTI, 27% a third — demonstrating the recurrent nature
+
+### From [[ferrante-2021]]
+**Multicenter Single-Blind RCT — Vaginal Estrogen (Ring or Cream) vs Placebo for rUTI Prevention (N=35)**
+- Investigator-initiated, multicenter, single-blind, randomized, placebo-controlled trial at 3 academic FPMRS centers (NCT01958073)
+- Population: postmenopausal women with documented rUTI (≥3 in 1 year or 2 in 6 months by positive culture)
+- Interventions: estradiol ring (2 mg/3 months) vs conjugated estrogen cream (0.312 mg twice weekly) vs placebo cream; 6-month randomized phase followed by 6-month open-label extension
+- **Primary outcome (ITT):** vaginal estrogen 50% (9/18) had UTI at 6 months vs placebo 94% (16/17), P = 0.041
+- **As-treated analysis:** vaginal estrogen 53% (8/15) vs placebo 91% (10/11), P = 0.036
+- **Estradiol ring subgroup:** 38% (3/8) UTI vs placebo 91% (10/11), P = 0.041
+- **Conjugated estrogen cream subgroup:** 71% (5/7) UTI vs placebo 91% (10/11), P = 0.245 (not significant)
+- **Open-label crossover:** women initially randomized to placebo who switched to vaginal estrogen had UTI rates decrease from 90% to 30% (P = 0.042)
+- **Adherence:** estradiol ring 100% at 6 and 12 months vs conjugated estrogen cream 57% at 6 months and 60% at 12 months — adherence likely explains ring's superior efficacy
+- No serious adverse events attributable to study drug
+- This is one of very few RCTs evaluating currently available, commercially prescribed vaginal estrogen formulations at contemporary doses for rUTI prevention
+- This trial's data contributed to the 2022 AUA amendment update that made the pooled vaginal estrogen meta-analysis statistically significant (RR 0.58, 95% CI 0.39–0.87)
 
 ### From [[kaufman-2025]]
 - **Moderate Recommendation; Evidence Level: Grade B** — clinicians should recommend local low-dose [[Vaginal Estrogen|vaginal estrogen]] to reduce rUTI risk in [[Genitourinary Syndrome of Menopause|GSM]] patients

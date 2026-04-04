@@ -3,8 +3,8 @@ title: "Obturator Region Anatomy"
 aliases: ["obturator anatomy", "obturator foramen anatomy", "obturator canal", "obturator nerve", "obturator vessels"]
 category: "anatomy"
 related: ["[[Midurethral Sling]]", "[[Retropubic Vascular Anatomy]]", "[[Arcus Tendineus Fasciae Pelvis]]", "[[Endopelvic Fascia]]", "[[Levator Ani]]"]
-sources: ["[[whiteside-2004]]", "[[bonnet-2005]]", "[[delmas-2005]]", "[[drewes-2005]]", "[[spinosa-2007]]", "[[chen-2007]]"]
-last_updated: 2026-04-03
+sources: ["[[gilroy-1997]]", "[[whiteside-2004]]", "[[bonnet-2005]]", "[[delmas-2005]]", "[[drewes-2005]]", "[[spinosa-2007]]", "[[chen-2007]]", "[[pathi-2009]]", "[[kinman-2017]]", "[[giraudet-2018b]]", "[[shah-2020]]"]
+last_updated: 2026-04-04
 ---
 
 # Obturator Region Anatomy
@@ -13,6 +13,39 @@ last_updated: 2026-04-03
 The obturator region contains the obturator canal, obturator nerve (anterior and posterior divisions), and obturator vessels — all structures at risk during transobturator [[Midurethral Sling|midurethral sling]] placement. The obturator canal is the key anatomic landmark, located on average 4.8 cm from the midpoint of the ischiopubic ramus. The nerve divisions provide a ~3 cm buffer from the trans-obturator device path, while small-caliber obturator vessel branches can lie within 1 cm.
 
 ## Evidence
+
+### From [[gilroy-1997]]
+**Cadaver study (55 cadavers, 105 pelvic sides — 45 U.S., 60 China) — obturator vessel origin variability**
+
+This foundational study established the baseline vascular anatomy of the obturator vessels, demonstrating that the "normal" textbook description (single branch of internal iliac) is actually only one of three common patterns:
+
+**Three branching patterns identified (arteries and veins separately):**
+1. **Normal only** — origin from internal iliac vessel
+2. **Variant only** — origin from inferior epigastric/external iliac vessel
+3. **Both positions** — dual origin present simultaneously
+
+**Obturator artery origin (per pelvic side):**
+
+| Pattern | U.S., % (n=45) | China, % (n=60) |
+|---------|----------------|-----------------|
+| Normal position only | 62 | 67 |
+| Variant position only | 22 | 10 |
+| Both positions | 16 | 23 |
+| **Total with variant artery** | **38** | **33** |
+
+**Obturator vein drainage (per pelvic side):**
+
+| Pattern | U.S., % (n=45) | China, % (n=60) |
+|---------|----------------|-----------------|
+| Normal position only | 18 | 33 |
+| Variant position only | 9 | 10 |
+| Both positions | 73 | 57 |
+| **Total with variant vein** | **82** | **67** |
+
+- The "textbook normal" vein draining solely to the internal iliac occurred in only 18–33% of sides — the dual-drainage pattern with a variant vein crossing the pelvic brim was actually the most common anatomy
+- 70–82% of pelvic sides and 83–90% of whole pelves had at least one variant vessel crossing the pelvic rim
+- The variant vessels cross the superior pubic ramus near the obturator foramen — the same region traversed by transobturator devices
+- These data established the foundation for subsequent studies examining obturator vessel proximity to surgical devices ([[whiteside-2004]], [[bonnet-2005]], [[delmas-2005]], [[chen-2007]])
 
 ### From [[whiteside-2004]]
 **Cadaver study (n=6 bilateral dissections, 12 obturator regions) with MONARC trans-obturator sling placement**
@@ -241,6 +274,103 @@ This study extends obturator anatomy data from [[Midurethral Sling|midurethral s
 **Comparison with midurethral sling data:**
 - The TVM anterior trocars traverse a similar anatomic path as the transobturator sling but enter the space of Retzius (0.3 cm from ATFP), whereas the TOT sling does not enter the space of Retzius ([[whiteside-2004]])
 - TVM anterior trocar-to-obturator vessel distance (0.7-0.8 cm) is comparable to the TOT sling-to-most-medial-vessel distance (1.1 cm, [[whiteside-2004]]) — both are at risk from small obturator branches
+
+### From [[pathi-2009]]
+**Cadaver study (15 fresh female cadavers) — obturator canal and vessel distances from bony landmarks**
+
+**Obturator canal localization:**
+- Superior pubic symphysis to obturator canal: median **6.0 cm** (range 5.6–8.2 cm)
+- Superior pubic ramus to obturator canal (vertical distance): median **1.9 cm** (range 1.3–2.5 cm)
+- Ischial spine to obturator canal: median **6.5 cm** (range 5.5–7.6 cm)
+- The ischial spine was cephalad and deep to the obturator canal in all specimens
+- Compare with [[drewes-2005]]: obturator canal 5.4 cm from pubic symphysis midline — the difference reflects different reference points (Pathi used superior pubic symphysis)
+
+**Obturator vein course and relationships:**
+- Obturator vein was the closest neurovascular structure to the ischial spine: median **3.4 cm** (range 1.8–4.8 cm)
+- The vein coursed superficial to the ischial spine from the obturator canal to its termination at the internal iliac vein
+- In 14/15 specimens, the obturator vein was the closest structure to the ischial spine; in 1 cadaver, the obturator artery was closest (drained into inferior epigastric vein)
+- In 11/12 cadavers examined for vascular origin, the obturator vein joined the internal iliac vein (main obturator vein)
+- In 1 cadaver, the only vein emerging from the obturator canal drained into the inferior epigastric vein — a clinically relevant variant
+
+**Practical localization rule:** The obturator canal can be anticipated approximately 2 cm below the superior pubic ramus at a point 6 cm lateral from the superior pubic symphysis.
+
+### From [[kinman-2017]]
+**Cadaver study (n=11) — obturator bundle proximity to [[Retropubic Colposuspension|Burch colposuspension]] sutures**
+- Obturator neurovascular bundle is the closest neurovascular structure to Burch sutures placed through Cooper's ligament
+- Mean distance from the most lateral Cooper's ligament stitch to the obturator bundle: 25.9 ± 7.6 mm (range 14–44.5 mm)
+- Mean distance from midurethra stitch to obturator bundle: 42.7 ± 9.2 mm (range 10–56 mm)
+- Mean distance from bladder neck stitch to obturator bundle: 38.2 ± 10.5 mm (range 17–58.5 mm)
+- In some cadavers, the obturator bundle was **less than 1.5 cm** from suture sites
+- The obturator bundle is typically covered by pelvic peritoneum and loose areolar tissue, obscuring its location — particularly relevant for laparoscopic/robotic approaches where depth perception is altered
+- Compare with [[muir-2003]]: TVT needle to obturator vessels was 3.2 cm (range 1.6–4.3 cm); Burch lateral Cooper's stitch to obturator bundle is 2.59 cm (range 1.4–4.45 cm) — similar proximity from a different retropubic procedure
+
+### From [[giraudet-2018b]]
+**Cadaver MRI 3D reconstruction — obturator internus as pelvic landmark**
+
+- The endopelvic part of the obturator internus muscle was traced and reconstructed in 3D
+- The iliococcygeus subdivision of the [[Levator Ani|LAM]] inserts on the internal obturator muscle up to the ischial spine
+- The obturator internus serves as a key anatomic landmark for identifying the origin of the iliococcygeus muscle in 3D modeling and cross-sectional imaging
+
+### From [[shah-2020]]
+**Cadaver study (n=16 unembalmed female cadavers; TOT placement subset n=4 bilateral) — medial thigh muscular and neurovascular anatomy relative to TOT trajectory**
+
+This study extends obturator region anatomy into the medial thigh compartment, characterizing the muscles and nerve branches the TOT traverses — critical for surgeons managing refractory groin pain requiring thigh dissection for mesh excision:
+
+**Medial thigh anatomic landmarks (n=12 bilateral, measured from midpoint of subpubic arch):**
+
+| Structure | Supine Averaged, mm (range) | Lithotomy Averaged, mm (range) |
+|---|---|---|
+| Adductor longus muscle | 38 (26–51) | 37 (26–50) |
+| Gracilis muscle | 21 (16–26) | 21 (17–26) |
+| Obturator nerve at exit from obturator canal | 56 (49–62) | 58 (51–63) |
+| Adductor longus tendon length | 26 (12–53) | 26 (12–53) |
+| Adductor longus tendon width | 17 (14–21) | 16 (14–29) |
+| Gracilis tendon length | 29 (15–55) | 28 (15–56) |
+| Gracilis tendon width | 44 (33–68) | 45 (31–68) |
+| Obturator nerve width at canal exit | 5 (4–7) | 5 (4–7) |
+| Femoral vein to obturator nerve at canal | 23 (15–36) | 26 (15–34) |
+
+- No differences in muscular topography or anatomic measurements between supine and lithotomy positions or in relation to BMI
+- Compare with [[whiteside-2004]]: gracilis 2.3 cm from ramus midpoint ≈ Shah's 21 mm from subpubic arch — consistent despite different reference points
+- Notable variation in adductor longus tendon length (12–53 mm) and gracilis tendon width (31–68 mm), even between sides of the same cadaver
+
+**Obturator nerve branching in the medial thigh:**
+- Obturator nerve divides into anterior and posterior branches shortly after exiting the obturator canal
+- Anterior branch: splits into smaller branches perforating adductor brevis and adductor longus muscles
+- Posterior branch: penetrates the gracilis, adductor brevis, adductor magnus, and obturator externus muscles
+- Consistent with [[spinosa-2007]] nerve division anatomy; extends the mapping into disseminating branches within each muscle
+
+**TOT mesh passage through medial thigh structures (n=4 bilateral, outside-in Obtryx II):**
+
+| Structure | Traversed |
+|---|---|
+| Gracilis tendon | 4/4 (100%) |
+| Obturator externus muscle | 4/4 (100%) |
+| Obturator membrane (anteromedial aspect) | 4/4 (100%) |
+| Adductor magnus | 3/4 (75%) |
+| Adductor brevis | 1/4 (25%) |
+| Adductor longus muscle or tendon | 0/4 (0%) |
+
+- Compare with [[whiteside-2004]] outside-in route: gracilis → adductor brevis → obturator externus → obturator membrane. Shah's data confirms consistent gracilis penetration but shows adductor magnus involvement (75%) is more common than adductor brevis (25%) for outside-in
+- Compare with [[bonnet-2005]] inside-out route: adductor magnus → adductor brevis (7/10) → gracilis — the order and frequency of muscle penetration differ between approaches
+
+**TOT mesh distances to neurovascular structures (n=4 bilateral):**
+
+| Structure | Median (range), mm |
+|---|---|
+| Midpoint of subpubic arch to mesh | 42 (30–47) |
+| Obturator nerve at obturator canal to mesh | 36 (30–44) |
+| Closest obturator nerve branch to mesh | 20 (5–31) |
+
+- The closest obturator nerve branch was a median of 20 mm from the mesh, but ranged as close as **5 mm** — closer than the main trunk distances reported by [[whiteside-2004]] (anterior nerve 2.6 cm, posterior nerve 2.5 cm) or [[bonnet-2005]] (mean 26.2 mm)
+- This discrepancy reflects that Shah measured to the smallest disseminating branches within adductor muscles, while prior studies measured to the main anterior/posterior divisions
+- Although no nerve branches were found on the superficial surfaces of adductor longus or gracilis muscles in proximity to the TOT track, deeper branches traveled as close as 5 mm — slight deviation of the trocar could disrupt these smaller branches
+
+**Implications for mesh excision:**
+- Sling excision involves reflection of the gracilis, adductors longus and brevis, and obturator externus muscles through sequential detachment from the body of the pubis and inferior pubic ramus
+- Sensory afferents of the first through fourth lumbar nerves and motor efferents of the obturator nerve travel along the superficial and deep surfaces of the adductor muscles and may be disrupted during excision
+- These neuromuscular connections are typically not reapproximated during the procedure
+- Although no postoperative deficits in sensory or motor function have been reported in the limited available literature, potential risks should be considered before thigh dissection for groin pain
 
 ## Clinical Practice
 When placing a transobturator [[Midurethral Sling|midurethral sling]], the device passes 2.3 cm inferior-medial to the obturator canal with nerve branches ~2.5–2.6 cm away but vascular tributaries as close as 1 cm. The obturator nerve provides a reasonable safety buffer because its divisions track parallel to the femoral axis (away from the device), but the variable vascular anatomy — with small branches splintering unpredictably — represents the primary anatomic risk. High lithotomy positioning rotates neurovascular structures laterally, which may increase the safety margin.

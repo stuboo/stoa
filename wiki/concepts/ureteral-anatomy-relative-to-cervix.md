@@ -3,7 +3,7 @@ title: "Ureteral Anatomy Relative to the Cervix"
 aliases: ["ureter-to-cervix distance", "ureteral course near cervix", "ureter and cardinal ligament"]
 category: "anatomy"
 related: ["[[Iatrogenic Ureteral Injury]]", "[[Intraoperative Cystoscopy]]", "[[Endopelvic Fascia]]"]
-sources: ["[[hurd-2001]]", "[[gemer-2007]]"]
+sources: ["[[hurd-2001]]", "[[gemer-2007]]", "[[odegard-2015]]", "[[jackson-2019]]"]
 last_updated: 2026-04-03
 ---
 
@@ -44,6 +44,33 @@ The ureters cross from the posterior pelvis to the bladder base by passing throu
 - **Age**: no correlation (r=0.002, p=NS) — consistent with [[hurd-2001]]
 - **Fat thickness**: weak inverse correlation (r=0.1, p=0.02) but not significant on logistic regression
 - **Key implication**: cervical enlargement from pathology (fibroids, cervical lesions) pushes the ureters closer, particularly the left ureter, making preoperative CT measurement clinically valuable for these patients
+
+### From [[odegard-2015]]
+**CT urogram study quantifying left-right ureteral asymmetry relative to pelvic midline and cervix (n = 95)**
+
+- **Study design**: Retrospective review of 95 CT urograms in adult women without pelvic pathology (Loyola University Medical Center, 2012–2013); excluded prior hysterectomy, pelvic masses, fibroids, adnexal cysts >2 cm, malignancy
+- **Cervix displaced leftward**: mean 2.4 mm to the left of pelvic midline (P = 0.028; 95% CI 0.3–3.0 mm)
+- **Left ureter more lateral from pelvic midline**:
+  - At sacral promontory: left 36.5 mm vs right 32.3 mm (difference 4.2 mm, P = 0.000)
+  - At cervix: left 40.2 mm vs right 37.5 mm (difference 2.7 mm, P = 0.001)
+- **Ureters symmetric relative to cervix**: after adjusting for cervical deviation, left 37.5 mm vs right 39.8 mm (P = 0.220) — no significant difference
+- **Left ureter more anterior**:
+  - At sacral promontory: right ureter 3.1 mm more anterior (P = 0.000)
+  - At cervix: left ureter 1.9 mm more anterior (P = 0.012)
+- **No effect of age, BMI, or ethnicity** on ureteral position — consistent with [[hurd-2001]] and [[gemer-2007]]
+- **Key interpretation**: the ureters are equidistant from the cervix itself, but because the cervix is displaced leftward from the pelvic midline, the left ureter is closer to the surgeon's operative field as defined by pelvic landmarks. The 2–4 mm asymmetry is within the width of a Heaney clamp (2–4 mm) and the thermal spread zone of bipolar (2.2 mm at 1 sec) and monopolar (3.5 mm at 1 sec) devices.
+- This finding helps explain why **70–80% of iatrogenic ureteral injuries involve the left ureter**
+
+### From [[jackson-2019]]
+**Cadaveric dissection study (n=30 gross, 5 histologic) — ureteral relationship to cervix and parametrium**
+
+- Ureter attached to posterior abdominal wall peritoneum and medial leaf of broad ligament until passing under the uterine artery in all specimens
+- Closest distance from ureter to uterine isthmus: median **1.7 cm** (range 1.0–3.0 cm right, 1.0–2.9 cm left) — measured in 20 specimens with uteri in situ
+- Transection of the [[Cardinal Ligament|cardinal ligament]] (anterior parametrium) revealed the ureter positioned **atop the posterior portion of the parametrium**, which was continuous with lateral and inferior extensions of the [[Uterosacral Ligament|USL]]
+- The ureter coursed through a "ureteral tunnel" within the parametrium before entering the bladder wall — the connective tissue of this tunnel was predominantly adipose tissue
+- Uterine artery crossover to bladder wall distance: 3.3±0.7 cm (right), 3.2±0.4 cm (left) — this is the segment within the parametrium closest to the cervix
+- Substantial injury risk when clamps placed beyond 1.5 cm lateral to uterine isthmus or 1 cm lateral to vaginal cuff, corroborating findings from [[hurd-2001]]
+- Complements the CT-based measurements of [[hurd-2001]] and [[gemer-2007]] with direct cadaveric dissection data
 
 ## Clinical Practice
 The 2.0–2.3 cm mean distance provides a quantitative basis for longstanding surgical principles:

@@ -2,8 +2,8 @@
 title: "Postpartum Sexual Function"
 aliases: ["postpartum sexual dysfunction", "postpartum dyspareunia", "sexual function after delivery"]
 category: "conditions"
-related: ["[[Dyspareunia]]", "[[Obstetric Anal Sphincter Injury]]", "[[Fecal Incontinence]]", "[[Pelvic Floor Muscle Training]]", "[[Patient-Reported Outcomes in Urogynecology]]"]
-sources: ["[[brubaker-2008]]"]
+related: ["[[Dyspareunia]]", "[[Obstetric Anal Sphincter Injury]]", "[[Fecal Incontinence]]", "[[Pelvic Floor Muscle Training]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]"]
+sources: ["[[brubaker-2008]]", "[[wallace-2019]]"]
 last_updated: 2026-04-03
 ---
 
@@ -52,6 +52,10 @@ Childbirth is associated with short-term dyspareunia and other sexual complaints
 - Women with anal sphincter laceration can be counseled that although resumption of activity may be delayed, sexual function quality is expected to be comparable to other delivery types by 6 months
 - [[Pelvic Floor Muscle Training|Kegel exercises]] were associated with higher rates of sexual activity resumption, supporting their recommendation postpartum
 
+### From [[wallace-2019]]
+- 2018 meta-analysis (15 RCTs on postpartum [[Pelvic Floor Muscle Training|PFPT]]): pooling from 4 RCTs showed reduced unsatisfactory sexual function up to 12 months postpartum (RR 0.48) in women who received structured PFPT
+- Evidence level: Moderate (Table 2 evidence summary)
+
 ## Open Questions
 - Lack of prepregnancy baseline sexual function data — some observed dysfunction may represent return to pre-existing conditions rather than delivery-related injury
 - PISQ-12 validity in younger postpartum women without pelvic floor disorders has not been established
@@ -64,4 +68,4 @@ Childbirth is associated with short-term dyspareunia and other sexual complaints
 - [[Obstetric Anal Sphincter Injury]] — delays resumption but does not worsen function quality
 - [[Fecal Incontinence]] — fecal urgency shows trend toward reduced sexual activity
 - [[Pelvic Floor Muscle Training]] — associated with higher resumption rates
-- [[Patient-Reported Outcomes in Urogynecology]] — PISQ-12 used for sexual function assessment
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — PISQ-12 used for sexual function assessment

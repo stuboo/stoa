@@ -3,7 +3,7 @@ title: "Voiding Dysfunction"
 aliases: ["urinary retention", "incomplete bladder emptying", "bladder outlet obstruction", "postoperative voiding dysfunction"]
 category: "conditions"
 related: ["[[Midurethral Sling]]", "[[Mesh Complications]]", "[[Postoperative Urinary Retention]]", "[[Voiding Trial]]", "[[Catheter Management]]"]
-sources: ["[[acog-2017]]", "[[acog-augs-2014]]", "[[erekson-2023]]", "[[mcdermott-2023]]", "[[hooper-2023]]", "[[cundiff-2007]]", "[[albo-2007]]", "[[burgio-2007b]]"]
+sources: ["[[acog-2017]]", "[[acog-augs-2014]]", "[[erekson-2023]]", "[[mcdermott-2023]]", "[[hooper-2023]]", "[[cundiff-2007]]", "[[albo-2007]]", "[[burgio-2007b]]", "[[richter-2010b]]", "[[albo-2012]]", "[[brubaker-2012]]", "[[wei-2012]]", "[[rosier-2017]]", "[[kobashi-2017]]", "[[goldman-2018]]", "[[wieslander-2020]]", "[[delancey-1997]]"]
 last_updated: 2026-04-03
 ---
 
@@ -86,6 +86,23 @@ Voiding dysfunction encompasses a spectrum of lower urinary tract symptoms rangi
 - The only preoperative [[Urodynamic Testing|urodynamic]] parameter predictive of a successful [[Voiding Trial|VT]] is Qmax >30 mL/s; preoperative maximal flow rate <15 mL/s predicts failure
 - Chronic voiding dysfunction (neurogenic bladder) is an indication for prolonged catheterization rather than voiding trial
 
+### From [[richter-2010b]]
+**TOMUS Trial — Voiding dysfunction by sling route (N=597 RCT)**
+- Voiding dysfunction requiring surgical intervention: retropubic 2.7% (8/298) vs transobturator 0% (0/299), P=0.004
+- All 8 cases of voiding dysfunction requiring surgery occurred in the retropubic group — the most striking safety difference between sling routes
+- Overall voiding dysfunction (grades I–II, including non-surgical): retropubic 3.4% vs transobturator 1.3% (P=0.11)
+- Higher residual volume at discharge (≥100 ml): more common after retropubic sling (P=0.02)
+- Consistent with 2017 Cochrane review finding of 2.9% vs 5.5% voiding dysfunction rates for transobturator vs retropubic ([[mcdermott-2023]])
+- The higher voiding dysfunction rate may relate to the more vertical angle of retropubic sling placement relative to the urethra compared with the more horizontal "platform" configuration of the transobturator approach
+
+### From [[albo-2012]]
+**TOMUS Trial 24-Month Follow-Up — Voiding dysfunction by sling route (N=597 RCT)**
+- Voiding dysfunction requiring surgery: retropubic 3.0% vs transobturator 0% (P=0.002) — a statistically significant difference favoring the [[Midurethral Sling|transobturator]] route
+- This was classified as a Grade III–IV adverse event (requiring surgical intervention)
+- The 12-month TOMUS data ([[richter-2010b]]: retropubic 2.7% vs transobturator 0%, P=0.004) had already shown this trend; the difference remained significant at 24 months with a slightly higher retropubic rate
+- Voiding dysfunction requiring surgery was the most striking safety difference between retropubic and transobturator [[Midurethral Sling|midurethral sling]] routes, persisting across both time points
+- Supports route-specific counseling: women at higher baseline risk for [[Voiding Dysfunction|voiding dysfunction]] may benefit from a transobturator approach to minimize postoperative obstruction risk
+
 ### From [[cundiff-2007]]
 **PESSRI RCT — pessary effect on voiding symptoms (N=134)**
 - Both ring with support and Gellhorn pessaries produced statistically and clinically significant improvement in the obstructive and irritative subscales of the UDI and CRADI — indicating pessaries relieve voiding dysfunction associated with [[Pelvic Organ Prolapse|POP]]
@@ -109,6 +126,56 @@ Voiding dysfunction encompasses a spectrum of lower urinary tract symptoms rangi
 - No differences between Burch and no-Burch groups on any obstructive measure — [[Retropubic Colposuspension|Burch colposuspension]] did NOT cause obstructive voiding symptoms, countering historical concerns
 - De novo bothersome obstructive symptoms: only 5.8% of previously asymptomatic women
 - **Clinical implication**: obstructive voiding in women with [[Pelvic Organ Prolapse|POP]] is largely mechanical (urethral kinking/compression by prolapse); prolapse repair relieves the obstruction; concomitant Burch does not introduce new voiding dysfunction
+
+### From [[wei-2012]]
+**OPUS Trial — Voiding dysfunction with prophylactic retropubic TVT at vaginal prolapse repair (N=337 RCT)**
+- Incomplete bladder emptying at hospital discharge: sling 42.6% vs sham 30.0% (P=0.02)
+- Incomplete bladder emptying at 2 weeks: sling 5.5% vs sham 0.6% (P=0.01)
+- Incomplete bladder emptying at 6 weeks: sling 3.7% vs sham 0% (P=0.01)
+- Urethrolysis for voiding dysfunction: sling 2.4% vs sham 0% (P=0.06)
+- 4 women (2.4%) randomized to sling required surgery for voiding dysfunction in the first year
+- The voiding dysfunction rates with prophylactic TVT at prolapse repair are consistent with those seen in [[Midurethral Sling|MUS]] placement for SUI treatment, confirming this is a significant risk-benefit consideration for [[Occult Stress Urinary Incontinence|prophylactic sling]] counseling
+
+### From [[brubaker-2012]]
+**E-SISTEr — 5-Year Voiding Dysfunction After Fascial Sling vs Burch (N=482)**
+- At 5 years, voiding dysfunction requiring treatment remained more common after [[Pubovaginal Sling|fascial sling]] than [[Retropubic Colposuspension|Burch]]: 7 vs 1 patients
+- Treatments included catheterization (6 sling vs 1 Burch), surgery (4 sling vs 0 Burch), and other interventions (3 sling vs 1 Burch)
+- The voiding dysfunction disparity first seen in 2-year SISTEr data ([[albo-2007]]: 14% vs 2%) persists in the long-term follow-up, continuing almost exclusively in the sling group
+- Despite higher voiding dysfunction, sling patients reported higher overall satisfaction (83% vs 73%, p=0.04) — indicating the continence benefit outweighs the voiding dysfunction cost for most patients
+
+### From [[rosier-2017]]
+**ICS-GUP2016 — New Terminology for Voiding Dysfunction During Urodynamics**
+
+The ICS-GUP2016 introduces several new terms relevant to classifying voiding dysfunction observed during [[Pressure-Flow Study|pressure-flow studies]]:
+
+- **(NEW) "Situational inability to void"** and **"Situational inability to void as usual":** When the attempted voiding during the test has not been representative in the opinion of the examiner. Anxiety, the test situation, and mental state may plausibly influence initiation of the voiding reflex and detrusor function. This term should be used instead of making diagnostic conclusions when test circumstances compromise voiding.
+- **"Underactive detrusor"** and **"acontractile detrusor":** Different from "normal detrusor" during micturition. Contraction during micturition may vary or be variable. No commonly agreed parameter or pattern description exists to clinically quantify these conditions.
+- **(NEW) Normal voiding function:** Flow rate and pressure-rise within normal limits, beginning more or less directly after permission to void, ending with an empty bladder.
+- **"Unsustained contraction"** (waxing and waning) or **"fading contraction":** Pattern descriptions applicable when analysis methods and cut-off values are provided.
+
+These standardized terms help distinguish true voiding dysfunction from test-related artefacts and provide a framework for more precise characterization of detrusor underactivity.
+
+### From [[kobashi-2017]]
+**AUA/SUFU Guideline — Voiding dysfunction considerations in SUI surgery**
+- Voiding dysfunction is a recognized complication of all surgical treatments for [[Stress Urinary Incontinence|SUI]], with higher rates after [[Pubovaginal Sling|PVS]] than [[Midurethral Sling|MUS]] or [[Retropubic Colposuspension|Burch colposuspension]]
+- Non-index patients include those with incomplete emptying/elevated post-void residual and/or voiding dysfunction — these patients may benefit from additional preoperative evaluation including [[Urodynamic Testing|urodynamics]] (Statement 6, Expert Opinion)
+- Elevated PVR per clinician judgment is an indication for additional evaluation before surgical intervention (Statement 2, Expert Opinion)
+- Evidence of significant voiding dysfunction is an indication for additional evaluation before surgical intervention (Statement 2, Expert Opinion)
+- **Outcomes assessment (Statement 24)**: Patients should be asked about ease of voiding/force of stream at 6-month postoperative follow-up; patients with unfavorable outcomes may require additional follow-up
+
+### From [[wieslander-2020]]
+**AUGS Clinical Guidance Document — [[Pregnancy After Pelvic Floor Surgery|Voiding Dysfunction During Pregnancy After Anti-Incontinence Surgery]] (Level III evidence)**
+- Women with [[Midurethral Sling|midurethral]] or [[Pubovaginal Sling|pubovaginal]] slings may be at risk of urethral obstruction during pregnancy, possibly presenting during the second trimester
+- Case report: voiding dysfunction at 18 weeks gestation with complete urinary retention at 25 weeks in a 26-year-old who had undergone 2 prior anti-incontinence procedures (needle suspension + bone anchor pubovaginal sling with bovine collagen mesh)
+- Case report: voiding dysfunction and overflow incontinence at 17 weeks gestation, 2 years after a transobturator MUS; ultimately required sling lysis during the second trimester; developed recurrent [[Stress Urinary Incontinence|SUI]] that persisted 1 year postpartum
+
+### From [[delancey-1997]]
+**Voiding paradox after anti-incontinence surgery:**
+- The goal of [[Stress Urinary Incontinence|SUI]] surgery is to create perfect pressure transmission by permanently fixing the urethra — this sacrifices the ability to void or augment urination by Valsalva maneuver
+- Approximately one-fourth of stress-incontinent women void by increasing abdominal pressure via pelvic floor relaxation; this voiding mechanism is eliminated by surgery that creates a permanently stable suburethral layer
+- In women who previously voided by Valsalva, the [[Detrusor Muscle|detrusor]] must be "reawakened" to contact before complete emptying can occur post-surgery
+- If nerve loss is sufficient that the detrusor cannot be called into action, spontaneous voiding cannot occur — resulting in both stress continence AND need for intermittent self-catheterization
+- This highlights the importance of the dynamic nature of the continence mechanism and its ability to switch between pressure transmission (continence) and voiding function
 
 ## Clinical Practice
 Postoperative voiding dysfunction after MUS follows a predictable course with most cases resolving spontaneously within 6 weeks. Management is stepwise: (1) trial of void before discharge, (2) CIC if retention identified, (3) monitor PVR trajectory, (4) sling loosening/release if no improvement by 2–6 weeks depending on severity. Long-term voiding dysfunction requires comprehensive urodynamic evaluation to distinguish sling obstruction from detrusor dysfunction. Patients must be counseled about the approximately 40% risk of recurrent SUI with sling release.

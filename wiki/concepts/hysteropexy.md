@@ -3,8 +3,8 @@ title: "Hysteropexy"
 aliases: ["uterine preservation", "uterine suspension", "sacrospinous hysteropexy", "sacral hysteropexy", "sacrohysteropexy", "SHP", "USHP", "SSHP", "AAWHP", "anterior abdominal wall hysteropexy", "uterosacral hysteropexy", "Manchester procedure"]
 category: "procedures"
 related: ["[[Pelvic Organ Prolapse]]", "[[Native Tissue Repair]]", "[[Sacrocolpopexy]]", "[[Mesh Complications]]", "[[Uterosacral Ligament Suspension]]", "[[Sacrospinous Ligament Fixation]]", "[[Manchester Procedure]]", "[[Colpocleisis]]"]
-sources: ["[[acog-augs-2019]]", "[[meriwether-2020]]", "[[chang-2025]]"]
-last_updated: 2026-04-02
+sources: ["[[acog-augs-2019]]", "[[meriwether-2020]]", "[[chang-2025]]", "[[barber-2016]]", "[[carberry-2025]]", "[[nager-2019b]]", "[[nager-2021]]", "[[wieslander-2020]]", "[[giugale-2022]]"]
+last_updated: 2026-04-03
 ---
 
 # Hysteropexy
@@ -99,6 +99,138 @@ This is the definitive AUGS guideline on counseling for uterine preservation at 
 **Surgical complications**: 2017 meta-analysis showed similar rates of visceral injuries between UPPS and hysterectomy-based procedures (OR 0.30, CI 0.03–2.79, P = 0.29). Concurrent hysterectomy is a risk factor for vaginal mesh exposure at time of SCP (3.8% for hysteropexy vs 12.8% for SCP with VH). Blood loss and transfusion rates mostly similar, though some meta-analyses show decreased blood loss with UPPS (not clinically significant).
 
 **Health care burden context**: Pelvic floor disorders affect >25% of US women; annual national surgical treatment cost estimated at $1.52 billion; projected to affect 58.2 million women by 2050. Expanding surgical options to include UPPS may lessen barriers to treatment and reduce health care burden.
+
+### From [[barber-2016]]
+**BMJ Clinical Review — Hysteropexy for Uterine Prolapse**
+- In women with uterine prolapse, uterine suspension procedures (hysteropexy) are available for those who wish to preserve uterine function
+- A hysterectomy performed alone without an additional apical suspension procedure is not adequate treatment for uterine prolapse
+- Sacrospinous hysteropexy is one transvaginal approach available for uterine preservation
+- Sacrohysteropexy (abdominal mesh approach) is also available
+
+### From [[nager-2019b]]
+**SUPeR Trial — Primary Results (PFDN, N=175, 3-year follow-up, JAMA 2019)**
+
+This is the primary publication of the SUPeR trial (Study of Uterine Prolapse Procedures Randomized Trial), the only RCT comparing vaginal mesh hysteropexy to vaginal hysterectomy with [[Uterosacral Ligament Suspension|USLS]] with ≥3-year follow-up.
+
+**Design:** 9-center randomized superiority trial; 183 postmenopausal women with symptomatic uterovaginal prolapse beyond the hymen; 175 included in primary analysis (88 hysteropexy, 87 hysterectomy); 97% completed 3-year follow-up.
+
+**Interventions:**
+- Hysteropexy: Uphold LITE transvaginal mesh support system (Boston Scientific)
+- Hysterectomy: VH with [[Uterosacral Ligament Suspension|USLS]] (1 permanent + 1 delayed absorbable suture per side)
+- Concomitant [[Anterior Colporrhaphy|anterior repair]]: 90% hysteropexy vs 71% hysterectomy (P = .002)
+- Concomitant retropubic [[Midurethral Sling|MUS]]: 33% vs 36%
+
+**Primary outcome — composite treatment failure (re-treatment OR prolapse beyond hymen OR bulge symptoms):**
+- Adjusted HR: 0.61 (95% CI, 0.37-1.02; P = .06) — **not statistically significant**
+- 36-month model-estimated failure: **24% hysteropexy vs 36% hysterectomy**
+- 36-month discrete time point failure: 21% vs 27%
+- Point estimate consistently favored hysteropexy but CI was wide and crossed null
+
+**Operative outcomes:**
+- Operative time: 111.5 ± 39.7 min vs 156.7 ± 43.9 min (difference −45.2 min; P < .001)
+- Ureteral kinking managed intraoperatively: 0% vs 7% (P = .01)
+- TVL at 36 months: 8.5 ± 1.1 cm vs 7.7 ± 1.2 cm (P < .001) — longer vaginal length with hysteropexy
+
+**[[Mesh Complications|Mesh exposure]]:** 8% (7/88) hysteropexy; binomial 95% CI 3.3-15.7%; no exposures required reoperation through 3 years
+
+**Adverse events favoring hysteropexy:**
+- Granulation tissue after 12 wk: 1% vs 11% (P = .005)
+- Suture exposure after 12 wk: 3% vs 21% (P < .001)
+
+**Patient-reported outcomes at 36 months — no significant differences:**
+- PGII "much/very much better": 90% vs 89% (P = .93)
+- PFDI adjusted mean change: −79.8 vs −80.1 (P = .97)
+- [[Dyspareunia]] in all treated participants: 10% vs 2% (P = .03) — higher in hysteropexy group
+
+**Masking:** 75% remained masked at 36 months; no between-group difference in masking (P = .46)
+
+**Historical significance:** FDA ordered all transvaginal mesh kits for POP off the US market in April 2019, the same month this trial was published. The Uphold LITE device is no longer commercially available.
+
+### From [[nager-2021]]
+**SUPeR Trial — 5-Year Results (PFDN, N=175, Am J Obstet Gynecol 2021)**
+
+This is the definitive publication establishing superiority of vaginal mesh hysteropexy over vaginal hysterectomy with [[Uterosacral Ligament Suspension|USLS]] — the result that was trending but not statistically significant at 3 years ([[nager-2019b]]) became significant at 5 years.
+
+**Primary outcome — composite treatment failure at 5 years:**
+- **Adjusted HR: 0.58 (95% CI 0.36-0.94, P = 0.03)** — statistically significant
+- Failure rates: hysteropexy **37%** vs hysterectomy **54%**, risk difference **-18%** (95% CI -33% to -3%)
+- Divergence grew progressively: -9% at 1 year → -10% at 2 years → -10% at 3 years → -14% at 4 years → -18% at 5 years
+- 156/175 (89%) completed 5-year follow-up
+
+**Failure patterns demonstrate dynamic nature of success/failure:**
+- Persistent success: 66.7% hysteropexy vs 51.2% hysterectomy
+- Intermittent failure/success: 17.2% vs 26.7%
+- Persistent failure: 16.1% vs 22.1%
+- >60% of intermittent failure/success participants were terminal successes at last evaluation
+- Majority of failures were anatomic only or anatomic+symptomatic; few symptom-only failures
+
+**Patient-reported outcomes at 5 years — no meaningful differences:**
+- PGI-I "much/very much better": 90% vs 96% (P = 0.14)
+- PFDI change: -78.7 vs -83.8 (P = 0.33)
+- POPDI change: -40.6 vs -41.6 (P = 0.59)
+- Only UDI change differed: -23.7 vs -30.2 (P = 0.01), favoring hysterectomy
+- No differences in bowel function, sexual function, QoL, body image, or pelvic pain
+
+**Operative findings (unchanged from 3-year report):**
+- Operative time: 111.5 vs 156.7 min (P < 0.001)
+- Anterior repair: 90% vs 71% (P = 0.002)
+- TVL at 5 years: 8.4 vs 7.5 cm (P < 0.001) — longer vaginal length with hysteropexy
+
+**[[Mesh Complications|Mesh exposure]]:** 8% (7/91) stable from 3 years; all managed conservatively (vaginal estrogen cream, 1 office trimming); only 2 still present at 60 months; no surgical intervention required
+
+**Other safety findings:**
+- Granulation tissue >12 wk: 1% vs 12% (P = 0.003)
+- Suture exposure >12 wk: 3% vs 21% (P < 0.001)
+- New/worsening [[Dyspareunia|dyspareunia]]: 9% vs 2% (P = 0.10)
+- Masking maintained: 70% still masked at 5 years with no between-group difference
+
+**FDA implications:** The demonstrated superiority of the mesh-augmented approach was not evident until after 36 months — the FDA's own benchmark for demonstrating benefit. The 2019 FDA order removing transvaginal mesh for POP from the US market preceded the statistically significant 5-year results. The authors concluded this vaginal mesh hysteropexy procedure should be made available to patients.
+
+### From [[carberry-2025]]
+**AUGS Best Practice Statement — Hysteropexy vs hysterectomy counseling (2025)**
+- Patient preference is important when considering hysterectomy vs uterine preservation for women with uterine prolapse
+- Multicenter RCT of 175 women with uterovaginal prolapse: vaginal hysterectomy with suture apical suspension vs sacrospinous vaginal mesh hysteropexy
+  - 3-year results (2019): trend toward better primary outcomes with sacrospinous mesh hysteropexy, but differences were not statistically significant
+  - 5-year results (2021): sacrospinous hysteropexy with mesh graft had a lower composite failure rate than vaginal hysterectomy with [[Native Tissue Repair|native tissue]] colpopexy
+- Complication rates were low among all subjects; mesh exposure rate was 8% at 5 years, with most resolving without repeat surgery
+
+### From [[wieslander-2020]]
+**AUGS Clinical Guidance Document — [[Pregnancy After Pelvic Floor Surgery|Pregnancy After Hysteropexy]] (Level III evidence)**
+
+**Sacral hysteropexy (SH)**
+- 3 case series and 2 case reports on pregnancy after open or laparoscopic SH
+- 2 case reports of pregnancy after open SH: 1 elective cesarean with "satisfactory" support at 24 months; 1 cesarean for fetal distress at 6 cm cervical dilation, no subjective recurrent prolapse at several years follow-up
+- Among 30 women post-open SH with anterior and posterior polyester mesh, 3 became pregnant 3–6 years postoperatively; all 3 terminated pregnancies, including 2 for fear of recurrent prolapse
+- 2 case reports of pregnancy after laparoscopic SH with posterior polypropylene mesh only: both scheduled cesarean; 1 no recurrence at 1 year; 1 recurrent stage II anterior and posterior prolapse at 2 years postpartum
+
+**Uterosacral ligament hysteropexy**
+- 2 case series: 4 women delivered after laparoscopic uterosacral ligament hysteropexy; all cesarean birth; 3 had no prolapse recurrence at mean 12 months follow-up; 1 recurrence at 11 months requiring repeat repair
+
+**[[Sacrospinous Ligament Fixation|Sacrospinous ligament hysteropexy]]**
+- 1993 case series: 9 pregnancies in 8 women, 1–4 years after surgery; all delivered vaginally; 1 prolapse recurrence postpartum
+- More recent data: 3 women pregnant after sacrospinous ligament hysteropexy; all cesarean; 1 developed prolapse recurrence; 1 no recurrence at 2 years postdelivery
+
+**Safety concerns with mesh**
+- Anterior mesh during SH may be contraindicated in women of childbearing age — mesh could restrict uterine changes required to support the growing fetus
+- Posterior mesh arm may cause pain in the third trimester attributed to tension on the mesh as pregnancy progresses
+- One patient developed increasing mesh pain at 34 weeks requiring preterm cesarean; another had third-trimester mesh pain relieved with a pessary
+
+**Mode of delivery**
+- No reported vaginal deliveries after SH with mesh; theoretical concerns about mesh rigidity over vaginal walls
+- No reported vaginal deliveries after uterosacral ligament hysteropexy
+- Both vaginal and cesarean deliveries described after sacrospinous ligament hysteropexy
+- Because of very limited data, it is not possible to make firm recommendations regarding mode of delivery after hysteropexy procedures
+
+### From [[giugale-2022]]
+**Concomitant [[Midurethral Sling|MUS]] with sacrospinous mesh hysteropexy — 5-year urinary outcomes (Level II)**
+- SUPeR trial secondary analysis: 43 hysteropexy + MUS vs 48 hysteropexy without MUS
+- **No sustained urinary benefit of concomitant MUS with sacrospinous mesh hysteropexy**
+- Significant MUS × visit interaction (p<0.001): transient UDI-6 improvement at 6 weeks only (AMD −9.0, 95% CI −16.0 to −1.9), no differences at any other timepoint
+- No significant differences in UIQ scores (AMD −1.6, 95% CI −5.6 to 2.4, p=0.43) or bothersome urgency leakage (AOR 1.1, 95% CI 0.6 to 1.9, p=0.83)
+- Bothersome stress leakage initially less common without MUS at early timepoints but not significant after 12 months
+- Contrasts with vaginal hysterectomy/[[Uterosacral Ligament Suspension|USLS]] where concomitant MUS showed sustained 5-year benefits
+- Hypothesis: anterior vaginal mesh placement may compromise MUS position or tensioning, altering long-term continence outcomes
+- Supports a staged approach for [[Stress Urinary Incontinence|SUI]] management after mesh hysteropexy
 
 ## Clinical Practice
 Per [[chang-2025]], UPPS should be offered to all patients with a uterus absent pathology (Strong Recommendation, Grade B). Counseling should use the standardized guide (Table 5) comparing hysterectomy-based and uterine-preserving options across surgical success, operative time, risks, recovery, gynecologic health implications, urinary symptoms, sexual function, malignancy detection, and future hysterectomy risk. The VALUS instrument and decision aids should be incorporated into shared decision-making. Patients with uterine preservation must continue cervical cancer screening and be evaluated for any abnormal uterine bleeding. Providers with limited comfort or experience with UPPS should offer referral for second opinion.

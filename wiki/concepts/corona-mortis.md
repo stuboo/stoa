@@ -3,8 +3,8 @@ title: "Corona Mortis"
 aliases: ["crown of death", "aberrant obturator vessels"]
 category: "anatomy"
 related: ["[[Retropubic Vascular Anatomy]]", "[[Arcus Tendineus Fasciae Pelvis]]", "[[Paravaginal Repair]]", "[[Retropubic Colposuspension]]"]
-sources: ["[[ersoy-2004]]", "[[drewes-2005]]"]
-last_updated: 2026-04-03
+sources: ["[[gilroy-1997]]", "[[ersoy-2004]]", "[[drewes-2005]]", "[[pathi-2009]]"]
+last_updated: 2026-04-04
 ---
 
 # Corona Mortis
@@ -13,6 +13,24 @@ last_updated: 2026-04-03
 Corona mortis ("crown of death") is an anastomotic vessel between the obturator and external iliac or inferior epigastric vascular systems, crossing behind the superior pubic ramus. It is clinically significant during retropubic pelvic surgery — particularly when Cooper ligament (pectineal ligament) is used as an alternative anchor point for [[Paravaginal Repair|paravaginal repair]] or [[Retropubic Colposuspension|Burch colposuspension]].
 
 ## Evidence
+
+### From [[gilroy-1997]]
+**Cadaver study (55 cadavers, 105 pelvic sides — 45 U.S., 60 China)**
+
+This is the largest cadaver series examining variant obturator vessels and the study that established the corona mortis as the anatomic norm rather than an anomaly:
+
+- **70–82% of individual pelvic halves** had at least one variant obturator vessel (artery and/or vein) crossing the pelvic rim from the inferior epigastric/external iliac system
+- **83–90% of whole pelves** had at least one variant vessel
+- Only **18–30% of pelvic halves** had NO variant vessel — making absence the true anomaly
+- Variant **veins** were far more common than variant arteries:
+  - Total sides with variant vein: 67–82%
+  - Total sides with variant artery: 33–38%
+- Most common venous pattern (57–73%): dual drainage — a normal vein to the internal iliac AND a variant vein coursing over the pelvic brim to the inferior epigastric vein
+- Most common arterial pattern (62–67%): normal single branch from internal iliac only
+- Bilateral variant veins present in 50–75% of whole pelves; bilateral variant arteries in only 17–20%
+- The authors proposed the term "variant" rather than "aberrant" or "anomalous" given the high frequency — a terminology shift adopted by subsequent studies ([[ersoy-2004]], [[drewes-2005]])
+
+**Key context:** This study examined both arteries and veins simultaneously across two populations, establishing that the venous component of corona mortis is the dominant and most consistently present variant — a finding confirmed by all subsequent urogynecologic cadaver studies.
 
 ### From [[ersoy-2004]]
 **Cadaver study (10 pelvic halves from 5 female cadavers)**
@@ -43,11 +61,20 @@ Corona mortis ("crown of death") is an anastomotic vessel between the obturator 
 
 **Contrast with [[ersoy-2004]]:** Ersoy found corona mortis in 100% (all venous, no arterial) in 10 pelvic halves; Drewes found it in 66.7% but with both arterial and venous components. The difference likely reflects sample size, vessel caliber thresholds, and dissection technique. Both agree that venous connections predominate.
 
+### From [[pathi-2009]]
+**Cadaver study (15 fresh female cadavers) — accessory obturator vessels as corona mortis**
+
+- Accessory obturator veins crossing the superior pubic ramus at the level of the obturator canal were present in **67% of pelvic sides** (16/24 sides examined)
+- These pubic or accessory obturator veins drained into the external iliac vein (88%) or the inferior epigastric vein (12%)
+- Accessory obturator arteries found in **25% of pelvic sides** (6/24 sides): 33% arose from the inferior epigastric artery, 66% from the external iliac artery
+- Prevalence is highly consistent with [[drewes-2005]] (66.7% venous, 33% arterial) despite independent specimens and investigators
+- The high frequency of venous connections (67%) reinforces that corona mortis should be treated as a **normal anatomic variant** rather than an anomaly
+
 ## Clinical Practice
 Surgeons using Cooper ligament as a fixation point during [[Paravaginal Repair|paravaginal repair]] or [[Retropubic Colposuspension|Burch colposuspension]] should anticipate corona mortis at the posterior surface of the superior pubic ramus. Since it is venous and universally present (per this study), injury can cause significant hemorrhage. The variability in branch thickness means that some patients will have more clinically significant vessels than others. Direct visualization and careful hemostasis in this region are essential.
 
 ## Open Questions
-- ~~Prevalence of arterial vs venous corona mortis in larger pelvic surgery-focused cadaver series~~ — Partially answered: [[drewes-2005]] (n=15) shows 60% venous, 33% arterial, 27% both; [[ersoy-2004]] (n=5) found 100% venous. Venous connections predominate, but arterial corona mortis is not rare
+- ~~Prevalence of arterial vs venous corona mortis in larger pelvic surgery-focused cadaver series~~ — Well-established: [[gilroy-1997]] (n=105 sides, largest series) found variant veins in 67–82% and variant arteries in 33–38%; [[drewes-2005]] (n=15) shows 60% venous, 33% arterial, 27% both; [[ersoy-2004]] (n=5) found 100% venous. Venous connections predominate across all studies
 - Whether preoperative imaging can identify clinically significant corona mortis variants
 - Quantitative data on bleeding risk and management when corona mortis is injured during pelvic surgery — [[drewes-2005]] recommends clip/ligate, then tamponade, then vascular surgery consultation or coil embolization
 

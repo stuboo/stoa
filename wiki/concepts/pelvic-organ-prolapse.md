@@ -2,8 +2,8 @@
 title: "Pelvic Organ Prolapse"
 aliases: ["POP", "pelvic prolapse", "genital prolapse"]
 category: "conditions"
-related: ["[[Mesh Complications]]", "[[Patient-Reported Outcomes in Urogynecology]]", "[[AUGS AQUIRE Registry]]", "[[Rectocele]]", "[[Enterocele]]", "[[HCPCS G2211 Longitudinal Care Add-On]]", "[[Sacrocolpopexy]]", "[[Pessary]]", "[[Native Tissue Repair]]", "[[POP-Q Staging]]", "[[Colpocleisis]]", "[[Hysteropexy]]"]
-sources: ["[[siddiqui-2020]]", "[[mamik-2025]]", "[[augs-2013]]", "[[acog-2017]]", "[[andy-2025]]", "[[yurteri-kaplan-2022]]", "[[acog-augs-2014]]", "[[ridgeway-2018]]", "[[acog-augs-2019]]", "[[meriwether-2020]]", "[[chang-2025]]", "[[ferrando-2023]]", "[[hooper-2023]]", "[[hilton-2004]]", "[[cundiff-2007]]", "[[burgio-2007b]]", "[[barber-2009]]"]
+related: ["[[Mesh Complications]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]", "[[AUGS AQUIRE Registry]]", "[[Rectocele]]", "[[Enterocele]]", "[[g2211-longitudinal-care|HCPCS G2211 Longitudinal Care Add-On]]", "[[Sacrocolpopexy]]", "[[Pessary]]", "[[Native Tissue Repair]]", "[[POP-Q Staging]]", "[[Colpocleisis]]", "[[Hysteropexy]]", "[[Cystocele]]", "[[Pubocervical Fascia]]"]
+sources: ["[[siddiqui-2020]]", "[[mamik-2025]]", "[[augs-2013]]", "[[acog-2017]]", "[[andy-2025]]", "[[yurteri-kaplan-2022]]", "[[acog-augs-2014]]", "[[ridgeway-2018]]", "[[acog-augs-2019]]", "[[meriwether-2020]]", "[[chang-2025]]", "[[ferrando-2023]]", "[[hooper-2023]]", "[[hilton-2004]]", "[[cundiff-2007]]", "[[burgio-2007b]]", "[[barber-2009]]", "[[handa-2009]]", "[[lamblin-2016]]", "[[haylen-2016]]", "[[lukacz-2016]]", "[[barber-2016]]", "[[carberry-2025]]", "[[wallace-2019]]", "[[jakus-waldman-2020]]"]
 last_updated: 2026-04-03
 ---
 
@@ -26,7 +26,7 @@ Pelvic organ prolapse (POP) is the descent of one or more pelvic organs (bladder
 - Major limitation: most POP research performed in white women with higher socioeconomic status; generalizability to broader populations unassessed
 
 ### From [[mamik-2025]]
-- Recurrent POP follow-up is an exemplar clinical scenario for [[HCPCS G2211 Longitudinal Care Add-On]] billing — assessing new symptoms, evaluating pessary effectiveness, and rediscussing surgical options meets criteria for a preexisting complex condition requiring longitudinal care
+- Recurrent POP follow-up is an exemplar clinical scenario for [[g2211-longitudinal-care|HCPCS G2211 Longitudinal Care Add-On]] billing — assessing new symptoms, evaluating pessary effectiveness, and rediscussing surgical options meets criteria for a preexisting complex condition requiring longitudinal care
 
 ### From [[augs-2013]]
 - Sacrocolpopexy is considered a highly effective and durable treatment for apical POP (uterine prolapse, posthysterectomy vault prolapse)
@@ -176,8 +176,157 @@ Pelvic organ prolapse (POP) is the descent of one or more pelvic organs (bladder
 - 17% of women reporting bulge symptoms had stage 0 or 1 anatomic support, suggesting that bulge symptoms are not always explained by anatomic prolapse
 - See [[Surgical Success Definitions for POP]] for comprehensive analysis of all 18 definitions
 
+### From [[lamblin-2016]]
+**Literature review (61 studies) — anatomic theories of pelvic organ support and [[Cystocele|cystocele]] pathophysiology**
+
+**Petros's integral theory:**
+- Sagittal ligamentous–fascial support from posterior pubis to S3/4 sacral concavity: pubourethral ligaments → [[Pubocervical Fascia|PCF]] → cervical ring between two [[Uterosacral Ligament|USLs]]
+- Nine indispensable anatomic structures and three muscle forces underlie pelvic organ suspension
+- All pelvic symptoms due to anatomic lesions; direct relationship between anatomic lesion and pelvic symptoms
+- Ligament–fascia failure → destabilizing pelvic–perineal musculature + weakening pelvic organ support → prolapse and dysfunction
+
+**DeLancey's theory refined:**
+- Level-by-level compartment analysis with interdependence between levels 1 and 2
+- Level 1 (sagittal suspension) stretches to pelvic side wall (level 2); linked through cervical ring belonging to apical suspension
+- Continuity between level 3 connective tissue and level 2 via [[Endopelvic Fascia|EF]]
+- Musculofascial support constitutes a hammock (vaginal wall + EF connected to [[Arcus Tendineus Fasciae Pelvis|ATFP]]) on which urethra lies, compressed under abdominopelvic pressure → contributes to urinary continence
+
+**Biomechanical evidence:**
+- Strong correlation between anterior compartment and apex: POP-Q point Ba vs point C (r=0.86; p<0.0005), confirmed by dynamic MRI (r=0.73) — high-grade anterior wall prolapse almost always coexists with apical failure
+- On 3D biomechanical model: degradation of 80% of pubovisceral muscles + 90% of ligamentous complex → severe prolapse with >2 cm exteriorization from hymen ring
+- Vaginal-dome repair can resolve cystocele temporarily, but medial-compartment recurrence likely if [[Pubocervical Fascia|PCF]] is damaged
+- Anteroinferior bladder-base suspension is transverse; posterosuperior PCF support is longitudinal
+
+### From [[handa-2009]]
+**CAPSIS — Postpartum Pelvic Organ Support in Primiparous Women (N=253, 6–12 months postpartum)**
+- 31.2% of primiparous women had [[POP-Q Staging|stage II]] pelvic organ support 6–12 months after first delivery — approximately one-third of young women after their first birth
+- Prolapse to or beyond the hymen: 14% after vaginal delivery with sphincter tear (95% CI 8–22%), 15% after vaginal delivery without sphincter tear (95% CI 9–24%), and 5% after cesarean without labor (95% CI 1–17%)
+- Difference between delivery modes was not statistically significant (Fisher exact p=0.23); 132 women per group would be needed for 80% power to detect 5% vs 15% difference
+- Cesarean delivery was NOT completely protective — 5% still had prolapse beyond the hymen, though anterior wall support was notably better (all 39 cesarean women had point Aa ≥ −2 cm)
+- No clinically significant apical prolapse was observed in any delivery group
+- Results are more encouraging than earlier studies (Sze et al. 52% stage II at 6 weeks, O'Boyle two-thirds at 5–22 weeks), likely because examination occurred later (≥6 months), allowing more recovery
+- Supports the concept that parity is an important risk factor for POP ([[hilton-2004]]), but the relative contributions of pregnancy itself vs vaginal delivery remain unclear
+
+### From [[haylen-2016]]
+**IUGA/ICS Joint Terminology Report for Female Pelvic Organ Prolapse — Consensus Definitions (230+ definitions, 14 rounds of review)**
+
+**Consensus definition of POP:**
+- *Prolapse* (Latin: prolapsus — "a slipping forth"): a falling, slipping or downward displacement of a part or organ
+- *Pelvic organ prolapse (POP)*: primarily a definition of anatomical change — descent of one or more of the anterior vaginal wall, posterior vaginal wall, the uterus (cervix) or the apex of the vagina
+- A **diagnosis of POP** demands clear clinical evidence, starting with a woman having symptoms related to the "downward displacement" of a pelvic organ
+- The **sign of POP** requires correlation with relevant POP symptoms; this correlation most commonly occurs at the level of the hymen or beyond
+
+**Standardized POP symptom categories:**
+- Vaginal prolapse symptoms: vaginal bulging, pelvic pressure, bleeding/discharge/infection, splinting/digitation, POP-related low backache
+- Potential prolapse-related lower urinary tract symptoms: hesitancy, slow stream, intermittency, straining to void, incomplete emptying, post-micturition leakage, position-dependent micturition, urinary retention, increased frequency, urgency
+- Potential prolapse-related anorectal dysfunction: constipation, incomplete bowel evacuation, straining to defecate, anorectal blockage, splinting/digitation, fecal urgency, post-defecatory soiling (NEW term)
+- Potential prolapse-related sexual dysfunction: dyspareunia, obstructed intercourse, vaginal laxity, libido loss
+
+**Key POP diagnoses (symptom + exam ± investigation correlation):**
+- (i) Uterine/cervical prolapse, (ii) Anterior vaginal wall (compartment) prolapse, (iii) Posterior vaginal wall (compartment) prolapse, (iv) Vaginal vault (cuff scar) prolapse
+- Possible prolapse-related diagnoses: voiding dysfunction, recurrent UTI (≥3 symptomatic UTIs in 12 months), defecatory dysfunction, sexual dysfunction
+- Intercurrent diagnoses: urodynamic stress incontinence (occult if only when POP reduced), detrusor overactivity, bladder oversensitivity, detrusor underactivity
+
+**Surgical classification — all POP procedures organized by approach:**
+- I. Vaginal repairs: native tissue (midline fascial plication, site-specific/paravaginal, enterocele) or mesh/graft reinforced (±vault/uterine support)
+- II. Abdominal repairs: with mesh or graft ([[Sacrocolpopexy|sacrocolpopexy]], sacrocervicocolpopexy, [[Hysteropexy|sacrohysteropexy]]) or without (paravaginal repair, suture hysteropexy, uterosacral ligament plication, Moschowitz, Halban, Burch colposuspension)
+- III. Obliterative: [[Colpocleisis|colpocleisis]] (Le Fort partial, Labhardt) and total colpectomy
+
+**Outcome measurement terminology:**
+- Every POP surgery study should report: (i) perioperative data, (ii) subjective/patient-reported outcomes (validated instruments covering prolapse, urinary, bowel, sexual function), (iii) objective outcomes ([[POP-Q Staging|POP-Q]] with absolute values and percentages), (iv) secondary outcomes
+- Surgery type: primary surgery vs further surgery (new site, same site recurrence, complication-related, non-POP-related)
+
+### From [[barber-2016]]
+**BMJ 2016 Clinical Review — Pelvic Organ Prolapse**
+
+**Epidemiology and incidence:**
+- Lifetime risk of POP surgery is 12–19%; >300,000 prolapse surgeries performed annually in the US
+- Anterior vaginal wall prolapse (cystocele) is the most common form — detected 2x as often as posterior compartment prolapse and 3x more often than apical prolapse
+- In most cases of symptomatic POP, prolapse of multiple vaginal segments is noted
+- Incidence among 259 postmenopausal women: 26% (95% CI 20–33%) at 1 year and 40% (95% CI 26–56%) at 3 years; spontaneous resolution occurred in 21% (95% CI 11–33%) at 1 year and 19% (95% CI 7–39%) at 3 years
+- Population-based study of 1,961 adult women: ~3% reported symptomatic vaginal bulging
+
+**Concurrent symptoms:**
+- Cross-sectional study of 237 women with POP: 73% had concurrent urinary incontinence, 86% urinary urgency/frequency, 34–62% voiding dysfunction, 31% fecal incontinence
+
+**Treatment framework:**
+- Treatment is unnecessary for asymptomatic or mild POP; some women with stage 3–4 prolapse have few or no bothersome symptoms
+- Conservative management (pessary, pelvic floor muscle training) should be offered before surgery
+- Surgery is reserved for women with at least stage 2 POP on exam with bothersome symptoms after conservative treatment failure
+
+**Surgical outcomes:**
+- 1 in 8 women with POP undergoes surgery by age 80
+- 13% require a repeat operation within 5 years
+- Up to 29% undergo another prolapse surgery during their lifetime
+
+### From [[carberry-2025]]
+**AUGS Best Practice Statement — Evaluation and Counseling of Patients With POP (2025 update of 2017 original)**
+
+**Prevalence and cost:**
+- NHANES: 3%–6% of US community-dwelling women report bothersome vaginal bulge symptoms
+- Women's Health Initiative: 65% had prolapse stage II or greater; 25% had prolapse to or beyond the hymen
+- 12% of women treated for POP receive [[Pessary|pessaries]]; 14%–15% undergo surgery
+- Annual national cost of prolapse surgery (2016–2018): over $1.5 billion from ~150,000 surgeries
+- US insurance claims: lifetime risk 12.6% by age 80; direct cost >$1 billion in 1997
+
+**Evaluation recommendations:**
+- Vaginal bulging is the most specific symptom for POP on examination
+- [[POP-Q Staging|POP-Q]] examination mandatory to quantify prolapse; endorsed by AUGS, SGS, IUGA, ICS
+- Validated 4-item "simplified" POP-Q closely approximates the 9-item system
+- Enlarged genital hiatus is a predictor of prolapse and risk factor for recurrence after surgery
+- Split speculum exam, inspect for keratinization and ulceration
+- Neurologic exam (S2–4 dermatomes), [[Levator Ani|levator ani]] assessment using Brink Scale (0–5)
+- Palpation of levator ani and obturator internus correlated with subjective prolapse symptoms on POPDI-6; routine examination of hip and pelvic floor muscles recommended
+
+**Natural history:**
+- 10%–20% of women have prolapse stage increase over 2 years with 29% progressing over time
+- Women's Health Initiative: in postmenopausal women, only 11% had increase in maximal vaginal descent by 2 cm or more in 3 years
+- Success and failure are dynamic: nearly one quarter of women fluctuated between success and failure, with 84% satisfying all criteria at final follow-up
+
+**Treatment framework (9 structured recommendations):**
+1. Determine duration/severity of pelvic symptoms and bother
+2. Ask about urinary, bowel, sexual symptoms, and previous treatments
+3. Obtain medical/surgical history including prior pelvic surgery
+4. Perform POP-Q exam and assess pelvic floor muscle function (strength and tenderness with palpation)
+5. Quantify prolapse and confirm exam findings match patient experience
+6. Assess for abnormal vaginal bleeding
+7. Assess bladder function: [[Cough Stress Test|cough stress test]] for [[Occult Stress Urinary Incontinence|OSUI]], PVR for anterior prolapse beyond hymen
+8. Asymptomatic women without urinary retention → expectant management
+9. Asymptomatic women → offer range of interventions based on history and goals
+
+**Counseling:**
+- Patient goals vary; relief of urinary symptoms was the most common goal regardless of prolapse stage
+- Unmet goals associated with dissatisfaction after treatment
+- Women choosing surgery are more likely to achieve goals than those choosing [[Pessary|pessary]]
+- Visual aids help patients understand anatomy and treatment options
+
+**Surgical counseling:**
+- ACS NSQIP risk calculator (riskcalculator.facs.org) recommended for estimating perioperative morbidity/mortality
+- [[Colpocleisis|Obliterative]] vs [[Native Tissue Repair|reconstructive]] surgery: obliterative for women not desiring vaginal intercourse; reconstructive includes native tissue and mesh/graft-augmented approaches
+- 2011 FDA safety communication on transvaginal mesh and 2019 FDA market removal should be discussed
+- Consider patient preference on hysterectomy vs uterine preservation ([[Hysteropexy]])
+
 ## Clinical Practice
 Quality measurement for POP currently relies on process measures rather than outcome measures. The AUGS AQUIRE registry captures some process metrics, but validated PRO outcome tools specific to POP quality measurement are still in development. A unified, concise PRO tool that interfaces with electronic medical records is a stated goal of the field.
+
+### From [[jakus-waldman-2020]]
+**OPTIMAL/E-OPTIMAL Secondary Analysis — Recurrence Risk Factors After Native Tissue Repair (N=374/285)**
+
+- Independent risk factors for composite surgical failure at 5 years after [[Uterosacral Ligament Suspension|ULS]] or [[Sacrospinous Ligament Fixation|SSLF]]: Hispanic ethnicity (aOR 1.92), larger [[Perineal Body|perineal body]] (aOR 1.34), higher pretreatment POPDI score (aOR 1.16)
+- Anatomic failure rate 20.3% at 24 months in E-OPTIMAL
+- Risk factors for worsening urinary symptoms (UDI): more vaginal deliveries (aOR 1.26), lower pretreatment UDI (aOR 0.86)
+- Risk factors for worsening colorectal-anal symptoms (CRADI): older age (aOR 1.03), lower pretreatment CRADI (aOR 0.95)
+- Hispanic ethnicity as a risk factor is notable given the acknowledged underrepresentation of non-White women in POP research ([[siddiqui-2020]]) — may reflect differences in connective tissue biology or access-related confounders
+- Pretreatment POPDI scores are potentially modifiable by treating nonsurgical pelvic floor conditions before prolapse surgery, offering a pathway to reduce composite failure risk
+- Adds to the recurrence risk factor literature alongside BMI, smoking, preoperative Ba, and prior hysterectomy identified in [[chang-2025]] and [[ferrando-2023]]
+
+### From [[wallace-2019]]
+- POPPY trial (multicenter RCT, 23 centers): women with stage I–III POP randomized to [[Pelvic Floor Muscle Training|PFPT]] vs lifestyle pamphlet; PFPT group had significantly greater POP symptom score reduction at 12 months (3.77 vs 2.09, P=0.0053); more controls needed further treatment (RR 2.1, P<0.0001)
+- 2016 meta-analysis (13 RCTs): greater objective POP stage improvement (RR 1.70) and prolapse improvement (RR 5.48) with PFPT
+- 2013 ICI: level 1, grade A evidence to recommend PFMT for POP treatment
+- Perioperative PFPT: 2018 systematic review — no differences in objective surgical failure rates in 3 RCTs; OPTIMAL trial — no benefit of BPMT vs usual care at 2 or 5 years
+- Best outcomes with individualized training and vigorous supervision
+- Evidence level: Strong (nonsurgical POP); Weak (perioperative POP surgery)
 
 ## Open Questions
 - How to develop a single concise PRO measurement tool that captures patient-important concepts (bulge, physical function, sexual function, pain) without requiring a battery of questionnaires
@@ -186,7 +335,7 @@ Quality measurement for POP currently relies on process measures rather than out
 - Optimal outcome measures that meet National Quality Forum benchmarks
 
 ## See Also
-- [[Patient-Reported Outcomes in Urogynecology]] — PRO measurement tools for POP quality
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — PRO measurement tools for POP quality
 - [[Mesh Complications]] — adverse events related to mesh use in POP surgery
 - [[AUGS AQUIRE Registry]] — quality improvement registry incorporating POP data elements
 - [[Rectocele]] — posterior compartment prolapse

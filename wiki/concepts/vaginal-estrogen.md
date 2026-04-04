@@ -3,8 +3,8 @@ title: "Vaginal Estrogen"
 aliases: ["topical estrogen", "local estrogen therapy"]
 category: "pharmacology"
 related: ["[[Recurrent Urinary Tract Infection]]", "[[Genitourinary Syndrome of Menopause]]"]
-sources: ["[[dieter-2021]]", "[[kaufman-2025]]", "[[acog-2017]]", "[[anger-2019]]", "[[faubion-2018]]", "[[alshiek-2022]]", "[[hooper-2023]]"]
-last_updated: 2026-04-03
+sources: ["[[dieter-2021]]", "[[kaufman-2025]]", "[[faubion-2020]]", "[[acog-2017]]", "[[anger-2019]]", "[[faubion-2018]]", "[[alshiek-2022]]", "[[hooper-2023]]", "[[rahn-2014]]", "[[lukacz-2017]]", "[[faubion-2017]]", "[[mitchell-2018]]", "[[ferrante-2021]]", "[[ringel-2020]]"]
+last_updated: 2026-04-04
 ---
 
 # Vaginal Estrogen
@@ -54,6 +54,64 @@ Vaginal estrogen is a topical hormonal therapy recommended as a preventive measu
 - Kaiser Permanente retrospective (n=5,600): mean UTI frequency decreased from 3.9 to 1.8/year (52% reduction, p<.001)
 - Systematic review of 44 papers: local low-dose vaginal estrogen lowered UTI incidence; 14 placebo-controlled studies (n=4232) showed reduced UTI frequency
 - No superiority data for one formulation over another for rUTI prevention
+
+### From [[faubion-2020]]
+**NAMS 2020 Position Statement — Vaginal Estrogen Efficacy, Safety, and Products**
+
+**Efficacy**
+- All FDA-approved vaginal estrogen products have proven efficacy in placebo-controlled RCTs [Level A]
+- 2016 Cochrane review (19 trials): all products alleviated vaginal dryness and [[Dyspareunia|dyspareunia]] with similar efficacy
+- Vaginal estrogen and urinary symptoms: 2014 systematic review (44 RCTs) — moderate-quality evidence for urge incontinence and [[Recurrent Urinary Tract Infection|rUTI]] prevention; low/very-low for dysuria, frequency, urgency, nocturia, and [[Stress Urinary Incontinence|SUI]]
+- Cochrane incontinence review: vaginal ET improves incontinence (RR 0.74; 95% CI 0.64-0.86) but systemic estrogen alone or combined with progestogen worsens incontinence (RR 1.32; 95% CI 1.17-1.48 and RR 1.11; 95% CI 1.04-1.18, respectively)
+- rUTI prevention: estriol vaginal cream 0.5 mg reduced UTI episodes (0.5 vs 5.9/year); low-dose estradiol ring decreased recurrences (RR 0.64)
+- [[Pessary]] users: lower discontinuation rates and less vaginal discharge with concurrent vaginal ET
+
+**Serum Estradiol Levels by Product (highly sensitive assays)**
+- Baseline in untreated postmenopausal women: 3.1–4.9 pg/mL
+- Low-dose vaginal ring (7.5 μg/d): 5–10 pg/mL
+- 10-μg vaginal tablet: 3–11 pg/mL
+- 4-μg vaginal insert (14 days daily): 3.6 pg/mL (not statistically different from placebo at 4.3 pg/mL)
+- 10-μg vaginal insert (14 days daily): 4.6 pg/mL
+- After twice-weekly use for 84 days: no difference in serum estradiol vs baseline or placebo
+
+**Endometrial Safety**
+- In 20 RCTs, 2,983 women exposed to vaginal ET for up to 1 year: 1 endometrial cancer (0.03%) and 12 endometrial hyperplasia (0.4%) — rates similar to baseline population
+- 2016 Cochrane review: no significant differences among vaginal estrogen formulations in endometrial thickness or hyperplasia
+- WHI Observational Study: no increased risk of endometrial cancer in vaginal ET users (1.3 vs 1 case per 1,000 woman-years for users vs nonusers)
+- Progestogen and routine endometrial surveillance NOT recommended in low-risk women [Level B]; women at increased risk of endometrial cancer may warrant surveillance [Level C]
+
+**VTE Risk**
+- VTE not increased with vaginal ET in 2016 Cochrane review, 2020 systematic review, and 3 large observational studies
+- Neither vaginal estrogen nor systemic transdermal ET associated with increased VTE risk
+
+**Cardiovascular and Cancer Risk**
+- WHI Observational Study (~45,000 women): no increased risk of CVD or cancer with vaginal estrogens
+- Nurses' Health Study (~54,000 women): no increase in CVD (total MI, stroke, pulmonary embolism/VTE), hip fracture, or cancer (total invasive, breast, endometrial, ovarian, colorectal)
+- 2019 meta-analysis (58 observational studies, individual participant data, 1992-2018): vaginal estrogen not associated with breast cancer risk
+
+**Product Considerations**
+- Similar efficacy across formulations; choice guided by patient preference
+- Creams: soothing/emollient but messy; can be applied to vulvar and vestibular tissue; dose varies as not packaged as dosing unit
+- Tablets/inserts: convenient, fixed-dose; estradiol inserts require only twice-weekly application after 2-week loading
+- Ring (Estring): set-and-forget delivery replaced every 90 days; can remain in vagina during sexual activity; may change position with bowel movements, Valsalva, or hysterectomy
+- Femring: delivers systemic dose for VMS + GSM — should not be confused with Estring which delivers low-dose for GSM only
+
+**Contraindications**
+- Contraindicated in women with undiagnosed vaginal/uterine bleeding and estrogen-dependent neoplasia; use with caution in women with estrogen-dependent neoplasia
+- FDA product labeling includes boxed warning regarding endometrial cancer, breast cancer, CVD, and probable dementia associated with systemic HT — these risks are highly unlikely given minimal systemic absorption from low-dose vaginal formulations [Level B]
+
+### From [[ferrante-2021]]
+**RCT — Estradiol Ring vs Conjugated Estrogen Cream vs Placebo for rUTI (N=35)**
+- Only RCT comparing 2 currently available, commercially prescribed vaginal estrogen formulations at contemporary doses head-to-head against placebo for [[Recurrent Urinary Tract Infection|rUTI]] prevention
+- **ITT:** vaginal estrogen 50% UTI at 6 months vs placebo 94% (P = 0.041)
+- **Estradiol ring as-treated:** 38% UTI vs placebo 91% (P = 0.041); conjugated estrogen cream: 71% vs 91% (P = 0.245, NS)
+- **Adherence strongly favored the ring:** 100% adherence at 6 and 12 months vs cream 57%/60% — the ring's superior efficacy is likely driven by better compliance
+- **Open-label crossover:** placebo patients who switched to vaginal estrogen had UTI rates drop from 90% to 30% (P = 0.042), reinforcing a causal relationship
+- 80% of placebo crossover patients chose the ring, as did most participants in the open-label phase
+- No QOL differences between groups except EPI (Estimated Percent Improvement) favoring estrogen over placebo (P = 0.004)
+- MESA I and II scores significantly better in ring vs cream group (P = 0.001 and P = 0.022), suggesting better urinary symptom control with the ring
+- This is the trial referenced in the 2022 AUA amendment that tipped the meta-analysis to statistical significance (pooled RR 0.58, 95% CI 0.39–0.87)
+- **Clinical implication:** supports estradiol ring as preferred formulation when adherence is a concern; the ring's set-and-forget delivery eliminates the twice-weekly dosing compliance barrier of creams
 
 ### From [[anger-2019]]
 **AUA/CUA/SUFU rUTI Guideline — Statement 20** (*Moderate Recommendation; Grade B*)
@@ -126,6 +184,27 @@ Vaginal estrogen is a topical hormonal therapy recommended as a preventive measu
 - Frequency, duration, and optimal formulation of vaginal estrogen for pessary care are not established; regional differences in practice, cost, and patient attitudes influence decisions
 - Significant vaginal atrophy causing discomfort at fitting: reasonable to use vaginal estrogen for 2 months before pessary trial
 
+### From [[rahn-2014]]
+**SGS Systematic Review — Comprehensive Efficacy and Safety (44 studies)**
+- **Vaginal estrogen vs. placebo (14 studies, n=4,232):** all commercially available formulations effectively relieve vulvovaginal atrophy symptoms; dryness, dyspareunia, itching/burning improved (moderate-quality evidence); serum estradiol no different from placebo (high-quality evidence); no difference in adverse events vs. placebo
+- **Urinary benefits vs. placebo:** dysuria and urgency improved (low-quality evidence); frequency/nocturia improved (very low-quality); [[Stress Urinary Incontinence|SUI]] improved (low-quality); [[Overactive Bladder|UUI]] improved (moderate-quality); UTI frequency reduced (moderate-quality)
+- **Urodynamic improvements vs. placebo:** increased maximum urethral closure pressure (low-quality), decreased detrusor overactivity (low-quality), increased maximum cystometric capacity (moderate-quality)
+- **Head-to-head comparisons (18 studies, n=2,236):** no clinically significant differences in efficacy or safety between creams, tablets, rings, suppositories, or ovules at typical approved doses; choice may be directed by patient preference, ease of application, or cost (Ungraded guideline)
+- **Exception:** 1.25 mg conjugated estrogen cream daily (2 g) — a higher dose than typical practice — resulted in more patients with serum estradiol above postmenopausal norms compared with 25 mcg estradiol vaginal tablet
+- **Vaginal estrogen vs. systemic estrogen (5 studies, n=226):** similar improvements in vaginal and urinary symptoms; no significant endometrial thickness change; serum estradiol higher with systemic therapy; the SGS suggests vaginal over systemic estrogen when GSM is the only indication (2C)
+- **Estriol + PFMT combination:** when 1 mg vaginal estriol ovule was combined with [[Pelvic Floor Muscle Training|pelvic floor muscle therapy]], the estrogen-plus-muscle therapy arm had superior SUI improvement compared with estriol alone
+- **Endometrial safety across all comparisons:** endometrial cancer extremely rare (1 case in 600 biopsied women on vaginal estrogen, 0.17%); endometrial hyperplasia without atypia in 1 of 32 patients (3.1%) on 25 mcg estradiol tablet at 1 year; hyperplasia with atypia in 2 of 165 (1.2%) in head-to-head studies at 12 weeks
+- **SGS Clinical Practice Guidelines (Table 2):**
+  - Single atrophy complaint → suggest nonhormonal agents or vaginal estrogen (2C)
+  - Multiple atrophy complaints → suggest vaginal estrogen over nonhormonal agents (2C)
+  - Atrophy complaints + UUI → recommend vaginal estrogen (1B)
+  - Atrophy complaints + frequency/nocturia/SUI → suggest vaginal estrogen (2C)
+  - Patient selecting vaginal estrogen → recommend any commercially available formulation at approved doses (1B)
+  - GSM only, no systemic estrogen indication → suggest vaginal over systemic estrogen (2C)
+  - [[Recurrent Urinary Tract Infection|Recurrent UTI]] ± atrophy complaints → recommend vaginal estrogen (1B)
+  - Intact uterus on vaginal estrogen → suggest clinician vigilance for endometrial pathology (Ungraded)
+  - Breast/endometrial cancer history → suggest nonhormonal moisturizer first; may consider low-dose vaginal estrogen after SDM (Ungraded)
+
 ### From [[alshiek-2022]]
 **Synergy with Energy-Based Devices — AUGS EBD Consensus**
 - There may be a benefit to synergistic therapy with vaginal [[Energy-Based Vaginal Interventions|EBDs]] and vaginal estrogen for menopausal dyspareunia, GSM/VVA, vaginal dryness, and vulvar pain (89% Delphi consensus); however, optimal regimen and sequence are unknown
@@ -135,8 +214,57 @@ Vaginal estrogen is a topical hormonal therapy recommended as a preventive measu
 - Another study: greatest improvement in the laser plus estrogen arm vs laser alone or estrogen alone in a pilot of 45 patients over 20 weeks
 - The AUGS EBD writing group did not reach consensus on whether CO₂ laser combined with vaginal estrogen shows improved outcomes over either alone for vaginal atrophy (Q38a, 78% agreement — below 80% threshold)
 
+### From [[faubion-2017]]
+**Mayo Clinic Concise Review — Vaginal ET as Criterion Standard for GSM**
+- Low-dose vaginal ET is the preferred pharmacological treatment if symptomatic GSM is unresponsive to nonprescription therapies; more effective and safer than systemic ET for GSM
+- Women on systemic ET for other menopausal symptoms often have persistent GSM symptoms requiring supplemental vaginal ET
+- With low-dose vaginal ET, systemic absorption is minimal and serum estradiol remains in the postmenopausal range
+- Multiple FDA-approved products with similar efficacy; choice determined predominantly by patient preference:
+  - **Creams**: Estrace (estradiol-17β) 0.5-1 g daily × 2 wk → 0.5-1 g 1-3×/wk; Premarin (CEE) 0.5-1 g daily × 2 wk → 0.5-1 g 1-3×/wk (FDA-approved doses are higher)
+  - **Inserts**: Vagifem/Yuvafem (estradiol hemihydrate) 10 μg daily × 2 wk → 1 twice weekly; TX-004HR (estradiol-17β softgel capsules) 4, 10, or 25 μg — not yet FDA-approved at time of publication
+  - **Rings**: Estring (estradiol-17β, 2 mg, releases ~7.5 μg/day) changed every 90 d — GSM only; Femring (estradiol acetate 12.4 or 24.8 mg, releases 0.05 or 0.1 mg/day) — provides systemic levels for VMS and GSM
+- Improvement may begin within weeks; full benefit requires 8-12 weeks; can be continued as long as needed
+- Observational data reveal no evidence of harm with extended use; clinical trial safety data limited to 1 year
+- Progestogen typically not required; periodic endometrial surveillance considered for women at high risk for endometrial cancer or using higher doses
+- Contraindicated in women with undiagnosed vaginal bleeding; any bleeding during treatment requires pelvic imaging and endometrial biopsy
+- Vaginal ET does not appear to increase venous thromboembolism risk (data on high-risk patients lacking)
+- **In breast cancer survivors**: nonhormonal treatments preferred initially; low-dose vaginal ET may be considered for refractory symptoms after careful risk-benefit discussion; small but significant estradiol increases found with 25-μg tablet (no longer available) and ring in women on AIs; 4-μg capsule showed no difference in serum estradiol vs placebo
+- Common reasons for discontinuation: messiness, inconvenience, vaginal discharge, long-term safety concerns
+- Estrogen creams: soothing/moisturizing but messy, reusable applicators; amount varies as not packaged as dosing unit
+- Estradiol tablets (10-μg): preferred for more controlled dosing; may be unacceptable when low-dose is required (e.g., breast cancer survivors)
+- Sustained-release rings: especially useful for women who prefer not to use a vaginal product every few days
+- Vaginal softgel capsule (TX-004HR): lower serum estradiol concentrations vs equivalent-dose tablets (P=.019 for 10-μg; P<.001 for 25-μg); may minimize systemic exposure
+
+### From [[lukacz-2017]]
+**JAMA review — local estrogen and incontinence (2017)**
+- Local low-dose vaginal estrogens (creams, tablets, rings) are FDA-approved for treatment of vaginal atrophy
+- Systematic reviews suggest modest improvement in urinary incontinence in postmenopausal women
+- No evidence for efficacy of systemic estrogen for any form of urinary incontinence; systemic estrogen may actually worsen incontinence
+
+### From [[mitchell-2018]]
+**RCT: 10-µg Vaginal Estradiol vs Moisturizer vs Placebo for GSM Symptoms (n=302)**
+- Vagifem 10-µg tablet (daily × 2 weeks, then twice weekly) + placebo gel vs placebo tablet + Replens moisturizer vs dual placebo over 12 weeks
+- Neither vaginal estradiol nor moisturizer was superior to placebo for the primary symptom outcome (MBS severity change): estradiol −1.4 vs placebo −1.3 (*P* = .25)
+- Estradiol produced significant biologic tissue effects: vaginal pH ≤5 at 12 weeks in 46% vs 12% placebo (*P* < .001); VMI superficial cells >5% in 57% vs 11% placebo (*P* < .001)
+- These tissue-level changes did not translate to symptom superiority, suggesting the symptomatic placebo response from a well-formulated gel vehicle may be as effective as hormonal treatment for vulvovaginal symptoms
+- FSFI improvement was similar across groups (5.4 vs 4.5, *P* = .64); Lubrication domain showed the greatest improvement in all groups
+- More women in the estradiol group reported "meaningful benefit" (80% vs 65% placebo, *P* = .02)
+- Implication: estradiol's biologic tissue effects may be more relevant for indications where objective mucosal change matters (e.g., [[Recurrent Urinary Tract Infection|rUTI]] prevention, [[Pessary|pessary]] epithelial health) than for subjective vulvovaginal symptom relief alone
+
+### From [[ringel-2020]]
+**AAFP Review — Vaginal Estrogen Preparations and Dosing for GSM**
+- Low-dose intravaginal estrogen is the preferred hormonal treatment for vulvar manifestations of [[Genitourinary Syndrome of Menopause|GSM]] (SORT B)
+- Vaginal estrogen has minimal systemic absorption; does not increase risk of breast cancer, endometrial cancer, or VTE; does not require concurrent progesterone with intact uterus
+- Preparations and dosing:
+  - *Conjugated estrogen cream (Premarin)*: 0.625 mg/g; apply 0.5-2 g intravaginally daily × 21 days then stop 7 days, OR apply 0.5 g 2x/week
+  - *Estradiol cream (Estrace)*: 100 mcg/g; apply 0.5-4 g daily × 2 weeks, then 0.5 g 2x/week
+  - *Estradiol tablet (Imvexxy/Vagifem/Yuvafem)*: 4 or 10 mcg; insert daily × 2 weeks, then reduce to 2x/week
+  - *Estradiol ring (Estring)*: 2 mg ring releasing 7.5 mcg/day; replace every 90 days
+- Alternatives for patients who wish to avoid estrogen: intravaginal prasterone (Intrarosa, synthetic DHEA, FDA-approved for dyspareunia); [[Ospemifene|ospemifene]] (Osphena, oral SERM, FDA-approved for moderate-to-severe dyspareunia and vaginal dryness)
+- Good practice to consult oncologist before prescribing hormonal medication for breast cancer survivors
+
 ## Open Questions
-- Optimal dosing and formulation comparisons needed
+- Optimal dosing and formulation comparisons remain limited; [[ferrante-2021]] provides the only RCT comparing ring vs cream for rUTI but was underpowered (N=35) to detect formulation differences — larger trials needed
 - No head-to-head trials comparing vaginal estrogen to [[Vaginal DHEA]] or [[Ospemifene]]
 - Safety data in estrogen receptor-positive breast cancer patients on aromatase inhibitors continues to evolve (Danish cohort showed HR 1.39 for recurrence with local estrogen + AI)
 - Long-term data beyond 36 weeks for most outcomes are lacking

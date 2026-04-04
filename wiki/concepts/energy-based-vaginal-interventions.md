@@ -3,8 +3,8 @@ title: "Energy-Based Vaginal Interventions"
 aliases: ["vaginal laser", "CO2 laser", "Er:YAG laser", "vaginal radiofrequency", "vaginal rejuvenation", "EBD", "energy-based devices"]
 category: "procedures"
 related: ["[[Genitourinary Syndrome of Menopause]]", "[[Vaginal Estrogen]]", "[[Lichen Sclerosus]]", "[[Stress Urinary Incontinence]]", "[[Fecal Incontinence]]", "[[Credentialing in Urogynecology]]"]
-sources: ["[[kaufman-2025]]", "[[faubion-2018]]", "[[alshiek-2022]]"]
-last_updated: 2026-04-02
+sources: ["[[kaufman-2025]]", "[[faubion-2020]]", "[[faubion-2018]]", "[[alshiek-2022]]", "[[faubion-2017]]"]
+last_updated: 2026-04-04
 ---
 
 # Energy-Based Vaginal Interventions
@@ -26,6 +26,18 @@ Energy-based vaginal interventions include carbon dioxide (CO₂) laser, Erbium-
 - No serious adverse effects reported in any trial arm
 - Of 39 high, serious, or critical RoB publications, the EPC only extracted long-term harms from 15 uncontrolled energy-based studies (all serious or critical RoB due to confounding)
 - **Expert Opinion**: In the context of SDM, clinicians may consider CO₂ laser treatment in patients who are not candidates for, or prefer alternatives to, FDA-approved treatments
+
+### From [[faubion-2020]]
+**NAMS 2020 Position Statement — Energy-Based Therapies for GSM [Level C]**
+- Vulvovaginal energy-based devices (fractional CO₂, Erbium:YAG lasers, radiofrequency) are under investigation for GSM but none have FDA approval for this indication
+- **2018 FDA Safety Communication:** public warning about use of these devices for vaginal cosmetic purposes, stating effectiveness and safety have not yet been established
+- Proposed mechanism: microtrauma causing collagen formation, angiogenesis, and epithelial thickening
+- Several RCTs comparing laser therapy to [[Vaginal Estrogen|vaginal estrogen]]: no treatment was superior to another, and studies were not designed to assess noninferiority
+- Radiofrequency devices are nonablative, emit focused electromagnetic waves heating superficial tissue layers; several RCTs evaluating efficacy for GSM are in progress
+- Adverse events: discomfort during treatments, vaginal scarring, vaginal lacerations on resumption of intercourse, persistent and/or worsening [[Dyspareunia|dyspareunia]]
+- These therapies are costly and generally not covered by insurers
+- **NAMS consensus:** additional randomized, prospective, sham-controlled trials of adequate size and scope are necessary before energy-based therapies can be routinely recommended for treatment of GSM [Level C]
+- Consensus statements from multiple professional societies summarize the small but growing body of evidence as well as concerns about safety
 
 ### From [[faubion-2018]]
 **Laser in Breast Cancer Survivors — NAMS/ISSWSH Consensus**
@@ -113,6 +125,15 @@ Energy-based vaginal interventions include carbon dioxide (CO₂) laser, Erbium-
 **Statements Failing Consensus (12/40)**
 - All non-consensus statements failed due to absence of evidence, not disagreement
 - Notable: EBD vs estrogen/sham for GSM (70%), EBD for OAB+SUI (60%), RF for vaginal laxity (70%), EBD for cancer patients on antiestrogens (70%), VLQ as validated measure (67%), PRP additive role (11%)
+
+### From [[faubion-2017]]
+**Mayo Clinic Concise Review — Laser for GSM (Early Data, 2017)**
+- CO₂ laser: microablative resurfacing activates heat shock proteins → increases vascularity, collagen, extracellular matrix production, and vaginal epithelial thickness
+- 12-week single-group study (n=50): 3 CO₂ pulsed laser treatments 1 month apart → statistically significant improvements in vaginal dryness, burning, itching, dyspareunia, dysuria, and Vaginal Health Index scores (examiner assessments of elasticity, fluid secretion type, pH, epithelial mucosa, and moisture) with few reported adverse effects
+- Erbium:YAG laser: 18-month study (n=50) comparing laser vs intravaginal estriol → laser improved GSM symptoms with minimal adverse effects; benefits more pronounced and longer lasting compared with estriol
+- VELAS (Vaginal Erbium Laser Academy Study) — large international multicenter observational study evaluating laser for GSM and stress urinary incontinence (ongoing at time of publication)
+- FDA had NOT specifically cleared lasers for vulvovaginal atrophy or GSM
+- Authors concluded: longer-term safety and efficacy studies using sham controls needed before laser can be recommended as standard therapy for GSM
 
 ## Clinical Practice
 - Current evidence does not support recommending energy-based interventions for GSM

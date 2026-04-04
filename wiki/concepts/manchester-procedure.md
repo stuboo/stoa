@@ -3,8 +3,8 @@ title: "Manchester Procedure"
 aliases: ["Manchester suspension", "Manchester colpopexy", "MP"]
 category: "procedures"
 related: ["[[Hysteropexy]]", "[[Pelvic Organ Prolapse]]", "[[Sacrospinous Ligament Fixation]]", "[[Uterosacral Ligament Suspension]]", "[[Native Tissue Repair]]"]
-sources: ["[[meriwether-2020]]", "[[chang-2025]]"]
-last_updated: 2026-04-02
+sources: ["[[meriwether-2020]]", "[[chang-2025]]", "[[wieslander-2020]]"]
+last_updated: 2026-04-03
 ---
 
 # Manchester Procedure
@@ -34,6 +34,14 @@ The Manchester procedure (MP) is a vaginal uterine-preserving prolapse surgery t
 
 **Comparison to other uterine-preserving procedures**
 - Comparison of 2 uterine-preserving procedures is outside the scope of the AUGS CPS, but recent positive findings from the Enklaar et al RCT should encourage more robust comparisons between MP and VH-based procedures
+
+### From [[wieslander-2020]]
+**AUGS Clinical Guidance Document — [[Pregnancy After Pelvic Floor Surgery|Pregnancy After Manchester Procedure]] (Level III evidence)**
+- **Modified Manchester** (without cervical amputation): meta-analysis describes 12 vaginal deliveries with 1 documented prolapse recurrence
+- **Traditional (Classic) Manchester** (with cervical amputation): 1951 case series reported a high risk of spontaneous abortions and premature deliveries; only 3 of 14 pregnancies carried to term, all 3 delivered via cesarean birth
+- Women with a history of Traditional Manchester operation may have preterm labor and labor abnormalities
+- No known contraindications to vaginal delivery following either modified or traditional Manchester procedures
+- This is consistent with [[chang-2025]], which noted the Manchester procedure was most likely to result in adverse pregnancy outcomes among all UPPS procedures
 
 ## Clinical Practice
 The Manchester procedure may be as or more effective than vaginal hysterectomy for apical prolapse based on limited evidence. It is particularly relevant for patients with cervical elongation who wish to preserve their uterus. Because the procedure involves trachelectomy, cervical specimens should be sent for pathologic evaluation. Patients considering future pregnancy should be counseled that the MP has higher adverse pregnancy event rates compared to other UPPS procedures.

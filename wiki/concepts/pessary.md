@@ -3,8 +3,8 @@ title: "Pessary"
 aliases: ["incontinence pessary", "incontinence ring pessary", "pessary treatment"]
 category: "procedures"
 related: ["[[Stress Urinary Incontinence]]", "[[Pelvic Organ Prolapse]]", "[[Midurethral Sling]]", "[[Pelvic Floor Muscle Training]]"]
-sources: ["[[hall-2023]]", "[[andy-2025]]", "[[yurteri-kaplan-2022]]", "[[acog-augs-2019]]", "[[hooper-2023]]", "[[cundiff-2007]]", "[[nager-2009]]"]
-last_updated: 2026-04-03
+sources: ["[[hall-2023]]", "[[andy-2025]]", "[[yurteri-kaplan-2022]]", "[[acog-augs-2019]]", "[[acog-augs-2015]]", "[[hooper-2023]]", "[[cundiff-2007]]", "[[nager-2009]]", "[[richter-2010]]", "[[kenton-2012]]", "[[schaffer-2012]]", "[[borello-france-2013]]", "[[haylen-2016]]", "[[barber-2016]]", "[[bo-2017]]", "[[lukacz-2017]]", "[[carberry-2025]]", "[[wu-2021b]]"]
+last_updated: 2026-04-04
 ---
 
 # Pessary
@@ -209,6 +209,136 @@ A pessary is a removable device inserted into the vagina to provide structural s
 - **Vaginal erosion**: pressure on vaginal wall may cause devascularization/erosion in 2–9%; therapy: remove pessary for 2–4 weeks + local [[Vaginal Estrogen|estrogen]]; resolution may occur without estrogen; if problems persist, more frequent changes or different pessary type
 - **Rare complications**: fistula (rare); neglected pessary complications; caregivers of patients with dementia should be aware of regular pessary change schedule
 - Pessary is a low-risk intervention that can be offered to all women considering treatment of POP
+
+### From [[richter-2010]]
+**ATLAS Trial — Continence pessary for [[Stress Urinary Incontinence|SUI]] (N=446 RCT, 12-month follow-up)**
+
+*Pessary arm performance (N=149)*
+- PGI-I "much/very much better" at 3 months: 40% (ITT), 54% (per protocol) — lower than [[Pelvic Floor Muscle Training|behavioral therapy]] (49% ITT, p=0.09)
+- No bothersome SUI (PFDI) at 3 months: 33% (ITT) — significantly lower than behavioral therapy (49%, p=0.006)
+- Patient satisfaction at 3 months: 63% (ITT) — significantly lower than behavioral therapy (75%, p=0.03)
+- ≥75% reduction in UI episodes on bladder diary: 46% — no significant difference from other groups
+- **By 12 months, no differences persisted** between pessary and behavioral therapy on any measure; PGI-I 32%, no bothersome SUI 35%, satisfaction 50%
+
+*Pessary-specific findings*
+- Highest dropout at 3 months (26% vs 15% behavioral, 12% combined; p=0.015)
+- Inadequate continence pessary fit: 8.1% at 3 months, 8.7% cumulatively at 12 months
+- Vaginal discharge was the most common adverse event in pessary users (16% at 3 months); no vaginal erosions
+- 45% of women still using pessary at 1 year
+- In the per-protocol analysis at 12 months, pessary success was comparable to or higher than behavioral therapy (PGI-I 58% vs 53%, satisfaction 91% vs 87%)
+
+*Clinical implication*
+- Pessary is a reasonable first-line non-surgical option for SUI; short-term satisfaction is lower than behavioral therapy, but outcomes equalize by 12 months
+- Combined pessary + behavioral therapy does not provide superiority over single-modality treatment — supports offering a single therapy initially
+
+### From [[kenton-2012]]
+**ATLAS Trial secondary analysis — Pelvic floor symptom bother and HRQOL with incontinence pessary for [[Stress Urinary Incontinence|SUI]] (N=149 pessary arm, 3 months)**
+- All PFDI subscales (UDI, POPDI, CRADI) and PFIQ subscales (UIQ, POPIQ, CRAIQ) improved significantly at 3 months (all p<0.0001, except POPIQ p=0.0003)
+- QUID stress (−4.2±6.2) and urge (−2.0±5.4) scores also improved (both p<0.0001)
+- Improvements were equivalent to [[Pelvic Floor Muscle Training|behavioral therapy]] on all measures — no between-group differences
+- UDI change exceeded MID (−33.9 vs MID of 11); UIQ change exceeded MID (−31.4 vs MID of 16)
+- Notably, prolapse and colorectal symptoms improved even though treatments targeted SUI in women with stage ≤II prolapse — suggests broader pelvic floor benefit from incontinence pessary use
+- Extends [[richter-2010]] by showing that while behavioral therapy had better 3-month bothersome SUI rates, overall pelvic floor HRQOL improvements were equivalent between modalities
+
+### From [[schaffer-2012]]
+**ATLAS Trial secondary analysis — Predictors of continence pessary success for [[Stress Urinary Incontinence|SUI]] (N=446 RCT, 3 months)**
+- Same predictors of success applied to pessary as to [[Pelvic Floor Muscle Training|behavioral therapy]] and combined therapy — no treatment × predictor interactions (all p≥0.05)
+- Postmenopausal status (AOR=2.52), college education (AOR=1.61), no prior UI surgery (AOR=3.15), and <14 incontinence episodes/week (AOR=1.97 for satisfaction) predicted success/satisfaction across all arms
+- Women with prior UI surgery had approximately 3× lower odds of success — possibly due to altered urethral continence mechanism or lower urethral closure pressures reducing pessary effectiveness
+- These predictors can guide counseling but should not exclude patients from a pessary trial, consistent with [[hooper-2023]] recommendation to offer pessary to all symptomatic women
+
+### From [[borello-france-2013]]
+**ATLAS Trial secondary analysis — Effect of combined pessary+behavioral therapy on [[Pelvic Floor Muscle Training|PFM exercise]] adherence (N=296, 12-month follow-up)**
+- Adding an incontinence pessary to behavioral therapy did NOT alter PFM exercise adherence: adherence rates were equivalent in the combined (66.4%) vs behavioral-only (65.5%) groups during supervised intervention (P=.90) and at all follow-up time points (P=.26–.30)
+- Women in the combined group felt PFM exercise was important even with concurrent pessary use — only a small percentage relied on the pessary alone (2.5% at 3 months, 5.9% at 6 months, 6.7% at 12 months)
+- At 12 months, more women in the combined group reported adherence to exercise only (50%) than to both exercise and pessary (30%), suggesting PFM exercise may be perceived as more integral to self-management than the pessary
+- Supports offering combined pessary + behavioral therapy without concern that pessary will undermine exercise motivation
+
+### From [[acog-augs-2015]]
+**ACOG/AUGS Practice Bulletin No. 155 — incontinence pessaries (Level B)**
+- Incontinence pessaries may improve symptoms of stress and mixed UI, but objective evidence regarding effectiveness has not been reported (**Level B**)
+- Believed to control [[Stress Urinary Incontinence|SUI]] symptoms by supporting the urethra and increasing urethral resistance
+- RCT comparing [[Pelvic Floor Muscle Training|behavioral therapy]], incontinence pessaries, and combination in stress-predominant UI: patient satisfaction at 3 months was higher in behavioral-physical therapy group (75%) vs pessary group (63%); combination therapy (79%) not superior to single therapy
+- By 1 year, patient satisfaction decreased to approximately 50% in all groups
+- Pessary may be an effective management option for SUI in women who wish to avoid surgery, are unlikely to adhere to behavioral-physical therapy, or want more immediate symptom control than behavioral-physical therapy provides
+
+### From [[haylen-2016]]
+**IUGA/ICS Joint Terminology Report — Pessary Definitions and Classification**
+
+**Consensus definition:** A device inserted into the vagina to provide structural support to one or more of descending vaginal compartments, i.e., the uterus, anterior vaginal wall (and bladder), posterior vaginal wall (and rectum) and/or vaginal apex (with or without small intestine after a prior hysterectomy)
+
+**Two broad types:**
+- **Support pessaries**: ring, ring with support, Gehrung, Hodge — primarily support via the vaginal fornices and/or under the urethra
+- **Space filling pessaries**: doughnut, gellhorn, cube, inflatable — occupy vaginal space to prevent descent
+
+**Most frequently used pessaries (in order):**
+1. Ring pessary with or without central support
+2. Gellhorn pessary (round solid pessary with a central stem)
+3. Donut pessary (a more space-occupying pessary)
+4. Cuboid pessary (delivers support by suction of the vaginal walls)
+5. Shelf pessary (similar to a Gellhorn but asymmetric)
+
+### From [[barber-2016]]
+**BMJ Clinical Review — Pessary management for [[Pelvic Organ Prolapse|POP]]**
+
+*Mechanism and purpose*
+- Pessaries reduce prolapsed tissue and provide structural support, relieving pressure on the bladder and bowel — can avert or delay surgery
+
+*Pessary types*
+- Most commonly used: ring, ring with support, Gellhorn, and doughnut
+- Ring pessary or ring with support is a good first option for most patients
+- Patients typically unable to remove Gellhorn or donut pessaries on their own — not a good choice for sexually active women
+
+*Fitting success*
+- Successfully fitted in 74% of patients in a prospective study (n=110); 96% of successfully fitted patients received a ring pessary
+- Trial and error is usually necessary to find the correct size and shape
+
+*Symptom and QoL outcomes*
+- POP symptoms and QoL improved more with pessary plus pelvic floor exercises than with exercises alone
+- PESSRI study ([[cundiff-2007]]): ring and Gellhorn pessaries equally effective (~60% completion rate); no significant differences between types on any symptom measure
+
+*Continued use predictors*
+- Predictors of continued pessary use after 1 year: age >65, severe comorbidity, and maintenance of urinary continence
+
+*Complications and follow-up*
+- Risks include vaginal erosions and new bowel/bladder symptoms
+- Examine every 3–6 months to monitor for complications
+
+### From [[bo-2017]]
+- **IUGA/ICS standardized definition:** pessaries are intravaginal devices used to try to restore the prolapsed organs to their normal position and hence to relieve symptoms
+- Pessary types broadly divided into two categories:
+  - **Support pessaries:** ring, ring with support, Gehrung, Hodge, shelf
+  - **Space-filling pessaries:** donut, Gellhorn, cube, inflatable
+- Intravaginal devices may also provide support to the bladder neck and compression to the urethra to correct [[Stress Urinary Incontinence|stress urinary incontinence]] — these include traditional tampons, pessaries, contraceptive diaphragms, and devices designed specifically to support the bladder neck (removable, reusable intravaginal ring or single-use disposable devices)
+
+### From [[lukacz-2017]]
+**JAMA review — ATLAS trial pessary findings (2017)**
+- ATLAS trial (n=446, 9 sites, 3 months): multicenter RCT comparing pessary vs behavioral therapy vs combination for [[Stress Urinary Incontinence|stress incontinence]]
+- PGI-I success: pessary 40%, behavioral therapy 46%, combination 53.3% (P = .49)
+- Satisfaction: pessary 63%, behavioral 75%, combination 79% (P = .03); behavioral therapy and combination were more satisfying than pessary alone
+- At 12 months, 50% overall satisfaction with no differences between groups
+- Over-the-counter vaginal insert devices (e.g., Impressa) may provide an alternative noninvasive treatment, though comparative data are lacking
+
+### From [[carberry-2025]]
+**AUGS Best Practice Statement — Pessary for POP (2025)**
+- Pessaries reduce prolapse symptoms significantly for 60% of women without differentiation between ring and Gellhorn types (consistent with [[cundiff-2007]] PESSRI data)
+- One trial: >90% improvement in bulge symptoms and 50% improvement in urinary symptoms; however 20% developed stress incontinence — important to counsel patients on OSUI risk
+- Unsuccessful fitting characteristics: larger genital hiatus, shorter vaginal length; isolated rectocele also less likely to be successful
+- Women aged 65+ more likely to continue pessary use at 1 year
+- Women with advanced posterior wall prolapse, shortened vaginas from prior surgery, and those who wanted surgery at initial visit were less likely to continue
+- Patient-selected goal attainment associated with continued pessary use
+- In a recent study of Medicare beneficiaries, 31% of women underwent surgery for prolapse within 7 years of pessary fitting
+- Pessary cleaning: 24-week visits found noninferior to 12-week visits for ring, Gellhorn, or incontinence dish pessaries regarding complications and vaginal erosions
+- AUGS clinical consensus statement recommends pessary cleaning at least every 6 months
+- During the COVID-19 pandemic, spacing pessary cleaning visits further apart was necessary; a retrospective cohort of 300 women in Scotland found complications may increase when cleaning visits are extended over 6 months
+
+### From [[wu-2021b]]
+**NEJM Clinical Practice review — incontinence pessaries for SUI (2021)**
+- Incontinence pessaries are intravaginal devices with a knob positioned under the urethra to increase urethral resistance
+- RCT comparing pessary vs behavioral therapy (4 visits for [[Pelvic Floor Muscle Training|PFMT]] q2wk + daily PFMT) vs combination: behavioral therapy group had higher rates of no bothersome incontinence symptoms at 3 months (49% vs 33%, P=0.006); differences were no longer significant at 12 months
+- Commercially available devices: Impressa (single-use, tampon-like, OTC) and Uresta (medical-grade plastic, reusable for 12 months, available via telehealth — no exam required)
+- Small trial: Uresta more effective than silastic vaginal ring (placebo) based on ≥50% pad weight reduction
+- A benefit of commercial devices is that they do not require examination by a healthcare provider
 
 ## Clinical Practice
 Pessaries are a first-line conservative option for both SUI and POP. The AUGS-SUNA consensus ([[hooper-2023]]) formally recommends offering a pessary to all women with symptomatic POP (100% agreement), even in the presence of risk factors for unsuccessful fitting. A structured care pathway is now defined:

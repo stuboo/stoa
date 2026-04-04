@@ -3,8 +3,8 @@ title: "Antibiotic Stewardship in Urogynecology"
 aliases: ["antimicrobial stewardship", "collateral damage", "antibiotic resistance in UTI"]
 category: "pharmacology"
 related: ["[[Recurrent Urinary Tract Infection]]", "[[Asymptomatic Bacteriuria]]", "[[Urinary Microbiome]]", "[[Preventive Therapy for UTI]]"]
-sources: ["[[anger-2019]]"]
-last_updated: 2026-04-02
+sources: ["[[anger-2019]]", "[[nicolle-2019]]", "[[lightner-2020]]", "[[ginsberg-2021]]"]
+last_updated: 2026-04-04
 ---
 
 # Antibiotic Stewardship in Urogynecology
@@ -67,6 +67,34 @@ Antibiotic stewardship in urogynecology focuses on reducing inappropriate antibi
 - Support shared decision-making: many women are willing to attempt non-antibiotic management when counseled appropriately (in one trial, a substantial proportion agreed to placebo)
 - Document self-start therapy episodes and outcomes to monitor for patterns requiring strategy adjustment
 - Consider non-antibiotic prophylaxis as first-line prevention before resorting to antibiotic prophylaxis
+
+### From [[nicolle-2019]]
+**IDSA Guideline Reinforces ASB as a Key Stewardship Target**
+- Antimicrobial stewardship programs have identified nontreatment of ASB as an important opportunity for decreasing inappropriate antimicrobial use
+- A positive urine culture often encourages antimicrobial use irrespective of symptoms — obtaining urine cultures when not clinically indicated, including for routine screening, promotes inappropriate antimicrobial use
+- The committee recommends screening for bacteriuria and treatment of ASB be discouraged unless there is evidence to support a benefit of treatment for a given population
+- Prospective cohort studies in long-term care facilities: only 16% of bacteriuric residents with advanced dementia met minimum clinical criteria for UTI diagnosis, but 75% received antimicrobial treatment — illustrating the scale of inappropriate prescribing
+- Treatment of ASB in older adults is followed by rapid emergence of antimicrobial resistance in urinary strains, and reinfection with resistant organisms often occurs
+- CDI risk: bacteriuric patients who received antimicrobial treatment without meeting minimum diagnostic criteria had >8.5-fold higher CDI risk within 3 months vs those not treated
+
+### From [[ginsberg-2021]]
+**AUA/SUFU NLUTD Guideline — Antibiotic Stewardship in Neurogenic Bladder**
+- Do NOT perform surveillance/screening urine testing in asymptomatic NLUTD patients *(Moderate Recommendation; Grade C)* — screening leads to unnecessary identification and treatment of [[Asymptomatic Bacteriuria|ASB]]
+- Do NOT treat ASB in NLUTD patients *(Moderate Recommendation; Grade C)* — treatment drives antimicrobial resistance without clinical benefit
+- Should NOT use daily antibiotic prophylaxis in NLUTD patients with indwelling catheters *(Strong Recommendation; Grade B)* — a systematic review by Morton et al (15 studies) found prophylaxis did NOT significantly decrease symptomatic UTIs and resulted in an approximate 2-fold increase in bacterial resistance
+- Should NOT use daily antibiotic prophylaxis in NLUTD patients with CIC who do NOT have recurrent UTI *(Moderate Recommendation; Grade B)*
+- These recommendations align with [[anger-2019]] and [[nicolle-2019]] but are specific to the neurogenic bladder population, where high frequency of antibiotic use and chronic catheterization create especially high risk for resistance emergence
+
+### From [[lightner-2020]]
+**AUA BPS — Periprocedural AP as a Stewardship Target**
+- Systemic antimicrobial usage is the primary driver of antimicrobial resistance in the individual patient and community; limiting AP to medically indicated cases will reduce the risks of patient-associated adverse events, development of MDR organisms, and impact on recovery from community-acquired infections
+- AP should be single-dose, for the shortest duration possible, and not beyond case completion — without exception for surgical procedure type
+- No high-level evidence supports multiple doses in the absence of preoperative symptomatic infection
+- Prolonged AP (>48 hours post-incision) is significantly associated with increased risk of acquiring antibiotic resistance while conferring no decrease in SSI
+- AP is NOT recommended for simple outpatient cystoscopy and/or urodynamics in healthy adults — baseline UTI rate of 3% in placebo-controlled cystoscopic trials
+- AP should target likely local organisms based on anatomic site, patient biome, and institutional/regional antibiograms — consistent with [[anger-2019]] recommendations on antibiogram-guided prescribing
+
+See [[Antimicrobial Prophylaxis for Urologic Procedures]] for the complete wound-classification-based AP framework.
 
 ## Open Questions
 - Optimal strategies for cycling or rotating prophylactic antibiotics to curb resistance (insufficient evidence currently)

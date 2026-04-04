@@ -3,8 +3,8 @@ title: "Arcus Tendineus Fasciae Pelvis"
 aliases: ["ATFP", "white line", "tendinous arch of pelvic fascia"]
 category: "anatomy"
 related: ["[[Endopelvic Fascia]]", "[[Levator Ani]]", "[[Paravaginal Repair]]", "[[Stress Urinary Incontinence]]"]
-sources: ["[[ashton-miller-2001]]", "[[pit-2003]]", "[[shobeiri-2003]]", "[[ersoy-2004]]", "[[albright-2005]]", "[[rahn-2006]]"]
-last_updated: 2026-04-03
+sources: ["[[delancey-1989]]", "[[delancey-1997]]", "[[ashton-miller-2001]]", "[[pit-2003]]", "[[shobeiri-2003]]", "[[ersoy-2004]]", "[[albright-2005]]", "[[rahn-2006]]", "[[pathi-2009]]", "[[lamblin-2016]]", "[[arenholt-2017]]", "[[hamner-2018]]", "[[fitzpatrick-1996]]"]
+last_updated: 2026-04-04
 ---
 
 # Arcus Tendineus Fasciae Pelvis
@@ -13,6 +13,17 @@ last_updated: 2026-04-03
 The arcus tendineus fasciae pelvis (ATFP) is a bilateral tensile structure extending from the pubic bone ventrally to the ischial spine dorsally. It serves as the lateral attachment point for the [[Endopelvic Fascia|endopelvic fascia]] surrounding the vagina and is a critical component of the urethral support system. Detachment of the endopelvic fascia from the ATFP constitutes a paravaginal defect.
 
 ## Evidence
+
+### From [[delancey-1989]]
+**Original description of the ATFP and its role in urethral support:**
+- On either side of the pelvis, a band of fibers (the ATFP) is attached at one end to the lower one-sixth of the pubic bone, 1 cm from the midline, and at the other end to the ischial spine
+- In its anterior portion, the ATFP lies on the inner surface of the [[Levator Ani|levator ani]]; posteriorly, the levator ani arises from a second arcus (ATLA), which fuses with the ATFP near the spine
+- The tissues providing urethral support have two lateral attachments:
+  - **Fascial attachment (FAt)**: connects periurethral tissues and anterior vaginal wall to the ATFP — equivalent to the "paravaginal fascial attachments" described by Richardson et al.
+  - **Muscular attachment (MAt)**: connects periurethral tissues to the medial border of levator ani — equivalent to the "vaginolevator attachment"
+- These attachments allow the normal resting tone of the levator ani to maintain the position of the vesical neck
+- At onset of micturition, the muscle relaxes and the vesical neck rotates downward to the limit of fascial attachment elasticity; contraction at end of voiding returns it to normal position
+- The support of the urethra depends not on attachments of the urethra itself to adjacent structures, but on the connection of the vagina and periurethral tissues to the muscles and fascia of the pelvic wall
 
 ### From [[ashton-miller-2001]]
 **Structural anatomy:**
@@ -134,6 +145,13 @@ The arcus tendineus fasciae pelvis (ATFP) is a bilateral tensile structure exten
 - Placing sutures near the ischial spine risks catastrophic bleeding from vessels crossing at the obturator internus in the mid-ATFP region
 - No structural benefit to extending sutures as far back as the ischial spine
 
+### From [[pathi-2009]]
+**Cadaver study (15 fresh unembalmed female cadavers) — ATFP length and attachment**
+
+- Median ATFP length from ischial spine to distal attachment site: **8.7 cm** (range 7.4–10.1 cm) — consistent with [[albright-2005]] (mean 8.99 cm) and [[ersoy-2004]] (mean 8.1 cm), further confirming the ~9 cm standard rather than the commonly cited 10 cm
+- ATFP attached distally to the inner surface of the pubic bone **1.0 cm** (range 0.4–1.2 cm) laterally from the inferior pubic symphysis — consistent with [[pit-2003]] (mean 4 mm from symphysis, though measured at a different reference point)
+- In all specimens, the ischial spine was cephalad and deep to the obturator canal
+
 ### From [[rahn-2006]]
 **TVT path relative to the ATFP — cadaver dissection study (n=24)**
 - In 75% (18/24) of cadavers, the TVT mesh passed **medial** to the ATFP, penetrating periurethral connective tissue
@@ -141,6 +159,83 @@ The arcus tendineus fasciae pelvis (ATFP) is a bilateral tensile structure exten
 - This variability corroborates [[shobeiri-2003]] finding that the TVT exits ~2 cm from midline at the ATFP insertion on the pubic bone, but adds that the relationship to the ATFP itself (medial vs lateral) is inconsistent
 - When the tape appeared lateral to the ATFP, the fascia covering [[Levator Ani|levator ani]] and obturator muscles was incised and perforation of the levator ani musculature was confirmed
 - Clinical implication: lateral deviation past the ATFP may explain cases of intraoperative bleeding, postoperative pain, or [[Voiding Dysfunction|voiding dysfunction]] after retropubic [[Midurethral Sling|midurethral sling]] placement
+
+### From [[lamblin-2016]]
+**Literature review (61 studies) — ATFP role in cystocele pathophysiology**
+
+**ATFP as suspension cable:**
+- The two ATFPs act as suspension cables on either side of the vagina and bladder, mooring them to the pelvic wall
+- ATFP is a dense linear collagenous reinforcement constituting [[Levator Ani|LAM's]] insertion onto the lateral [[Pubocervical Fascia|PCF]]
+- More inferomedial than the [[Tendinous Arch of Levator Ani|ATLA]]
+- Inserts on pubovesical ligament medially and on the ATLA dorsolaterally 1.5±0.4 cm above the summit of the ischial spine
+
+**Role in lateral [[Cystocele|cystocele]]:**
+- Uni- or bilateral detachment of fascia from the ATFP induces pelvic imbalance that may lead to lateral cystocele
+- Richardson et al.: >90% of paravaginal defects attributed to detachment of [[Pubocervical Fascia|PCF]] and vaginal wall at the ATFP
+- Lateral cystocele involves the inferior and anterior PCF elements constituting a transverse hammock: from outside to inside, the ATLA, the pelvic aponeurosis covering [[Levator Ani|LAM]], and the ATFP
+- On clinical examination, lateral cystocele presents with thickened PCF and transverse folds indicating paravaginal defect
+
+**Biomechanical role in lateral cystocele:**
+- In Petros's theory, cystocele causes vaginal-wall distension, which increases tension in vaginal tissue between the two ATFPs
+- Lower density of degraded tissue combined with increased pressure increases vaginal mobility in lateral cystocele
+
+### From [[arenholt-2017]]
+**Review (152 articles) — ATFP role in paravaginal defects and anterior wall support**
+
+**ATFP and pubocervical fascia relationship:**
+- The [[Pubocervical Fascia|pubocervical fascia]] is stretched between the left and right ATFP and serves as a supportive structure underneath the bladder
+- PCF attaches primarily to the ventral half of the ATFP (dorsal connection weaker)
+- A tear in the lateral attachment of PCF to the ATFP → [[Paravaginal Defect|paravaginal defect]] → lateral [[Cystocele|cystocele]]
+- Continuity between vagina and ATFP visible on MRI but not demonstrated on US
+
+**Vagina is NOT parallel to ATFP:**
+- Larson et al (2010) MRI: even in normal women, the upper vagina was above the plane of the ATFP
+- This means upper vaginal support depends on apical structures (uterosacral/cardinal ligaments), not just ATFP
+- Earlier cadaver and imaging studies assumed vagina and ATFP were parallel — this was incorrect
+- Detachment ("zipper" pattern from ischial spine toward pubic bone) occurs in >95% of surgical cases (DeLancey 2002)
+
+**ATFP on imaging:**
+- MRI can demonstrate the ATFP and its relationship to the vagina; the ATFP itself is too small to be seen directly on resting MRI scans
+- 3D stress MRI at maximal Valsalva allows measurement of the lateral vaginal margin position relative to the expected ATFP location — currently the most objective method for evaluating [[Paravaginal Defect|paravaginal defects]]
+- Larson (2011): 3D models showed both fascial arches moved downward (caudally) on the side with "architectural distortion"; anterior parts more medial/inferior; ATFP near ischial spine did NOT change position
+
+### From [[hamner-2018]]
+**Cadaver study (n=25 gross, n=4 nulliparous histologic) — urethra-to-ATFP distance mapping**
+
+**Gross distances from lateral urethra to ATFP:**
+
+| Level | Median (range), mm |
+|---|---|
+| Urethrovesical junction (combined L+R) | 25 (13–38) |
+| 1 cm distal to UVJ (midurethra level, combined L+R) | 14 (10–26) |
+| Distance between left and right ATFP at UVJ | 60 (40–74) |
+
+- ATFP was grossly identified in all 25 specimens
+- A **2-cm "zone of safety"** exists between the urethra and ATFP at the urethrovesical junction level — 80% of measurements were ≥2 cm
+- At the midurethra level (1 cm distal), only 17% of measurements were ≥2 cm — the space narrows significantly
+- Shortest urethra-to-ATFP distance: 1.0 cm (at 1 cm distal level)
+- Optimal placement of more distal [[Retropubic Colposuspension|Burch]] sutures would fall between 1 and 1.5 cm lateral to the urethra at this level
+
+**Histologic findings at the ATFP level:**
+- No discrete fascial layer between bladder/urethra and anterior vaginal wall at any level
+- Smooth muscle fibers of the vaginal muscularis interdigitated with skeletal muscle fibers in the pelvic sidewall at the ATFP at both the urethrovesical junction and 1 cm distal levels
+- Dense paraurethral connective tissue with large vessels extended from the lateral urethra to the pelvic sidewall in the expected location of the ATFP
+- No histologic evidence of "pubourethral ligaments" — contrasts with [[pit-2003]], which identified a grossly visible pubourethral ligament in 7/10 hemipelves; Hamner found no histologic confirmation of such a discrete structure
+
+### From [[fitzpatrick-1996]]
+**Cadaveric study — ATFP role in [[Needle Bladder Neck Suspension|needle bladder neck suspension]]**
+
+- The ATFP is usually incorporated into the helical suspensory suture along with the [[Endopelvic Fascia|endopelvic fascia]] between the vagina and urethra and the smooth muscle of the vaginal wall
+- These tissues together provided resistance to downward descent of the urethra and stabilized the fascial support layer without elevating the urethra beyond its normal position
+- The urethra is supported by two lateral attachments: (1) visceral endopelvic fascia connecting the vagina to the ATFP (fascial attachment), and (2) a muscular attachment connecting the vagina to the [[Levator Ani|levator ani]] muscles — consistent with [[delancey-1989]]
+- Entry into the [[Retropubic Space Anatomy|space of Retzius]] during needle suspension occurs lateral to the ATFP; the palpable band of tissue along the medial margin of the opening into the space of Retzius is the ATFP itself
+- The direction of suspension is along the line of the levator ani muscles and the ATFP
+
+### From [[delancey-1997]]
+**ATFP as a component of the [[Hammock Hypothesis|hammock mechanism]]:**
+- The ATFP is a band of [[Endopelvic Fascia|endopelvic fascia]] stretching between the pubic bone and ischial spine, providing the lateral attachment for the suburethral hammock layer
+- The anterior vaginal wall connects to the ATFP via endopelvic fascia, forming the hammock-like supportive layer beneath the urethra and [[Vesical Neck|vesical neck]]
+- Detachment of the endopelvic fascia from the ATFP constitutes a [[Paravaginal Defect|paravaginal defect]] — one of several levels at which the continence mechanism can fail
 
 ## Clinical Practice
 The ATFP is the target structure for [[Paravaginal Repair|paravaginal defect repair]], where sutures are placed from the fibromuscular layer of the anterior vaginal wall to the ATFP at 1-cm intervals from the ischial spine to the pubic bone insertion. Understanding its catenary geometry explains why paravaginal detachment causes anterior wall prolapse and contributes to SUI. The ATFP's firm bony fixation anteriorly and pull-out strength of 8.2 kg ([[pit-2003]]) support its use as a suture anchor in [[Retropubic Colposuspension|Burch colposuspension]] and other urethrosuspension procedures. Its proximity to the urethra allows fixation without over-elevation, reducing the risk of voiding dysfunction. The ATFP can be palpated transvaginally through the lateral vaginal wall during clinical examination. The revised average length of ~9 cm ([[albright-2005]]) rather than 10 cm should inform surgical planning. The finding that the RVF attachment is only 2.15 cm from the ischial spine ([[albright-2005]]) means posterior sutures need not extend to the ischial spine itself, reducing bleeding risk from vessels at the mid-ATFP.
@@ -155,6 +250,7 @@ The ATFP is the target structure for [[Paravaginal Repair|paravaginal defect rep
 ## See Also
 - [[Endopelvic Fascia]] — the ATFP is a condensation within the endopelvic fascia; together they form the suburethral hammock
 - [[Levator Ani]] — ATFP merges with levator muscles posteriorly; lateral attachment usually to fascia covering pubococcygeus
+- [[Paravaginal Defect]] — detachment of pubocervical fascia from the ATFP; diagnosed best by 3D stress MRI
 - [[Paravaginal Repair]] — surgical reattachment of fascial layer to ATFP
 - [[Stress Urinary Incontinence]] — paravaginal defects reduce urethral support and contribute to SUI
 - [[Retropubic Colposuspension]] — ATFP serves as anchor point for Burch sutures near the urethra

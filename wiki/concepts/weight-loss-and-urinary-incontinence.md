@@ -2,9 +2,9 @@
 title: "Weight Loss and Urinary Incontinence"
 aliases: ["BWL for UI", "behavioral weight loss for incontinence", "bariatric surgery and incontinence", "obesity and incontinence"]
 category: "procedures"
-related: ["[[Stress Urinary Incontinence]]", "[[Overactive Bladder]]", "[[Pelvic Floor Muscle Training]]", "[[Patient-Reported Outcomes in Urogynecology]]"]
-sources: ["[[yazdany-2020]]", "[[nygaard-2004]]"]
-last_updated: 2026-04-03
+related: ["[[Stress Urinary Incontinence]]", "[[Overactive Bladder]]", "[[Pelvic Floor Muscle Training]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]"]
+sources: ["[[yazdany-2020]]", "[[acog-augs-2015]]", "[[nygaard-2004]]", "[[lukacz-2017]]", "[[wu-2021b]]"]
+last_updated: 2026-04-04
 ---
 
 # Weight Loss and Urinary Incontinence
@@ -71,6 +71,29 @@ Obesity (BMI ≥30) is a modifiable risk factor for urinary incontinence (UI), w
 - SUI and incontinence episodes improved after ≥5% body weight reduction; additional benefit was minimal beyond that threshold
 - Key limitation: most patients regain 1–2 kg per year after weight loss programs, explaining attenuation of benefits over time
 
+### From [[acog-augs-2015]]
+**ACOG/AUGS Practice Bulletin No. 155 — Level A evidence for weight loss and UI**
+- Moderate weight loss can improve urinary incontinence symptoms in overweight and obese women (**Level A**)
+- Obesity is an independent risk factor: obese women have 4.2-fold greater risk of [[Stress Urinary Incontinence|SUI]] than those with average BMI
+- PRIDE trial: 6-month weight-loss program vs structured education in overweight/obese women → 47% reduction in weekly SUI episodes and 28% reduction in all incontinence episodes; mean weight loss only 7.8 kg (8% of baseline weight), suggesting even moderate loss improves SUI
+- Look AHEAD trial: each 1-kg reduction in weight resulted in 3% decrease in likelihood of developing UI in overweight/obese women with type 2 diabetes
+- Women with UI should be counseled regarding fluid management: limit to ≤2 liters/day; caffeine equivalent to ≥1 cup coffee/day associated with UI; decrease fluid intake several hours before bedtime for nighttime/early-morning incontinence
+
+### From [[lukacz-2017]]
+**JAMA review — weight loss evidence for incontinence (2017)**
+- Multicenter RCT (n=338 overweight/obese women): 6-month structured weight loss program vs education alone
+- Treatment group: mean 7.8 kg weight reduction (8%) vs 1.5 kg (1.6%) in control
+- 47% reduction in mean incontinence episodes in treatment group vs 28% in control (P = .01)
+- Treatment group more likely to have clinically meaningful reduction in all incontinence episodes (47% vs 28%; P < .01)
+- Effect more pronounced for stress incontinence: reduction from mean 9 (SD 11) to 4 (7) episodes (58% vs 33%; P = .02)
+- Weekly incontinence episodes decreased from baseline mean 24 (SD 18) to 13 (15) in treatment group
+
+### From [[wu-2021b]]
+**NEJM Clinical Practice review — weight loss for SUI (2021)**
+- Obesity and weight gain are risk factors for [[Stress Urinary Incontinence|stress incontinence]]
+- RCT in overweight/obese women (mean BMI 36): 6-month weight-loss program reduced SUI episodes by 58% (mean 9→4/week) after mean 7.8 kg loss vs 33% reduction (mean 10→7/week) with education alone and mean 1.5 kg loss (P=0.02)
+- Systematic review of 39 RCTs, cohort studies, and case series: 5–10% reduction in body weight yields modest SUI improvement 1.0–2.9 years post-intervention
+
 ## Clinical Practice
 High-certainty evidence supports recommending BWL (diet, exercise, lifestyle coaching) to overweight and obese women with [[Stress Urinary Incontinence|SUI]] as a first-line conservative intervention. Expected benefit is 15–18% reduction in SUI prevalence at 1–3 years. However, weight loss should not delay care for women uninterested in or unable to maintain weight loss; there are currently more effective treatment modalities for sustained UI improvement. The modest and short-term improvement in UI after weight loss means clinicians should not delay other treatments while waiting for weight loss results. [[Overactive Bladder|OAB]] symptoms show less consistent improvement with BWL. SWL shows promising observational data but lacks RCT evidence.
 
@@ -86,4 +109,4 @@ High-certainty evidence supports recommending BWL (diet, exercise, lifestyle coa
 - [[Stress Urinary Incontinence]] — primary UI subtype improved by weight loss
 - [[Overactive Bladder]] — less consistent improvement with behavioral weight loss
 - [[Pelvic Floor Muscle Training]] — complementary conservative therapy
-- [[Patient-Reported Outcomes in Urogynecology]] — outcome measures used in weight loss UI studies
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — outcome measures used in weight loss UI studies

@@ -2,7 +2,7 @@
 title: "HCPCS G2211 Longitudinal Care Add-On"
 aliases: ["G2211", "HCPCS G2211", "longitudinal care code", "G2211 add-on"]
 category: "practice-management"
-related: ["[[CPT +99459 Pelvic Examination Add-On]]", "[[Pelvic Organ Prolapse]]", "[[Overactive Bladder]]"]
+related: ["[[cpt-99459-pelvic-exam|CPT +99459 Pelvic Examination Add-On]]", "[[Pelvic Organ Prolapse]]", "[[Overactive Bladder]]"]
 sources: ["[[mamik-2025]]"]
 last_updated: 2026-04-02
 ---
@@ -32,9 +32,9 @@ HCPCS code G2211 is a CMS add-on code that recognizes the additional complexity 
 
 ## Open Questions
 - Optimal documentation templates for G2211 in urogynecology EHR workflows
-- Interaction with [[CPT +99459 Pelvic Examination Add-On]] when both apply to the same visit
+- Interaction with [[cpt-99459-pelvic-exam|CPT +99459 Pelvic Examination Add-On]] when both apply to the same visit
 
 ## See Also
-- [[CPT +99459 Pelvic Examination Add-On]] — related AUGS-endorsed billing code for pelvic exam practice expenses
+- [[cpt-99459-pelvic-exam|CPT +99459 Pelvic Examination Add-On]] — related AUGS-endorsed billing code for pelvic exam practice expenses
 - [[Pelvic Organ Prolapse]] — exemplar condition for G2211 use (recurrent POP follow-up)
 - [[Overactive Bladder]] — exemplar condition for G2211 use (incontinence management)

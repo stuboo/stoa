@@ -2,7 +2,7 @@
 title: "CPT +99459 Pelvic Examination Add-On"
 aliases: ["CPT 99459", "+99459", "pelvic exam billing code"]
 category: "practice-management"
-related: ["[[Pelvic Examination]]", "[[HCPCS G2211 Longitudinal Care Add-On]]"]
+related: ["Pelvic Examination", "[[g2211-longitudinal-care|HCPCS G2211 Longitudinal Care Add-On]]"]
 sources: ["[[price-2025]]"]
 last_updated: 2026-04-02
 ---
@@ -33,5 +33,5 @@ CPT code +99459 is a practice-expense only add-on code effective January 1, 2024
 - Use with modifier 25 alongside same-day procedures
 
 ## See Also
-- [[Pelvic Examination]] — the clinical service this code reimburses
-- [[HCPCS G2211 Longitudinal Care Add-On]] — related CMS add-on code for longitudinal care complexity
+- Pelvic Examination — the clinical service this code reimburses
+- [[g2211-longitudinal-care|HCPCS G2211 Longitudinal Care Add-On]] — related CMS add-on code for longitudinal care complexity

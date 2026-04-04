@@ -3,8 +3,8 @@ title: "Perineal Descent"
 aliases: ["descending perineum syndrome", "excessive perineal descent"]
 category: "conditions"
 related: ["[[Fluoroscopic Defecography]]", "[[Rectocele]]", "[[Intussusception]]", "[[Pelvic Organ Prolapse]]"]
-sources: ["[[paquette-2021]]", "[[ridgeway-2018]]"]
-last_updated: 2026-04-02
+sources: ["[[paquette-2021]]", "[[ridgeway-2018]]", "[[grimes-2012]]", "[[sultan-2017]]"]
+last_updated: 2026-04-03
 ---
 
 # Perineal Descent
@@ -30,6 +30,18 @@ Perineal descent (PD) is an excessive ballooning of the perineum due to pelvic f
 - On defecography, pelvic floor descent during evacuation is measured as change in distance of ARJ from anatomic fixed point (ischial tuberosity or pubococcygeal line) between rest and strain
 - Caudal migration of ARJ >3.5 cm from resting position is considered abnormal
 - Pelvic floor descent occurs during the evacuation stage when the patient strains to evacuate
+
+### From [[grimes-2012]]
+- Perineal descent defined as perineum ≥2 cm below the level of the ischial tuberosities either at rest or with straining
+- Listed as one of three anatomic causes of [[Obstructed Defecation|obstructed defecation]] from pelvic organ support defects, alongside [[Rectocele|rectocele]] and [[Enterocele|enterocele]]
+- Perineal descent can result from defects in any of the posterior compartment structures: posterior vaginal wall, rectovaginal septum, rectal wall, [[Levator Ani|levator ani]], or uterosacral/cardinal ligaments
+- The genital hiatus can be measured with a perineocaliper or ruler along the posterior vaginal wall at the level of the ischial tuberosities
+
+### From [[sultan-2017]]
+**IUGA/ICS Standardized Definition**
+- **Pelvic floor descent**: defined as the distance moved by the anorectal junction (ARJ) or anorectal angle (ARA) at rest to the point of anal canal opening; considered abnormal if it exceeds 3 cm
+- On defecating proctography, perineal descent is measured from the PCL (inferior pubic symphysis to sacrococcygeal junction) to the ARJ; some pelvic floor descent during evacuation is normal, and a descent of up to 3 cm from rest position to anal canal opening is considered acceptable
+- On dynamic MRI, abnormal pelvic floor relaxation is present when the H line exceeds 6 cm and the M line exceeds 2 cm
 
 ## Clinical Practice
 - Measure PD on [[Fluoroscopic Defecography]] using the anorectal junction as the landmark, reporting in centimeters

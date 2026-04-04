@@ -14,7 +14,8 @@ Audit the wiki for quality, consistency, and completeness.
 3. For each file, read only the YAML frontmatter (first ~20 lines) — NOT full bodies.
 4. Run checks below.
 5. Write report to `outputs/lint-YYYY-MM-DD.md`.
-6. Ask user before making any fixes.
+6. Copy the same content to `outputs/lint-report.md` (overwrite) so the latest report is always at a stable path.
+7. Ask user before making any fixes.
 
 ## Checks
 
@@ -75,5 +76,6 @@ type: lint-report
 ## Rules
 
 - **Stay light**: read frontmatter only, not full article bodies. Use Grep for link checks.
+- **Read full frontmatter**: extract everything between the opening `---` and closing `---` delimiters. Do NOT use `head -20` — source files with many authors can have frontmatter extending 30+ lines.
 - **Never auto-fix** without user confirmation.
 - **Actionable**: every issue includes the specific file and what to change.

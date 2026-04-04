@@ -3,8 +3,8 @@ title: "Urethral Bulking"
 aliases: ["UBA", "urethral bulking agents", "periurethral injection", "Bulkamid", "Macroplastique", "Durasphere", "Coaptite", "PAHG", "polyacrylamide hydrogel"]
 category: "procedures"
 related: ["[[Stress Urinary Incontinence]]", "[[Midurethral Sling]]", "[[Urodynamic Testing]]", "[[Pubovaginal Sling]]", "[[Retropubic Colposuspension]]"]
-sources: ["[[collins-2020]]", "[[fleischmann-2024]]", "[[nygaard-2004]]"]
-last_updated: 2026-04-03
+sources: ["[[collins-2020]]", "[[fleischmann-2024]]", "[[nygaard-2004]]", "[[kobashi-2017]]", "[[lukacz-2017]]", "[[wu-2021b]]", "[[ginsberg-2021b]]"]
+last_updated: 2026-04-04
 ---
 
 # Urethral Bulking
@@ -125,6 +125,29 @@ Urethral bulking refers to a transvaginal or transurethral surgery in which a su
 - Considered an acceptable treatment for women — particularly older women — who want to avoid the morbidity of surgery, since bulking can be performed under local anesthesia in the office
 - The short-term nature of the therapeutic response offsets the advantage of office-based, minimally invasive delivery
 
+### From [[kobashi-2017]]
+**AUA/SUFU Guideline — Bulking agents as first-line surgical option**
+- Bulking agents are one of four recommended surgical options for index patients with [[Stress Urinary Incontinence|SUI]] (**Strong Recommendation, Grade A**), alongside [[Midurethral Sling|MUS]], [[Pubovaginal Sling|autologous fascia PVS]], and [[Retropubic Colposuspension|Burch colposuspension]]
+- The Panel believes bulking agents are viable treatments for SUI; however, little long-term data exist
+- Re-treatment tends to be the norm for bulking agent therapy
+- Inadequate data to recommend one injectable agent over another
+- Bulking injections effective in patients with fixed, immobile urethra (Statement 17, Expert Opinion); however, risk of SUI recurrence and likely need for future injections should be discussed
+
+### From [[lukacz-2017]]
+**JAMA review — urethral bulking context (2017)**
+- Performed in office setting under local anesthesia via cystoscope; bulking material injected under the urethral mucosal layer to increase outflow resistance
+- High-quality multicenter randomized trials are lacking
+- Systematic reviews suggest lower success rates compared to [[Midurethral Sling|sling procedures]]
+- Cure rates: 24.8% to 36.9% at 12-month follow-up
+
+### From [[wu-2021b]]
+**NEJM Clinical Practice review — urethral bulking context (2021)**
+- Least invasive surgical option for [[Stress Urinary Incontinence|SUI]]; injection of bulking material into urethral submucosa via cystoscope
+- Not as effective as other surgical procedures; cure rate up to 26% at 1 year (systematic review of 21 studies)
+- May require repeat injections
+- Can be performed as an office procedure; incidence of adverse events ~0.4%
+- Useful for women with high surgical risk who are not candidates for more invasive procedures
+
 ## Clinical Practice
 Urethral bulking is indicated for any patient with demonstrable [[Stress Urinary Incontinence|SUI]], regardless of ISD status or urethral mobility ([[fleischmann-2024]]). It is particularly well-suited for women with fixed, nonhypermobile urethras (where [[Midurethral Sling|midurethral slings]] have a 1.9-fold higher failure rate per [[acog-augs-2014]]), the frail and elderly, patients on anticoagulation, post-pelvic radiation patients, and immunocompromised individuals. UBA may be offered as initial management with appropriate counseling about the 20–30% cure rate and need for repeat injections, or after failed sling procedure. PAHG (Bulkamid) is the marginally preferred agent based on safety and durability data. Prior UBA does not limit future surgical options. The procedure can be performed in the office under local anesthesia (CPT 51715).
 
@@ -138,9 +161,17 @@ Urethral bulking is indicated for any patient with demonstrable [[Stress Urinary
 - Limited data on UBA in reproductive-aged women and subsequent pregnancy/fertility
 - Postprocedural management protocols (urinary retention, pain)
 
+### From [[ginsberg-2021b]]
+**AUA/SUFU NLUTD Guideline — Urethral Bulking in Neurogenic Bladder (Statement 44)**
+- Clinicians may offer urethral bulking agents to NLUTD patients with stress urinary incontinence *(Conditional Recommendation; Evidence Level: Grade C)*
+- Must counsel patients that **efficacy is modest and cure is rare** in NLUTD populations
+- While bulking agents are a minimally invasive treatment option with low AE risk, there is a paucity of literature evaluating this treatment in the NLUTD population specifically
+- Success rates are not high, and long-term outcomes are poor in NLUTD patients
+
 ## See Also
 - [[Stress Urinary Incontinence]] — primary indication; demonstrable SUI sufficient for offering UBA
 - [[Midurethral Sling]] — more durable surgical alternative; safe to place after prior UBA
 - [[Pubovaginal Sling]] — alternative after failed MUS; higher cure rates than UBA but more invasive
 - [[Mesh Complications]] — UBA avoids mesh-related risks, advantageous in immunosuppressed/smokers
 - [[Urodynamic Testing]] — ISD diagnosis is not recommended as determining factor for UBA selection
+- [[Neurogenic Bladder]] — bulking efficacy modest and cure rare in NLUTD ([[ginsberg-2021b]])

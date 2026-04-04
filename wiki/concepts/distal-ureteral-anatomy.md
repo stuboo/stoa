@@ -2,8 +2,8 @@
 title: "Distal Ureteral Anatomy"
 aliases: ["distal third of ureter", "pelvic ureter anatomy", "ureter and anterior vaginal wall", "ureter and trigone relationship"]
 category: "anatomy"
-related: ["[[Ureteral Anatomy Relative to the Cervix]]", "[[Iatrogenic Ureteral Injury]]", "[[Intraoperative Cystoscopy]]", "[[Paravaginal Repair]]", "[[Anterior Colporrhaphy]]"]
-sources: ["[[rahn-2007]]"]
+related: ["[[ureteral-anatomy-relative-to-cervix|Ureteral Anatomy Relative to the Cervix]]", "[[Iatrogenic Ureteral Injury]]", "[[Intraoperative Cystoscopy]]", "[[Paravaginal Repair]]", "[[Anterior Colporrhaphy]]"]
+sources: ["[[rahn-2007]]", "[[cohen-2018]]", "[[jackson-2019]]"]
 last_updated: 2026-04-03
 ---
 
@@ -47,6 +47,48 @@ The distal third of the pelvic ureter courses from the lateral pelvic sidewall m
 - **Vaginal hysterectomy**: cystotomy most likely 2-3 cm above the trigone; midline dissection safer than lateral
 - **Colpocleisis**: lateral portions of the proximal anterior vaginal wall dissection could entrap or kink one or both ureters
 
+### From [[jackson-2019]]
+**Cadaveric dissection study (n=30 gross, 5 histologic) — comprehensive pelvic ureter anatomy and nerve density**
+
+**Ureteral course and entry into pelvis:**
+- Ureter passed over bifurcation of common iliac artery in 55% of specimens; over proximal external iliac artery in 45% (distance from bifurcation 7.8±4.1 mm, range 2–19 mm)
+- Single uterine artery anterior to ureter in all specimens; ureter coursed under uterine artery and into the "ureteral tunnel" within the parametrium in all specimens
+
+**Pelvic ureter lengths (indirect measurements):**
+- Pelvic brim to uterine artery crossover: 8.2±1.9 cm (right), 8.5±1.5 cm (left)
+- Uterine artery crossover to bladder wall: 3.3±0.7 cm (right), 3.2±0.4 cm (left)
+- Intramural ureter: 1.5±0.3 cm (right), 1.7±1.2 cm (left)
+- Combined pelvic + intramural ureter length: 13.0±2.0 cm (right), 13.2±1.5 cm (left) — approximately 48% of total ureter lies within the pelvis
+
+**Closest distances from ureter to critical structures (median, range):**
+- Ovarian vessels: 0.6 (0.3–1.9) cm right, 0.7 (0.4–2.0) cm left
+- Uterine isthmus: 1.7 (1.0–3.0) cm right, 1.7 (1.0–2.9) cm left
+- Lateral border of anterior vaginal fornix: 1.5 (1.0–3.1) cm right, 1.7 (0.8–3.2) cm left
+- Lateral border of vaginal apex (post-hysterectomy): 1.3 (1.0–2.6) cm right, 1.2 (1.1–2.2) cm left
+- Distance from ureter at anterolateral vaginal wall to anterolateral vaginal fornix: 3.3 (2.2–4.6) cm right, 3.2 (2.0–4.4) cm left
+
+**Parametrial anatomy:**
+- Transection of [[Cardinal Ligament|cardinal ligament]] (anterior parametrium) revealed the ureter positioned atop the posterior portion of the parametrium, continuous with [[Uterosacral Ligament|USL]]
+- Connective tissue immediately surrounding ureter in the "ureteral tunnel" was predominantly adipose tissue with approximately equal density in all quadrants
+
+**Histologic nerve density analysis (n=5, βIII tubulin immunostaining):**
+- Posterior quadrants of the distal pelvic ureter contained greatest nerve density
+- Average nerve area: posterolateral and posteromedial quadrants 0.76% vs anterolateral and anteromedial 0.43% — **44% greater posteriorly** (P=.03)
+- Greatest density of fibrovascular tissue posteromedial to ureter, corresponding to paracervical and parametrial tissues adjacent to distal lower uterine segment
+- These findings support avoiding extensive ureterolysis posterior to the distal ureter to minimize risk of injury to parasympathetic and sympathetic fibers of the [[Pelvic Autonomic Nervous System|inferior hypogastric plexus]]
+
+**Clinical correlation by catheter resistance location:**
+- Resistance at ~13 cm from ureteric orifice → injury at pelvic brim (ovarian vessel ligation)
+- Resistance at 4–5 cm → injury at uterine artery crossover
+- Resistance at 1–2 cm → injury during vaginal cuff closure
+
+### From [[cohen-2018]]
+**AUGS Consensus Statement — distal ureteral anatomy and prolapse repair**
+- Normal anatomic relationships are distorted by prolapse, increasing risk to the distal ureters during dissection, suturing, and graft placement
+- Dain et al. investigated position change of the distal ureters after [[Anterior Colporrhaphy|anterior colporrhaphy]]: significant deviation of the ureteral orifices in the caudal (0.65 ± 0.3 cm) and lateral (0.32 ± 0.5 cm) directions — demonstrating that anterior repair actively displaces the distal ureters
+- Confirmed [[wieslander-2007]] findings: USL suspension sutures average 14 mm (range 0–33 mm) from ipsilateral ureter
+- Supports [[Intraoperative Cystoscopy|universal cystoscopy]] to confirm ureteral patency after any POP reconstructive procedure involving the anterior or apical compartments
+
 ## Clinical Practice
 The distal ureter is at risk during any procedure involving dissection in the upper third of the anterior vaginal wall or the retropubic space at the ischial spine level. Prevention of injury requires: (1) gentle retraction of the bladder contralaterally before elevating the anterolateral fornix, (2) midline rather than lateral dissection when possible, (3) [[Intraoperative Cystoscopy|intraoperative cystoscopy]] to confirm bilateral ureteral efflux after PVDR, anterior colporrhaphy, or vaginal hysterectomy. Stent placement is recommended when the repair is in close proximity to the ureter.
 
@@ -56,7 +98,7 @@ The distal ureter is at risk during any procedure involving dissection in the up
 - Comparative ureteral injury risk between abdominal/laparoscopic and vaginal approaches to PVDR
 
 ## See Also
-- [[Ureteral Anatomy Relative to the Cervix]] — complementary anatomy; cervical/parametrial segment of the ureter
+- [[ureteral-anatomy-relative-to-cervix|Ureteral Anatomy Relative to the Cervix]] — complementary anatomy; cervical/parametrial segment of the ureter
 - [[Iatrogenic Ureteral Injury]] — clinical consequence
 - [[Intraoperative Cystoscopy]] — detection method
 - [[Paravaginal Repair]] — highest-risk procedure based on proximity data

@@ -3,7 +3,7 @@ title: "Birth-Related Pelvic Floor Injury"
 aliases: ["obstetric pelvic floor injury", "pudendal neuropathy", "postpartum incontinence", "birth trauma"]
 category: "conditions"
 related: ["[[Levator Ani]]", "[[Stress Urinary Incontinence]]", "[[Pelvic Organ Prolapse]]", "[[Fecal Incontinence]]", "[[Urethral Sphincter Complex]]", "[[Obstetric Anal Sphincter Injury]]"]
-sources: ["[[ashton-miller-2001]]", "[[hilton-2004]]", "[[borello-france-2006]]", "[[fitzgerald-2007]]", "[[burgio-2007]]"]
+sources: ["[[ashton-miller-2001]]", "[[hilton-2004]]", "[[borello-france-2006]]", "[[fitzgerald-2007]]", "[[burgio-2007]]", "[[barber-2016]]", "[[wallace-2019]]"]
 last_updated: 2026-04-03
 ---
 
@@ -97,8 +97,22 @@ Vaginal birth is a major risk factor for pelvic floor injury, causing pudendal n
 - **Cesarean delivery protective for UI** (OR 0.5, 95% CI 0.3–0.9) but not fully protective against FI (consistent with [[borello-france-2006]])
 - Postpartum FI and UI are associated with few modifiable risk factors; most (race, age, tear grade) are non-modifiable, reinforcing that prevention of the initial birth injury ([[fitzgerald-2007]]) is more impactful than post-injury risk modification
 
+### From [[barber-2016]]
+**BMJ 2016 clinical review — Pelvic Organ Prolapse (Barber MD, BMJ 2016;354:i3853)**
+- Vaginal childbirth: attributable risk of vaginal delivery for development of symptomatic POP was 46% (cross-sectional study, n=3050)
+- Higher parity is the strongest risk factor for POP in women <60 years
+- Relative risk 8.4 for 2 children and 10.9 (95% CI 4.7–33.8) for ≥4 children vs nulliparous
+- Forceps delivery enhances POP risk; caesarean section appears protective
+- Other obstetric risk factors: infant birth weight >4500 g, prolonged second stage of labor, age <25 at first delivery; pregnancy itself may be associated with POP
+
 ## Clinical Practice
 The degree of pudendal nerve injury during vaginal birth exists on a spectrum, with clinical consequences proportional to the severity of denervation. Most women recover adequate function, but those with severe nerve damage (MUP >120%) face near-certain postpartum incontinence. This has implications for counseling about delivery mode in women with existing pelvic floor disorders and for setting realistic expectations about postpartum [[Pelvic Floor Muscle Training|PFMT]] outcomes in women with significant denervation.
+
+### From [[wallace-2019]]
+- Pelvic floor dysfunction occurs in 46% of puerperal women; up to 34% report urinary incontinence and 4% fecal incontinence postpartum
+- 2018 Cochrane Review (38 RCTs): antenatal [[Pelvic Floor Muscle Training|PFPT]] reduced urinary incontinence risk in late pregnancy (RR 0.38) and 3–6 months postpartum (RR 0.71); benefit not seen beyond 6 months
+- 2018 meta-analysis (15 RCTs on postpartum PFPT): reduced urinary incontinence (RR 0.44) up to 12 months; less bothersome POP symptoms 6–12 months (RR 0.48); trend toward reduced stage II+ POP (RR 0.74, not statistically significant); no significant difference in fecal incontinence (RR 1.11)
+- PFPT recommended during pregnancy and after birth to prevent/treat urinary incontinence, POP, and postpartum sexual dysfunction in the short-term
 
 ## Open Questions
 - Whether MRI or EMG screening can identify women at highest risk before or during labor

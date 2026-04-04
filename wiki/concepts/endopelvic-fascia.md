@@ -2,9 +2,9 @@
 title: "Endopelvic Fascia"
 aliases: ["rectovaginal fascia", "rectovaginal septum", "Denonvilliers fascia", "posterior vaginal fascia"]
 category: "anatomy"
-related: ["[[Levator Ani]]", "[[Perineal Membrane]]", "[[Rectocele]]", "[[Posterior Colporrhaphy]]", "[[Pelvic Organ Prolapse]]"]
-sources: ["[[delancey-1999]]", "[[ashton-miller-2001]]", "[[pit-2003]]", "[[hilton-2004]]", "[[kleeman-2005]]"]
-last_updated: 2026-04-03
+related: ["[[Levator Ani]]", "[[Perineal Membrane]]", "[[Rectocele]]", "[[Posterior Colporrhaphy]]", "[[Pelvic Organ Prolapse]]", "[[Integral Theory]]"]
+sources: ["[[delancey-1989]]", "[[delancey-1997]]", "[[delancey-1999]]", "[[ashton-miller-2001]]", "[[pit-2003]]", "[[hilton-2004]]", "[[kleeman-2005]]", "[[lamblin-2016]]", "[[maldonado-2020]]", "[[quaghebeur-2021]]", "[[haylen-2022c]]", "[[fitzpatrick-1996]]"]
+last_updated: 2026-04-04
 ---
 
 # Endopelvic Fascia
@@ -13,6 +13,16 @@ last_updated: 2026-04-03
 Endopelvic fascia refers to the connective tissues between the vaginal muscularis and adjacent organs or the pelvic walls. In the posterior compartment, bilateral sheets of endopelvic fascia provide the primary support for the mid vagina (Level II) by attaching the posterior vaginal wall laterally to the inner surface of the pelvic diaphragm. This tissue has been historically referred to as the "rectovaginal septum," though cadaver studies demonstrate it is not a true midline septum but rather predominantly lateral fascial sheets.
 
 ## Evidence
+
+### From [[delancey-1989]]
+**Anterior compartment endopelvic fascia and urethral support:**
+- The anterior vaginal wall and urethra share a common embryologic derivation from the urogenital sinus and are intimately connected
+- The support of the urethra depends not on attachments of the urethra itself to adjacent structures, but on the connection of the vagina and periurethral tissues to the muscles and fascia of the pelvic wall
+- Two lateral attachments provide this connection:
+  - **Fascial attachment (FAt)**: connects periurethral tissues and anterior vaginal wall to the [[Arcus Tendineus Fasciae Pelvis|ATFP]] — equivalent to "paravaginal fascial attachments" of Richardson et al.
+  - **Muscular attachment (MAt)**: connects periurethral tissues to the medial border of [[Levator Ani|levator ani]] — equivalent to "vaginolevator attachment"
+- The pubovesical muscles (extensions of detrusor within connective tissue) course in front of the bladder rather than underneath it, and are separated from the actual supportive tissues by a prominent vascular plexus — they should not be confused with the pubourethral ligaments
+- Rather than supporting the urethra, the pubovesical muscles may be responsible for assisting in vesical neck opening
 
 ### From [[delancey-1999]]
 **Landmark cadaver study (n=72 specimens: 42 fresh + 22 fixed cadavers, 3 histologic + 5 macroscopic serial sections)**
@@ -128,6 +138,73 @@ Endopelvic fascia refers to the connective tissues between the vaginal musculari
 - **Lateral**: Fibromuscular vaginal wall merges with and thickens into the dense connective tissue over the [[Levator Ani|levator ani]] — supporting DeLancey's finding that lateral attachments are the primary support
 
 **Recommendation:** The term "Denonvilliers fascia," "rectovaginal fascia," or "rectovaginal septum" should not be used to describe any layer in the posterior vaginal wall. It is inaccurate and oversimplifies a complex interaction of connective tissue and muscular fibers.
+
+### From [[maldonado-2020]]
+**Cadaver study (n=11 female cadavers, gross dissection + whole mount histology with H&E and Masson trichrome, including 2 young nulliparous women harvested within 12 hours of death)**
+
+**No rectovaginal fascia in mid segment — histologic confirmation:**
+- Microscopic examination of the mid posterior vaginal segment revealed a layer of loose fibroadipose tissue between the vaginal and rectal walls, with no distinct dense fibroconnective tissue layer
+- This fibrous tissue was scant and did not coalesce into a discrete band consistent with a true fascial layer, as fascia is classically defined
+- Vaginal adventitia composed of fibroadipose tissue with associated nerves, ganglia, and blood vessels — not a fascial sheet
+- In axial plane, the adventitial layer of the vagina blends (or is continuous) with loose connective tissue (endopelvic fascia) between the lateral walls of vagina/rectum and the [[Levator Ani|levator ani]] muscles — consistent with [[delancey-1999]] and [[kleeman-2005]]
+
+**Proximal segment peritoneal attachment:**
+- Peritoneum attached to posterior vaginal wall a median (IQR) of 1.3 cm (0.5 cm) distal to the cervicovaginal junction (n=8), or 1.0 cm to the vaginal cuff (prior hysterectomy, n=2)
+- Rectovaginal space gradually widened up to the peritoneal reflection
+
+**Growing consensus across studies:**
+- Authors cite a growing consensus in the gynecologic literature that there is no true "rectovaginal fascia," "rectovaginal septum," or Denonvilliers' fascia, and that these terms should be abandoned — consistent with [[kleeman-2005]] and [[delancey-1999]]
+
+### From [[lamblin-2016]]
+**Literature review (61 studies) — EF role in anterior compartment support and cystocele**
+
+**Anterior compartment anatomy:**
+- The EF is a layer of connective tissue covering [[Levator Ani|LAM]] and internal obturator laterally and the pelvic viscera medially
+- The inferior lateral vaginal region (paravagina/paracolpium) constitutes the suburethral vaginal wing
+- The EF is a loose connective tissue network consisting of collagen–elastin, smooth-muscle cells, and neurovascular pedicles — much less organized than skeletal ligamental connective tissue
+- At the pubic symphysis, EF thickens into the pubourethral ligament in the middle third of the urethra up to the [[Arcus Tendineus Fasciae Pelvis|ATFP]] pubic insertion
+
+**Role in cystocele types:**
+- In DeLancey's theory, degradation of not only [[Pubocervical Fascia|PCF]] but also EF leads to medial [[Cystocele|cystocele]]
+- EF is one of the main elements involved in apical cystocele (DeLancey's level 1 ligament complex)
+- Petros does not assign EF a role in medial cystocele (attributing it solely to PCF), while DeLancey considers EF involvement essential — this is a point of disagreement between the two theories
+
+**Tansatit's theory:**
+- A system of EF suspension on the ATFP plays a major role in support
+- EF fills pelvic spaces; the anatomophysiological role of this connective tissue is not clearly established
+
+### From [[quaghebeur-2021]]
+**Fascia histology and the [[Integral Theory]]:**
+- The pelvic floor consists of endopelvic fascia, ligaments, perineal membrane, levator ani muscles, muscles of the urogenital diaphragm, and superficial perineal muscles
+- Myofibroblasts in the fascia have contractile properties that regulate tension of myofascial tissue; the fascia has metabolic properties and humoral activity
+- The fascia contains nerves (A fibers, C fibers, and WDR neurons), micro-channels of the primo vascular system (PVS), and is essential for plasticity (CGRP and substance P)
+- Men with CPPS have a decreased PFM mobility which alters tension in the supporting ligaments resulting in chronic pain
+- Damage to the structural and functional interactions of the PF elements can cause multi-compartmental dysfunction
+- Together with the muscles underneath, the fascia, and the ligaments above, the vagina forms a suspension bridge for the bladder and [[Uterosacral Ligament|uterus]]; all ligament structures are attached to the vagina, cervix, or uterus forming an anchor point for suspension and stability
+
+### From [[haylen-2022c]]
+**Review of mid-vaginal surgical anatomy — confirmation that no vaginal "fascia" exists**
+
+- The [[Mid-Vagina|mid-vagina]] has three histologic layers: (i) mucosa, (ii) muscularis, (iii) adventitia — there is no vaginal "fascia"
+- Vaginal support is provided by the underlying [[Levator Ani|levator ani]] muscles and by lateral connective tissue attachments at the [[Arcus Tendineus Fasciae Pelvis|ATFP]] ("white line")
+- Dissection during [[Anterior Colporrhaphy|anterior colporrhaphy]] splits vaginal muscularis, and repair involves plication of the muscularis and adventitia (not vaginal "fascia") in the midline — consistent with [[kleeman-2005]] and Weber & Walters
+- [[Paravaginal Repair|Paravaginal repair]] restores the lateral attachments to the white line
+- These findings add to the growing consensus ([[kleeman-2005]], [[delancey-1999]], [[maldonado-2020]]) that terms like "rectovaginal fascia," "rectovaginal septum," or "Denonvilliers fascia" are anatomically inaccurate
+
+### From [[fitzpatrick-1996]]
+**Cadaveric study — endopelvic fascia role in [[Needle Bladder Neck Suspension|needle bladder neck suspension]]**
+
+- The avascular plane of vaginal dissection lies between the vaginal mucous membrane and the visceral endopelvic fascia (vaginal muscularis + endopelvic fascia investing the vagina) — confirming the surgical identity of this composite layer
+- [[Needle Bladder Neck Suspension|Needle bladder neck suspension]] works by incorporating the endopelvic fascia between the vagina and urethra into the suspensory suture, creating a new point of lateral fixation for the fascial support layer beneath the bladder neck
+- This prevents downward descent of the urethra during abdominal pressure increases without elevating it beyond its normal position — an early empirical demonstration of the fascial stabilization principle later formalized in DeLancey's hammock hypothesis
+- The fascial attachment connects periurethral tissues and anterior vaginal wall to the [[Arcus Tendineus Fasciae Pelvis|ATFP]], consistent with [[delancey-1989]]
+
+### From [[delancey-1997]]
+**Anterior compartment endopelvic fascia in the [[Hammock Hypothesis|hammock mechanism]]:**
+- The layer formed by the anterior vaginal wall and its connection to the [[Arcus Tendineus Fasciae Pelvis|arcus tendineus fasciae pelvis]] via endopelvic fascia forms a hammock-like layer in which the bladder and [[Vesical Neck|vesical neck]] rest
+- During increases in abdominal pressure, the urethra is compressed against this supporting hammock — stability of this layer, not urethral height, determines stress continence
+- The endopelvic fascia may detach from its lateral attachments ([[Paravaginal Defect|paravaginal defect]]), disrupting the hammock mechanism and contributing to [[Stress Urinary Incontinence|SUI]]
+- Explains why some patients with large cystourethroceles can still be continent — if the suburethral fascial layer maintains stability at a lower level, the mechanism remains effective
 
 ## Clinical Practice
 Understanding that posterior compartment endopelvic fascia attaches primarily laterally (not as a midline septum) has important surgical implications. Midline plication during [[Posterior Colporrhaphy|posterior colporrhaphy]] compensates for abnormal anatomy rather than correcting it — yet it remains effective empirically. Site-specific posterior repair attempts to identify and repair localized defects in the endopelvic fascia, which may correlate with the level-specific anatomic defects described by DeLancey. The finding that lateral detachment is the primary support mechanism explains why trimming the mid vaginal wall and sewing the lateral walls together in the midline does not correct a rectocele.

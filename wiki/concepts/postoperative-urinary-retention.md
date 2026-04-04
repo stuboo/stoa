@@ -3,8 +3,8 @@ title: "Postoperative Urinary Retention"
 aliases: ["POUR", "urinary retention after surgery", "failed voiding trial", "postoperative retention"]
 category: "conditions"
 related: ["[[Voiding Dysfunction]]", "[[Voiding Trial]]", "[[Catheter Management]]", "[[Midurethral Sling]]", "[[Pelvic Organ Prolapse]]", "[[Stress Urinary Incontinence]]", "[[Urodynamic Testing]]", "[[Enhanced Recovery After Surgery]]", "[[Colpocleisis]]", "[[Postoperative Opioid Prescribing]]"]
-sources: ["[[mcdermott-2023]]"]
-last_updated: 2026-04-02
+sources: ["[[mcdermott-2023]]", "[[reagan-2025]]"]
+last_updated: 2026-04-03
 ---
 
 # Postoperative Urinary Retention
@@ -73,6 +73,15 @@ Postoperative urinary retention (POUR) is defined as the inability to voluntaril
 - Median time to resolution: 7 days
 - High prevalence of UTI (74.5%) among delayed POUR patients at time of catheter removal
 - Standard testing for UTI should be considered in all patients with delayed POUR
+
+### From [[reagan-2025]]
+**AUGS White Paper (2025 Update) — POUR management recommendations**
+
+- Catheter removal within 24 hours should be done for most patients without lower urinary tract injury; same-day removal is reasonable with awareness of increased risk of minor complications (incomplete bladder emptying, UTI)
+- Postoperative incomplete bladder emptying can be addressed with either intermittent self-catheterization or indwelling catheter
+- [[Voiding Trial|Voiding trials]] are more likely to succeed at longer postoperative intervals and when patients no longer require narcotic pain medication
+- **Antibiotic prophylaxis is NOT recommended** for patients with POUR discharged with an indwelling catheter or taught ISC
+- Self-directed at-home catheter removal with subsequent voiding function assessment is a safe, reasonable alternative to in-clinic voiding trial with high patient satisfaction
 
 ## Clinical Practice
 A [[Voiding Trial|voiding trial]] should always be performed before discharge unless prolonged catheterization is required. Modifiable risk factors include anticholinergic medications (consider discontinuing preoperatively), opioid use (minimize per [[Enhanced Recovery After Surgery|ERAS]] protocols), anesthesia type (general preferred over neuraxial when feasible), and overdistention prevention. For prolonged POUR after MUS, conservative management with ISC is first-line, with definitive treatment considered by 4 weeks.

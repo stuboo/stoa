@@ -2,8 +2,8 @@
 title: "Sacrocolpopexy"
 aliases: ["sacral colpopexy", "abdominal sacrocolpopexy", "laparoscopic sacrocolpopexy", "robotic sacrocolpopexy", "SCP", "sacrocervicopexy", "SCerP", "sacral colperineopexy"]
 category: "procedures"
-related: ["[[Pelvic Organ Prolapse]]", "[[Mesh Complications]]", "[[Patient-Reported Outcomes in Urogynecology]]", "[[Credentialing in Urogynecology]]", "[[Hysteropexy]]", "[[Uterosacral Ligament Suspension]]", "[[Sacrospinous Ligament Fixation]]", "[[Presacral Space Anatomy]]", "[[Postoperative Ileus and Small Bowel Obstruction]]"]
-sources: ["[[augs-2013]]", "[[tarnay-2023]]", "[[acog-2017]]", "[[andy-2025]]", "[[acog-augs-2019]]", "[[meriwether-2020]]", "[[rardin-2020]]", "[[chang-2025]]", "[[ferrando-2023]]", "[[flynn-2005]]", "[[wieslander-2006]]", "[[whitehead-2007]]", "[[handa-2007]]", "[[bradley-2007b]]", "[[burgio-2007b]]", "[[visco-2008]]", "[[brubaker-2008b]]", "[[bradley-2008]]", "[[cundiff-2008]]", "[[barber-2009]]"]
+related: ["[[Pelvic Organ Prolapse]]", "[[Mesh Complications]]", "[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]", "[[Credentialing in Urogynecology]]", "[[Hysteropexy]]", "[[Uterosacral Ligament Suspension]]", "[[Sacrospinous Ligament Fixation]]", "[[Presacral Space Anatomy]]", "[[Postoperative Ileus and Small Bowel Obstruction]]", "[[Pelvic Autonomic Nervous System]]", "[[Anterior Longitudinal Ligament]]"]
+sources: ["[[augs-2013]]", "[[tarnay-2023]]", "[[acog-2017]]", "[[andy-2025]]", "[[acog-augs-2019]]", "[[meriwether-2020]]", "[[rardin-2020]]", "[[chang-2025]]", "[[ferrando-2023]]", "[[flynn-2005]]", "[[wieslander-2006]]", "[[whitehead-2007]]", "[[handa-2007]]", "[[bradley-2007b]]", "[[brubaker-2006]]", "[[burgio-2007b]]", "[[visco-2008]]", "[[brubaker-2008b]]", "[[bradley-2008]]", "[[cundiff-2008]]", "[[barber-2009]]", "[[mccullough-2012]]", "[[good-2013]]", "[[nygaard-2013]]", "[[grimes-2014]]", "[[crisp-2016]]", "[[barber-2016]]", "[[ripperda-2017]]", "[[florian-rodriguez-2017]]", "[[giraudet-2018]]", "[[maldonado-2020]]"]
 last_updated: 2026-04-03
 ---
 
@@ -37,6 +37,12 @@ Sacrocolpopexy is a surgical procedure used to treat apical pelvic organ prolaps
 ### From [[tarnay-2023]]
 - The AUGS sacrocolpopexy credentialing guidelines (initially published 2013, reaffirmed 2021) are cited as a model for how professional societies should develop [[Credentialing in Urogynecology|credentialing standards]] for new technology and techniques
 - When hospitals lack specific guidance or training programs for NTT, credentialing bodies may look to professional society publications like the sacrocolpopexy guidelines to determine minimum requirements and appropriate training pathways
+
+### From [[maldonado-2020]]
+**Cadaver study (n=11) — posterior mesh arm placement guidance**
+- The apex of the [[Perineal Body|perineal body]] is 2–3 cm proximal to the hymenal remnant based on cadaver measurements (median perineal body height 2.3 cm, IQR 1.2 cm)
+- Findings support placing the sacrocolpopexy posterior mesh arm within 2–3 cm of the perineal body to help correct [[Perineal Descent|perineal descent]]
+- Further studies needed to verify this concept
 
 ## Clinical Practice
 AUGS guidelines establish the standard framework used by hospital credentialing committees when evaluating surgeons requesting sacrocolpopexy privileges. Surgeons must demonstrate competence through a combination of training documentation, proctored cases (for non-fellowship surgeons), and ongoing volume maintenance. All surgeons — including those already credentialed — should participate in annual internal audits tracking outcomes and complications. Continuing medical education in female pelvic reconstructive surgery must be documented annually.
@@ -154,6 +160,18 @@ AUGS guidelines establish the standard framework used by hospital credentialing 
 - No "safe area" for suture placement could be generalized across the width of the presacral space
 - Sacral venous plexus anastomoses found within 3 cm caudal to promontory in 90% of cadavers — sutures placed too inferiorly risk venous plexus injury
 - In living patients, venous vasodilation may reduce these cadaver-measured distances further
+
+### From [[brubaker-2006]]
+**CARE Trial — Primary Report: Prophylactic Burch at Sacrocolpopexy (N=322 RCT, 3-month outcomes)**
+- The Colpopexy and Urinary Reduction Efforts (CARE) trial is the definitive RCT establishing the benefit of concomitant [[Retropubic Colposuspension|Burch colposuspension]] at the time of open abdominal sacrocolpopexy in stress-continent women
+- Women with stage II–IV POP (POP-Q) without preoperative [[Stress Urinary Incontinence|SUI]] symptoms randomized to sacrocolpopexy + Burch (n=157) vs sacrocolpopexy alone (n=165); enrollment March 2002–February 2005, stopped early after first interim analysis for efficacy
+- **Primary outcome — stress incontinence at 3 months**: 33.6% Burch vs 57.4% control (P<0.001); adjusted OR 0.40 (95% CI 0.24–0.66)
+- **Bothersome SUI**: 6.1% Burch vs 24.5% control (P<0.001)
+- **Urge outcomes not worsened**: 32.7% Burch vs 38.4% control (P=0.48)
+- Benefit independent of preoperative urodynamic prolapse-reduction stress testing results
+- Operative time modestly longer with Burch: 190±55 vs 170±60 min (P=0.002); blood loss higher: 265±242 vs 192±125 mL (P<0.001)
+- Serious adverse events similar: 14.6% vs 14.5% (P=0.79)
+- This paper is the foundation for [[burgio-2007b]] (1-year), [[brubaker-2008b]] (2-year), and [[nygaard-2013]] (7-year E-CARE) follow-up analyses
 
 ### From [[whitehead-2007]]
 **CARE Trial — Prospective GI Complication Data (n=322)**
@@ -275,6 +293,100 @@ AUGS guidelines establish the standard framework used by hospital credentialing 
 - No difference in success rates between Burch colposuspension and control arms for any definition
 - See [[Surgical Success Definitions for POP]] for full analysis of all 18 definitions
 
+### From [[mccullough-2012]]
+**CT Urography Study — Right Ureter as Landmark for Sacral Promontory Localization (n=38 female patients)**
+- Retrospective descriptive study using CT urograms (April 2008–March 2011) to measure bilateral ureter-to-sacral promontory distances at the pelvic brim
+- Mean distance from left ureter to midsacral promontory (MSP): 35.9 ± 4.9 mm
+- Mean distance from right ureter to MSP: 30.4 ± 7.4 mm; after removing one outlier (56.3 mm): **29.7 ± 6.2 mm**
+- Right ureter distance to MSP ranged from 22 to 56 mm; 90% within 20–40 mm
+- No statistically significant correlation between BMI and ureter-to-promontory distance (P = 0.536 left, P = 0.180 right)
+- Left ureter distance weakly correlated with height (ρ = 0.331, P = 0.043); right ureter was not (ρ = −0.166, P = 0.318)
+- Authors recommend the **right ureter** as the landmark because the descending colon may interfere with left-sided localization
+- **Clinical application**: measuring approximately 30 ± 10 mm medial to the right ureter along the pelvic brim identifies the most likely location of the sacral promontory, particularly useful in patients with thick presacral fat pads where direct visualization or palpation is difficult during robotic-assisted sacrocolpopexy
+- Complements cadaveric data from [[flynn-2005]] (right ureter 28 ± 7 mm from midline at L5-S1) and [[wieslander-2006]] (vessel-free area analysis) — this study provides living-patient CT validation of ureter-promontory relationships
+
+### From [[good-2013]]
+**Vascular and Ureteral Anatomy Relative to the Midsacral Promontory — Combined Cadaveric (n=25) and CT (n=100) Study**
+- Right ureter, right common iliac artery, and LCIV all found within **3 cm** of the MSP — confirming findings of [[flynn-2005]], [[wieslander-2006]], and [[mccullough-2012]] with the largest combined cadaver + living-patient dataset
+- LCIV as close as **9.5 mm** from MSP (cadavers); confirmed as closest cephalad vessel
+- The most prominent structure in the surgical presacral space is the **L5-S1 disc**, not the sacral promontory — graft fixation at this level may lead to L5-S1 discitis
+- **Optimal mesh fixation**: anterior surface of S1; avoid dissection and fixation above the sacral promontory
+- The steep lumbosacral angle (avg 60° between L5 and S1) can serve as an intraoperative aid for identifying the sacral promontory
+- Aortic bifurcation significantly farther from MSP on CT (6.6 cm) vs cadavers (5.3 cm), likely due to age-related aortic elongation — but the right ureter and LCIV distances were statistically similar between groups
+- Supports identifying the right ureter prior to peritoneal dissection and monitoring it throughout; if rectosigmoid obscures visualization, mobilize it from the sacrum to allow more medial mesh fixation
+
+### From [[nygaard-2013]]
+**E-CARE: 7-year long-term outcomes of the CARE trial (n=215)**
+- Long-term follow-up of the randomized, masked CARE trial of stress continent women undergoing open abdominal sacrocolpopexy ± concomitant [[Retropubic Colposuspension|Burch urethropexy]] (21 surgeons, 7 PFDN sites, enrollment 2002–2005)
+- 92% of eligible CARE 2-year completers enrolled; 84% completed 5-year and 59% completed 7-year follow-up
+- **Anatomic POP failure (updated definition: apex below upper 1/3 of vagina or anterior/posterior wall past hymen)** gradually increased:
+  - Burch: 0.09 → 0.13 → 0.20 → 0.27 at 2, 3, 5, 7 years
+  - No Burch: 0.09 → 0.12 → 0.17 → 0.22 at 2, 3, 5, 7 years
+  - No significant difference between groups (7-yr difference 0.050; 95% CI −0.161, 0.271)
+- **Symptomatic POP failure** at 7 years: 0.29 (Burch) vs 0.24 (no Burch) — no significant difference
+- **Composite POP failure** at 7 years: 0.48 (Burch) vs 0.34 (no Burch) (difference 0.134; 95% CI −0.096, 0.322)
+- Of 31 anatomic failures, 11 involved the vaginal apex; half (16/31) denied POP symptoms and were not retreated
+- **95% of women had no POP retreatment by year 7** — despite nearly 1/3 meeting anatomic failure criteria
+- At least 36/215 (16.7%) had additional pelvic floor surgery by year 7: 11 for recurrent POP, 14 for [[Stress Urinary Incontinence|SUI]], 11 for [[Mesh Complications|mesh complications]]
+- **Key conclusion**: sacrocolpopexy provides durable symptom relief but anatomic support deteriorates over time; the disconnect between anatomic failure and symptomatic recurrence reinforces [[Surgical Success Definitions for POP|composite outcome definitions]]
+
+### From [[grimes-2014]]
+**E-CARE: Posterior compartment and bowel symptoms 5 years after open abdominal sacrocolpopexy (n=90)**
+- Secondary analysis of E-CARE trial examining posterior prolapse (pPOP) and [[Obstructed Defecation|obstructed defecation]] (OD) symptoms at 5 years (mean follow-up 7.1 years)
+- Three groups: No PR (Ap<0, n=37); No PR (Ap≥0, n=24); +PR (n=29); PR performed at surgeon's discretion
+- **Apical suspension alone resolved posterior prolapse in 96% of women with baseline pPOP (Ap≥0)** — 23/24 (96%, 95% CI 78.9-99.9%) had sustained resolution without concomitant [[Posterior Colporrhaphy|posterior repair]]
+- De novo posterior prolapse developed in only 6% (2/36) of women without baseline pPOP who did not receive PR
+- OD symptoms improved in all 3 groups after ASC regardless of baseline pPOP or PR status (17-19% residual OD at 5 years)
+- Paradoxically, recurrent pPOP and/or reoperation was highest in the +PR group: 27% (3/11) recurrent/persistent pPOP; 14% (4/29) underwent repeat PR — likely due to selection bias (surgeons chose PR for more severe cases)
+- Only 31% of +PR group had pPOP (Ap≥0) with OD symptoms at baseline; 38% who received PR had neither anatomic prolapse nor symptoms — suggesting the decision to perform concomitant PR was not evidence-based
+- **Conclusion**: Questions the necessity of routine concomitant posterior repair at the time of sacrocolpopexy; apical suspension alone may adequately correct posterior compartment prolapse in most women
+
+### From [[crisp-2016]]
+**First In Vivo Anatomy Study at the Sacral Suture Site (n=10, robotic SCP)**
+- Postoperative CT and MRI at 6-8 weeks after robotic sacrocolpopexy with a vascular clip placed at the base of the sacral suture
+- **Critical finding**: in living patients, major vascular and urologic structures are within 10-18 mm of the sacral suture — considerably closer than cadaveric studies suggest
+- Right internal iliac artery as close as **6 mm** from the suture; right ureter mean 18 mm (vs 28-34 mm in cadaveric studies)
+- Anterior longitudinal ligament only **2 mm thick** — minimal margin before disc/vertebral body penetration; supports the [[Mesh Complications|discitis/osteomyelitis]] risk reported in [[acog-2017]] and [[rardin-2020]]
+- Vertebral body directly below suture 70% of time; disc in 30%
+- See [[Presacral Space Anatomy]] for detailed distance measurements
+
+### From [[ripperda-2017]]
+**Cadaveric dissection (n=17 female cadavers) — autonomic nerve injury risk during promontory dissection**
+
+- The [[Pelvic Autonomic Nervous System|superior hypogastric plexus (SHP)]] is embedded in fatty connective tissue in the [[Presacral Space Anatomy|presacral space]] just below the peritoneum, at the level where sacral mesh fixation is performed
+- SHP formed below aortic bifurcation in 82.4% at median 21.3 mm; positioned left of midline in 58.8%
+- Exposure of the anterior surface of S1 for mesh fixation may lead to injury of the right hypogastric nerve or portions of the SHP
+- Because the peritoneal incision is typically extended inferiorly toward the posterior cul-de-sac and over the right [[Uterosacral Ligament|USL]], the right hypogastric nerve is specifically at risk
+- The surgical utility of sacrocolpopexy is limited to the area where the SHP and proximal extents of the hypogastric nerves are predictably found and can be visualized grossly below the aortic bifurcation
+
+### From [[florian-rodriguez-2017]]
+**S1 Nerve and [[Anterior Longitudinal Ligament|ALL]] Anatomy at the Sacral Promontory (n=18 female cadavers)**
+- First study mapping the S1 nerve position relative to the midsacral promontory: **~2.5 cm below and ~2 cm right of midline**, behind piriformis fascia and outside the [[Presacral Space Anatomy|presacral space]]
+- Sutures or tacks placed below the sacral promontory and to the right of midline risk S1 nerve injury; the shortest distance from midline to S1 foramina was only **1.3 cm**
+- Sacral nerve injury may be underdiagnosed — symptoms can manifest months to years after sacrocolpopexy
+- [[Anterior Longitudinal Ligament|ALL]] thickness at the sacral promontory level: median only **1.9 mm** (range 1.2–2.5 mm); concordant with [[crisp-2016]] (2 mm on postoperative imaging)
+- TEM showed well-arranged parallel longitudinal collagen fibers (similar to ACL of knee), explaining tensile strength despite thinness
+- Needle depth must be carefully controlled to avoid disc/vertebral body penetration — especially relevant in robotic sacrocolpopexy where lack of haptic feedback may increase the likelihood of placing sutures deeper than 2 mm
+- Closest cephalad vessel (LCIV): median 22 mm above MSP; aortic bifurcation: median 61 mm — consistent with [[wieslander-2006]] and [[good-2013]]
+- L5-S1 disc height median 16 mm — confirms that the most prominent structure in the surgical field is the disc, not the sacral promontory ([[good-2013]])
+
+### From [[barber-2016]]
+**BMJ 2016 Clinical Review — Pelvic Organ Prolapse**
+- Sacrocolpopexy is the **most commonly used abdominal technique** for apical POP repair
+- Provides **greater anatomical success** than native tissue vaginal repairs
+- Native tissue (non-mesh) vaginal repairs offer **decreased morbidity** compared with mesh-augmented sacrocolpopexy
+- Sacrocolpopexy is associated with **higher rates of mesh complications** vs native tissue repairs
+- Most often performed via **laparoscopy with or without robotic assistance**: associated with lower blood loss and quicker recovery compared with laparotomy
+- Transabdominal mesh procedures (i.e., sacrocolpopexy) have **not come under similar regulatory scrutiny** as transvaginal mesh — attributed to lower risk of mesh complications and a more favorable overall risk-benefit profile
+
+### From [[giraudet-2018]]
+**Surgical technique video — University Hospital of Lille (Am J Obstet Gynecol 2018)**
+- Learning curve for laparoscopic sacrocolpopexy is achieved after approximately **30 procedures**
+- Left common iliac vein is the most at-risk structure during promontory dissection (as close as 9 mm from midline), right ureter as close as 13 mm from MSP, right common iliac artery 14–39 mm
+- Hypogastric nerves are situated just under the peritoneum at the left of the midline — injury can cause bowel symptoms, voiding dysfunction, and sexual dysfunction
+- When significant vascularity is encountered on the anterior surface of S1, the authors propose an **alternative mesh fixation site** rather than risking vascular injury
+- Surgeons must dissect carefully and keep to the right to avoid the left common iliac vein
+
 ## Open Questions
 - Whether the 30-procedure/year and 5-sacrocolpopexy/year thresholds are evidence-based minimums or consensus-derived
 - Optimal metrics and benchmarks for internal audit quality improvement
@@ -286,3 +398,4 @@ AUGS guidelines establish the standard framework used by hospital credentialing 
 - [[Mesh Complications]] — adverse events associated with graft materials used in sacrocolpopexy
 - [[Credentialing in Urogynecology]] — broader credentialing framework modeled partly on sacrocolpopexy guidelines
 - [[Presacral Space Anatomy]] — vascular anatomy of the sacral suture site and injury risk
+- [[Pelvic Autonomic Nervous System]] — SHP at risk during promontory dissection; right hypogastric nerve at risk during peritoneal incision

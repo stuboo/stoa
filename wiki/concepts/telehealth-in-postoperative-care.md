@@ -2,7 +2,7 @@
 title: "Telehealth in Postoperative Care"
 aliases: ["telemedicine", "video visits", "remote patient monitoring", "virtual postoperative followup"]
 category: "outcomes"
-related: ["[[Patient-Reported Outcomes in Urogynecology]]", "[[Enhanced Recovery After Surgery]]"]
+related: ["[[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]]", "[[Enhanced Recovery After Surgery]]"]
 sources: ["[[smith-2020]]"]
 last_updated: 2026-04-03
 ---
@@ -22,7 +22,7 @@ Telehealth encompasses video visits, remote patient monitoring, and acute issue 
 - While increasingly used, there is a lack of robust data to support (or refute) telehealth's value in postoperative care
 - Significant reimbursement barriers remain
 - Large-scale randomized trials are needed to assess the true value of telehealth in the postoperative setting
-- [[Patient-Reported Outcomes in Urogynecology|Patient-reported outcomes]] such as functional status, symptoms, and QOL are a complementary adjunct to telehealth for postoperative surveillance
+- [[patient-reported-outcomes|Patient-reported outcomes]] such as functional status, symptoms, and QOL are a complementary adjunct to telehealth for postoperative surveillance
 
 ## Clinical Practice
 Consider telehealth for postoperative followup, particularly for patients with transportation barriers or those at low risk for complications. Video visits can substitute for routine in-person followup. Remote monitoring via wearables and messaging platforms may enable earlier detection of complications. Smartphone photography can facilitate wound assessment and triage of acute concerns. Consensus recommendations on postoperative followup for noncologic patients are currently lacking.
@@ -35,5 +35,5 @@ Consider telehealth for postoperative followup, particularly for patients with t
 - Integration of PRO tools with telehealth platforms for comprehensive remote surveillance
 
 ## See Also
-- [[Patient-Reported Outcomes in Urogynecology]] — PROs complement telehealth for remote surveillance
+- [[patient-reported-outcomes|Patient-Reported Outcomes in Urogynecology]] — PROs complement telehealth for remote surveillance
 - [[Enhanced Recovery After Surgery]] — ERAS discharge planning can incorporate telehealth followup

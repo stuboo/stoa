@@ -2,7 +2,7 @@
 title: "Preoperative Evaluation"
 aliases: ["preoperative assessment", "preoperative H&P", "preop evaluation", "surgical clearance"]
 category: "procedures"
-related: ["[[Frailty Assessment]]", "[[Perioperative Cardiac Risk Stratification]]", "[[Obstructive Sleep Apnea Screening]]", "[[Perioperative Anticoagulation Management]]", "[[Preoperative Nutritional Optimization]]", "[[Enhanced Recovery After Surgery]]", "[[Cognitive Screening for Surgery]]"]
+related: ["[[Frailty Assessment]]", "[[Perioperative Cardiac Risk Stratification]]", "[[Obstructive Sleep Apnea Screening]]", "[[Perioperative Anticoagulation Management]]", "[[Preoperative Nutritional Optimization]]", "[[Enhanced Recovery After Surgery]]", "Cognitive Screening for Surgery"]
 sources: ["[[stoffel-2020]]"]
 last_updated: 2026-04-03
 ---
