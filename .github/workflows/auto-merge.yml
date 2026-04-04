@@ -15,11 +15,12 @@ jobs:
       - name: Approve and merge PR
         uses: actions/github-script@v7
         with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             // Approve
             await github.rest.pulls.createReview({
               owner: context.repo.owner,
-              repo: context.repo.name,
+              repo: context.repo.repo,
               pull_number: context.issue.number,
               event: 'APPROVE'
             });
@@ -27,7 +28,7 @@ jobs:
             // Squash merge immediately
             await github.rest.pulls.merge({
               owner: context.repo.owner,
-              repo: context.repo.name,
+              repo: context.repo.repo,
               pull_number: context.issue.number,
               merge_method: 'squash'
             });
