@@ -7,7 +7,7 @@ on:
 jobs:
   auto-merge:
     runs-on: ubuntu-latest
-    if: github.actor == 'github-actions[bot]' || github.actor == 'ryanstewart' || github.actor == 'stuboo'
+    if: github.actor == 'github-actions[bot]' || github.actor == 'stuboo'
     permissions:
       contents: write
       pull-requests: write
