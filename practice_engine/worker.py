@@ -29,6 +29,7 @@ load_dotenv(ENV_FILE)
 
 TWILIO_ACCOUNT_SID = os.getenv("TWILIO_ACCOUNT_SID", "")
 TWILIO_AUTH_TOKEN = os.getenv("TWILIO_AUTH_TOKEN", "")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 
 
 def get_processed_sids() -> set[str]:
@@ -92,21 +93,66 @@ def download_recording(client, recording, tmp_dir: str) -> str:
     return file_path
 
 
+def transcribe_audio(audio_path: str, question_text: str) -> str | None:
+    """Transcribe audio using OpenAI Whisper API.
+
+    Uses the question text as a prompt to improve medical terminology accuracy.
+    Returns the transcription text, or None if the recording is too short/silent.
+    """
+    from openai import OpenAI
+
+    client = OpenAI(api_key=OPENAI_API_KEY)
+
+    with open(audio_path, "rb") as audio_file:
+        transcription = client.audio.transcriptions.create(
+            model="whisper-1",
+            file=audio_file,
+            prompt=question_text,
+        )
+
+    text = transcription.text.strip()
+    word_count = len(text.split())
+
+    if word_count < 10:
+        print(f"  WARNING: Transcription too short ({word_count} words) — skipping.")
+        return None
+
+    print(f"  Transcribed: {word_count} words")
+    return text
+
+
 def run(dry_run: bool = False) -> None:
     """Main worker loop: poll, download, (future: transcribe + score)."""
     if dry_run:
         print("[DRY RUN] Using fixture data — no Twilio API calls.")
-        # Fixture: simulate one new recording
         print("[DRY RUN] Found 1 new recording (fixture)")
         print("[DRY RUN] Recording SID: RE_fixture_001")
         print("[DRY RUN] Attempt ID: 00000000-0000-4000-8000-000000000001")
         print("[DRY RUN] Download skipped (fixture mode)")
-        print("[DRY RUN] V1-005 poll+download step complete.")
+        fixture_transcription = (
+            "For sacrocolpopexy versus uterosacral ligament suspension, "
+            "I consider several patient factors. Sacrocolpopexy is my preferred "
+            "approach for younger, sexually active patients with significant "
+            "apical prolapse. The procedure offers superior long-term anatomical "
+            "outcomes with durability rates above 90 percent at five years. "
+            "However, it requires general anesthesia and carries risks of mesh "
+            "exposure and sacral hemorrhage. For uterosacral ligament suspension, "
+            "I favor this in patients who prefer a native tissue repair or have "
+            "contraindications to mesh. The vaginal approach offers shorter "
+            "operative time and recovery but has a notable risk of ureteral kinking "
+            "requiring intraoperative cystoscopy."
+        )
+        print(f"[DRY RUN] Transcription: {len(fixture_transcription.split())} words")
+        print(f"[DRY RUN] '{fixture_transcription[:80]}...'")
+        print("[DRY RUN] V1-006 transcription step complete.")
         return
 
     # Validate credentials
     if not TWILIO_ACCOUNT_SID or not TWILIO_AUTH_TOKEN:
         print("ERROR: TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN must be set in .env")
+        sys.exit(1)
+    if not OPENAI_API_KEY:
+        print("ERROR: OPENAI_API_KEY must be set in .env")
         sys.exit(1)
 
     from twilio.rest import Client
@@ -136,12 +182,24 @@ def run(dry_run: bool = False) -> None:
                 print(f"  ERROR downloading {rec.sid}: {e}")
                 continue
 
-            # TODO: V1-006 will add Whisper transcription here
+            # ── Transcribe via Whisper ──
+            # Use the question heading as context for medical term accuracy
+            question_context = f"URPS oral board question. Attempt ID: {attempt_id or 'unknown'}"
+            try:
+                transcription = transcribe_audio(audio_path, question_context)
+            except Exception as e:
+                print(f"  ERROR transcribing {rec.sid}: {e}")
+                continue
+
+            if transcription is None:
+                # Too short / silent — skip but mark processed to avoid re-polling
+                mark_processed(rec.sid)
+                print(f"  Marked {rec.sid} as processed (skipped — too short).")
+                continue
+
             # TODO: V1-007 will add wiki context retrieval here
             # TODO: V1-008 will add Claude Code scoring here
 
-            # For now, just mark as processed after successful download
-            # (Future stories will move this after scoring is complete)
             mark_processed(rec.sid)
             print(f"  Marked {rec.sid} as processed.")
 
