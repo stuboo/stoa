@@ -1,0 +1,76 @@
+# Ralph Progress Log
+Started: 2026-04-11
+
+## Codebase Patterns
+- All files MUST be inside practice_engine/ — never write outside this directory
+- Questions are inlined in index.html <script> block (no fetch, works on file:// URLs)
+- CONFIG object at top of script block holds STAGE_URL, TWILIO_NUMBER, AUTH_SECRET
+- localStorage key 'urps_attempts' stores per-question attempt counts as JSON {question_id: count}
+- Use crypto.randomUUID() with fallback for older Safari
+- Twilio Functions use `exports.handler = async function (context, event, callback)` signature
+- Twilio Sync documents are created via `context.getTwilioClient().sync.v1.services(SID).documents.create()`
+- CORS headers must be set manually in Twilio Functions (no automatic CORS)
+- Twilio Function env vars are accessed via `context.VAR_NAME`
+- Request headers in Twilio Functions are at `event.request.headers` (lowercase keys)
+- Twilio VoiceResponse TwiML: `new Twilio.twiml.VoiceResponse()` — use `.say()`, `.record()`, `.hangup()`
+- `context.DOMAIN_NAME` gives the Twilio Functions service domain for building callback URLs
+- Caller phone number is in `event.From` on incoming voice webhooks
+
+---
+
+## 2026-04-11 - V1-001
+- Implemented: Single static HTML page with 10 URPS oral board questions
+- Files changed: practice_engine/index.html (created)
+- Questions cover URP1 (POP), URP2 (Anorectal), URP4 (SUI/OAB), URP5 (Neurogenic), URP7 (BPS), URP8 (UTI), URP9 (Congenital)
+- Each question has: id, urps_id, heading, question_text
+- Blue (#0000FF) background, yellow (#FFFF00) heading, white text
+- Random question on load, "Next Question" button, "Call to Answer" button
+- Mobile-optimized with viewport meta tag
+- Works from file:// URL (no fetch for question data)
+- **Learnings for future iterations:**
+  - Questions inlined in <script> block — any changes to question schema must update both the QUESTIONS array and the staging POST payload
+  - CONFIG object at top of script is where Twilio integration will wire in (V1-004)
+  - The call button already handles staging flow when CONFIG.STAGE_URL is set — future stories just need to set the config values
+  - UUID generation has Safari fallback — don't assume crypto.randomUUID exists
+---
+
+## 2026-04-11 - V1-002
+- Implemented: Twilio Serverless Function at /stage that stores question data in Twilio Sync
+- Files changed: practice_engine/twilio-functions/stage.js (created), practice_engine/.env.example (created)
+- Function validates X-Auth-Token header against AUTH_SECRET env var, returns 401 if invalid
+- Stores payload as Sync document with uniqueName=attempt_id, TTL of 1 hour
+- CORS headers included for cross-origin POST from file:// or any origin
+- **Learnings for future iterations:**
+  - Twilio Functions have a specific handler signature: `exports.handler = async function (context, event, callback)`
+  - `context` holds env vars and `getTwilioClient()`, `event` holds request body fields and `event.request.headers`
+  - Headers in `event.request.headers` are lowercase (e.g., `x-auth-token` not `X-Auth-Token`)
+  - Sync documents support TTL for auto-cleanup — good for ephemeral staging data
+  - CORS preflight (OPTIONS) must be handled explicitly in Twilio Functions
+---
+
+## 2026-04-11 - V1-003
+- Implemented: Twilio Serverless Function at /voice that handles incoming calls, validates caller, reads staged question from Sync, and records the answer
+- Files changed: practice_engine/twilio-functions/voice.js (created), practice_engine/.env.example (updated)
+- Caller validation: checks event.From against ALLOWED_CALLER env var
+- Reads most recent Sync document (list with limit=1, order=desc) to get staged question
+- TwiML: say greeting with question id/heading, then record with maxLength=600 and playBeep=true
+- Recording status callback URL includes attempt_id as query param for worker correlation
+- **Learnings for future iterations:**
+  - VoiceResponse TwiML is at `new Twilio.twiml.VoiceResponse()` — returns XML, not JSON
+  - `context.DOMAIN_NAME` provides the service domain for building callback URLs within Twilio Functions
+  - Caller ID is in `event.From` for voice webhooks (not in headers)
+  - Sync documents.list() supports `limit` and `order` params — use `order: 'desc'` to get most recent
+  - The recording status callback with attempt_id query param is how the worker will correlate recordings to questions
+---
+
+## 2026-04-11 - V1-004
+- Verified: All acceptance criteria already implemented in V1-001's index.html
+- Call flow: generates UUID → POSTs to CONFIG.STAGE_URL with auth header → waits for 200 OK → triggers tel: link
+- Error handling: red error message shown on staging failure, call not initiated
+- Attempt tracking: localStorage persists per-question counts, displayed on slide
+- Graceful fallback: if CONFIG.STAGE_URL is empty, skips staging and dials directly
+- Files changed: none (code already complete), prd.json updated
+- **Learnings for future iterations:**
+  - V1-001 proactively built the full staging call flow — always check existing code before implementing
+  - The CONFIG.STAGE_URL empty-string check doubles as an "unconfigured" fallback mode
+---
