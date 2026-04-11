@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>URPS Oral Board Practice</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: #0000FF;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    min-height: 100vh;
+  }
+  .slide {
+    max-width: 640px;
+    width: 100%;
+    text-align: center;
+  }
+  .urps-id {
+    color: #FFFF00;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    opacity: 0.8;
+  }
+  h1 {
+    color: #FFFF00;
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+  .question-text {
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+  .attempt-count {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+  }
+  .btn-call {
+    display: inline-block;
+    background: #FFFF00;
+    color: #0000FF;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-call:active { opacity: 0.8; }
+  .btn-next {
+    display: inline-block;
+    background: transparent;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-next:active { opacity: 0.6; }
+  .error-msg {
+    color: #FF4444;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="slide">
+  <div class="urps-id" id="urpsId"></div>
+  <h1 id="heading"></h1>
+  <p class="question-text" id="questionText"></p>
+  <div class="attempt-count" id="attemptCount"></div>
+  <button class="btn-call" id="callBtn">Call to Answer</button>
+  <div><button class="btn-next" id="nextBtn">Next Question</button></div>
+  <div class="error-msg" id="errorMsg"></div>
+</div>
+
+<script>
+// ─── Configuration ──────────────────────────────────────────────
+var CONFIG = {
+  STAGE_URL: '',       // Twilio Function URL for /stage
+  TWILIO_NUMBER: '',   // tel: number e.g. +15551234567
+  AUTH_SECRET: ''      // shared secret for X-Auth-Token
+};
+
+// ─── Questions (URPS Blueprint) ─────────────────────────────────
+var QUESTIONS = [
+  {
+    id: 'q1',
+    urps_id: 'URP1.4',
+    heading: 'Pelvic Organ Prolapse: Apical Surgical Management',
+    question_text: 'Discuss your patient selection and counseling for sacrocolpopexy versus uterosacral ligament suspension. Include your discussion of efficacy, risks, and potential complications for each approach, and how patient factors influence your recommendation.'
+  },
+  {
+    id: 'q2',
+    urps_id: 'URP1.3',
+    heading: 'Pelvic Organ Prolapse: Nonsurgical Management',
+    question_text: 'A 72-year-old woman presents with symptomatic stage III pelvic organ prolapse. She prefers nonsurgical management. Describe your approach to pessary fitting, management of complications, and counseling on expected outcomes. When would you recommend transitioning to surgical management?'
+  },
+  {
+    id: 'q3',
+    urps_id: 'URP2.5',
+    heading: 'Anorectal Disorders: Sphincteroplasty',
+    question_text: 'A 38-year-old woman presents with fecal incontinence 6 months after a fourth-degree obstetric laceration repair. Describe your diagnostic workup, indications for anal sphincteroplasty, surgical technique, and expected outcomes. What alternative treatments would you consider?'
+  },
+  {
+    id: 'q4',
+    urps_id: 'URP4.3',
+    heading: 'Stress Urinary Incontinence: Treatment',
+    question_text: 'Discuss your approach to the evaluation and management of recurrent stress urinary incontinence after a failed midurethral sling. Include your diagnostic workup, counseling regarding repeat surgery versus alternative procedures, and management of potential complications.'
+  },
+  {
+    id: 'q5',
+    urps_id: 'URP4.4',
+    heading: 'Overactive Bladder: Treatment',
+    question_text: 'Describe your stepwise approach to managing refractory overactive bladder. Discuss the mechanisms of action, efficacy, and risks of pharmacologic therapies, onabotulinumtoxinA injection, and sacral neuromodulation. How do you counsel patients on choosing between these options?'
+  },
+  {
+    id: 'q6',
+    urps_id: 'URP5.3',
+    heading: 'Neurogenic Bladder: Treatment',
+    question_text: 'A 45-year-old woman with multiple sclerosis presents with urinary retention and recurrent UTIs. Describe your evaluation, interpretation of urodynamic findings, and management plan including catheterization options and pharmacologic therapy. How do you monitor for upper tract deterioration?'
+  },
+  {
+    id: 'q7',
+    urps_id: 'URP7.3',
+    heading: 'Bladder Pain Syndrome: Treatment',
+    question_text: 'Describe your multimodal approach to managing a patient with painful bladder syndrome/interstitial cystitis. Discuss first-line through third-line therapies, the role of intravesical instillations, and how you counsel patients regarding expected outcomes and the chronic nature of this condition.'
+  },
+  {
+    id: 'q8',
+    urps_id: 'URP8.2',
+    heading: 'Urinary Tract Injury: Bladder Injury Management',
+    question_text: 'During a laparoscopic hysterectomy, you identify a 2 cm cystotomy at the dome of the bladder. Describe your intraoperative management, repair technique, and postoperative care. How does your approach change if the injury involves the trigone or is identified postoperatively?'
+  },
+  {
+    id: 'q9',
+    urps_id: 'URP9.1',
+    heading: 'Congenital Anomalies of the Female Urogenital System',
+    question_text: 'A 16-year-old presents with primary amenorrhea and cyclic pelvic pain. Imaging reveals a uterine didelphys with obstructed hemivagina. Discuss your diagnostic approach, the embryologic basis of this anomaly, and your surgical management plan including timing and technique.'
+  },
+  {
+    id: 'q10',
+    urps_id: 'URP1.2',
+    heading: 'Pelvic Organ Prolapse: Diagnosis and Examination',
+    question_text: 'Describe the components of the POP-Q examination system. A patient presents with the following measurements: Aa +1, Ba +3, C -2, D -5, Ap -2, Bp -2, gh 4, pb 3, tvl 9. Interpret these findings, assign a POP-Q stage, and discuss how these findings guide your management recommendations.'
+  }
+];
+
+// ─── App State ──────────────────────────────────────────────────
+var currentQuestion = null;
+
+function getAttemptCounts() {
+  try {
+    return JSON.parse(localStorage.getItem('urps_attempts') || '{}');
+  } catch(e) { return {}; }
+}
+
+function incrementAttempt(questionId) {
+  var counts = getAttemptCounts();
+  counts[questionId] = (counts[questionId] || 0) + 1;
+  localStorage.setItem('urps_attempts', JSON.stringify(counts));
+}
+
+function showQuestion(q) {
+  currentQuestion = q;
+  document.getElementById('urpsId').textContent = q.urps_id;
+  document.getElementById('heading').textContent = q.heading;
+  document.getElementById('questionText').textContent = q.question_text;
+  var counts = getAttemptCounts();
+  var count = counts[q.id] || 0;
+  document.getElementById('attemptCount').textContent =
+    count > 0 ? 'Attempts: ' + count : '';
+  document.getElementById('errorMsg').style.display = 'none';
+}
+
+function pickRandom() {
+  var idx = Math.floor(Math.random() * QUESTIONS.length);
+  showQuestion(QUESTIONS[idx]);
+}
+
+function generateUUID() {
+  // crypto.randomUUID not available on older Safari, fallback
+  if (typeof crypto !== 'undefined' && crypto.randomUUID) {
+    return crypto.randomUUID();
+  }
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+    var r = Math.random() * 16 | 0;
+    return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+  });
+}
+
+document.getElementById('callBtn').addEventListener('click', function() {
+  var errorEl = document.getElementById('errorMsg');
+  errorEl.style.display = 'none';
+
+  if (!CONFIG.STAGE_URL || !CONFIG.TWILIO_NUMBER) {
+    // No staging configured — just dial directly
+    incrementAttempt(currentQuestion.id);
+    showQuestion(currentQuestion);
+    if (CONFIG.TWILIO_NUMBER) {
+      window.location = 'tel:' + CONFIG.TWILIO_NUMBER;
+    }
+    return;
+  }
+
+  var attemptId = generateUUID();
+  var payload = {
+    attempt_id: attemptId,
+    question_id: currentQuestion.id,
+    question_text: currentQuestion.question_text,
+    heading: currentQuestion.heading
+  };
+
+  fetch(CONFIG.STAGE_URL, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Auth-Token': CONFIG.AUTH_SECRET
+    },
+    body: JSON.stringify(payload)
+  })
+  .then(function(res) {
+    if (!res.ok) throw new Error('Staging failed: ' + res.status);
+    incrementAttempt(currentQuestion.id);
+    showQuestion(currentQuestion);
+    window.location = 'tel:' + CONFIG.TWILIO_NUMBER;
+  })
+  .catch(function(err) {
+    errorEl.textContent = err.message || 'Failed to stage question. Check your connection.';
+    errorEl.style.display = 'block';
+  });
+});
+
+document.getElementById('nextBtn').addEventListener('click', function() {
+  pickRandom();
+});
+
+// ─── Init ───────────────────────────────────────────────────────
+pickRandom();
+</script>
+</body>
+</html>
