@@ -11,6 +11,7 @@ Usage:
 
 import argparse
 import os
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -23,6 +24,47 @@ BASE_DIR = Path(__file__).resolve().parent
 SCORES_DIR = BASE_DIR / "scores"
 PROCESSED_FILE = SCORES_DIR / ".processed"
 ENV_FILE = BASE_DIR / ".env"
+WIKI_DIR = BASE_DIR.parent / "wiki"
+
+# ─── Questions (must match index.html) ─────────────────────────
+QUESTIONS = {
+    "q1":  {"urps_id": "URP1.4", "heading": "Pelvic Organ Prolapse: Apical Surgical Management",
+            "question_text": "Discuss your patient selection and counseling for sacrocolpopexy versus uterosacral ligament suspension."},
+    "q2":  {"urps_id": "URP1.3", "heading": "Pelvic Organ Prolapse: Nonsurgical Management",
+            "question_text": "A 72-year-old woman presents with symptomatic stage III pelvic organ prolapse. She prefers nonsurgical management."},
+    "q3":  {"urps_id": "URP2.5", "heading": "Anorectal Disorders: Sphincteroplasty",
+            "question_text": "A 38-year-old woman presents with fecal incontinence 6 months after a fourth-degree obstetric laceration repair."},
+    "q4":  {"urps_id": "URP4.3", "heading": "Stress Urinary Incontinence: Treatment",
+            "question_text": "Discuss your approach to the evaluation and management of recurrent stress urinary incontinence after a failed midurethral sling."},
+    "q5":  {"urps_id": "URP4.4", "heading": "Overactive Bladder: Treatment",
+            "question_text": "Describe your stepwise approach to managing refractory overactive bladder."},
+    "q6":  {"urps_id": "URP5.3", "heading": "Neurogenic Bladder: Treatment",
+            "question_text": "A 45-year-old woman with multiple sclerosis presents with urinary retention and recurrent UTIs."},
+    "q7":  {"urps_id": "URP7.3", "heading": "Bladder Pain Syndrome: Treatment",
+            "question_text": "Describe your multimodal approach to managing a patient with painful bladder syndrome/interstitial cystitis."},
+    "q8":  {"urps_id": "URP8.2", "heading": "Urinary Tract Injury: Bladder Injury Management",
+            "question_text": "During a laparoscopic hysterectomy, you identify a 2 cm cystotomy at the dome of the bladder."},
+    "q9":  {"urps_id": "URP9.1", "heading": "Congenital Anomalies of the Female Urogenital System",
+            "question_text": "A 16-year-old presents with primary amenorrhea and cyclic pelvic pain."},
+    "q10": {"urps_id": "URP1.2", "heading": "Pelvic Organ Prolapse: Diagnosis and Examination",
+            "question_text": "Describe the components of the POP-Q examination system."},
+}
+
+# ─── URPS → wiki category mapping ─────────────────────────────
+URPS_CATEGORY_MAP: dict[str, list[str]] = {
+    "URP1": ["procedures", "anatomy", "conditions"],
+    "URP2": ["conditions", "procedures"],
+    "URP3": ["conditions", "diagnostics"],
+    "URP4": ["conditions", "procedures", "pharmacology"],
+    "URP5": ["conditions", "diagnostics"],
+    "URP6": ["conditions", "diagnostics"],
+    "URP7": ["conditions", "pharmacology"],
+    "URP8": ["procedures"],
+    "URP9": ["procedures", "conditions"],
+}
+
+# Max wiki context budget in words (~8000 tokens ≈ 6000 words)
+WIKI_CONTEXT_MAX_WORDS = 6000
 
 # ─── Load env ───────────────────────────────────────────────────
 load_dotenv(ENV_FILE)
@@ -30,6 +72,7 @@ load_dotenv(ENV_FILE)
 TWILIO_ACCOUNT_SID = os.getenv("TWILIO_ACCOUNT_SID", "")
 TWILIO_AUTH_TOKEN = os.getenv("TWILIO_AUTH_TOKEN", "")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+SYNC_SERVICE_SID = os.getenv("SYNC_SERVICE_SID", "")
 
 
 def get_processed_sids() -> set[str]:
@@ -121,6 +164,151 @@ def transcribe_audio(audio_path: str, question_text: str) -> str | None:
     return text
 
 
+def lookup_question_from_sync(client, attempt_id: str) -> dict | None:
+    """Look up the staged question data from Twilio Sync by attempt_id.
+
+    Returns dict with question_id, heading, question_text, urps_id or None.
+    Falls back to local QUESTIONS dict if Sync lookup fails.
+    """
+    if not SYNC_SERVICE_SID:
+        return None
+    try:
+        doc = (
+            client.sync.v1
+            .services(SYNC_SERVICE_SID)
+            .documents(attempt_id)
+            .fetch()
+        )
+        data = doc.data
+        question_id = data.get("question_id", "")
+        # Enrich with local question data for URPS ID
+        local = QUESTIONS.get(question_id, {})
+        return {
+            "question_id": question_id,
+            "heading": data.get("heading", ""),
+            "question_text": data.get("question_text", ""),
+            "urps_id": local.get("urps_id", ""),
+        }
+    except Exception as e:
+        print(f"  WARNING: Sync lookup failed for {attempt_id}: {e}")
+        return None
+
+
+def parse_category_concepts(category_path: Path) -> list[dict[str, str]]:
+    """Parse a wiki category .md file, extracting concept slugs and display names.
+
+    Category files use markdown table rows like:
+        | [[slug|Display Name]] | 3 | Summary text |
+    """
+    concepts = []
+    text = category_path.read_text()
+    # Match [[slug|Display Name]] or [[slug\|Display Name]] (Obsidian escapes | in tables)
+    for match in re.finditer(r"\[\[([^\]|\\]+?)(?:\\?\|([^\]]+?))?\]\]", text):
+        slug = match.group(1)
+        display = match.group(2) or slug
+        concepts.append({"slug": slug, "display": display})
+    return concepts
+
+
+def score_concept_relevance(concept_display: str, question_text: str) -> int:
+    """Score how relevant a concept is to a question based on keyword overlap."""
+    # Normalize both strings to lowercase words
+    concept_words = set(concept_display.lower().replace("-", " ").split())
+    question_words = set(question_text.lower().split())
+    # Remove short/common words
+    stopwords = {"a", "an", "the", "and", "or", "of", "for", "in", "to", "is",
+                 "with", "on", "by", "at", "from", "as", "your", "you", "how",
+                 "do", "does", "what", "when", "this", "that", "her", "his",
+                 "she", "he", "are", "was", "were", "be", "been", "being",
+                 "have", "has", "had", "not", "but", "if", "its", "it"}
+    concept_words -= stopwords
+    question_words -= stopwords
+    return len(concept_words & question_words)
+
+
+def retrieve_wiki_context(urps_id: str, question_text: str) -> str:
+    """Retrieve relevant wiki context for a question.
+
+    Maps the URPS category to wiki categories, finds relevant concept articles
+    by keyword matching, reads them, and returns combined text within budget.
+    Wiki directory is READ-ONLY — this function only reads.
+    """
+    # Extract the URP prefix (e.g., "URP1" from "URP1.4")
+    urps_prefix = urps_id.split(".")[0] if "." in urps_id else urps_id
+    wiki_categories = URPS_CATEGORY_MAP.get(urps_prefix, [])
+
+    if not wiki_categories:
+        print(f"  WARNING: No wiki category mapping for {urps_prefix}")
+        return ""
+
+    if not WIKI_DIR.exists():
+        print(f"  WARNING: Wiki directory not found at {WIKI_DIR}")
+        return ""
+
+    # Collect all concepts from relevant categories
+    all_concepts: list[dict[str, str]] = []
+    seen_slugs: set[str] = set()
+    for cat_name in wiki_categories:
+        cat_path = WIKI_DIR / "categories" / f"{cat_name}.md"
+        if not cat_path.exists():
+            print(f"  WARNING: Category file not found: {cat_path.name}")
+            continue
+        for concept in parse_category_concepts(cat_path):
+            if concept["slug"] not in seen_slugs:
+                seen_slugs.add(concept["slug"])
+                all_concepts.append(concept)
+
+    if not all_concepts:
+        print("  WARNING: No concepts found in relevant wiki categories")
+        return ""
+
+    # Score and rank concepts by relevance to the question
+    scored = []
+    for concept in all_concepts:
+        score = score_concept_relevance(concept["display"], question_text)
+        # Also check slug words
+        slug_score = score_concept_relevance(concept["slug"], question_text)
+        scored.append((max(score, slug_score), concept))
+
+    scored.sort(key=lambda x: x[0], reverse=True)
+
+    # Select top 3-5 concepts (at least 3 if available, up to 5 with nonzero score)
+    selected = []
+    for score, concept in scored:
+        if len(selected) >= 5:
+            break
+        if len(selected) >= 3 and score == 0:
+            break
+        selected.append(concept)
+
+    if not selected:
+        print("  WARNING: No relevant wiki concepts found for this question")
+        return ""
+
+    # Read selected concept articles, staying within word budget
+    context_parts = []
+    total_words = 0
+    for concept in selected:
+        article_path = WIKI_DIR / "concepts" / f"{concept['slug']}.md"
+        if not article_path.exists():
+            continue
+        content = article_path.read_text()
+        word_count = len(content.split())
+        if total_words + word_count > WIKI_CONTEXT_MAX_WORDS and context_parts:
+            # Budget exceeded — stop adding more
+            break
+        context_parts.append(f"## {concept['display']}\n\n{content}")
+        total_words += word_count
+
+    if not context_parts:
+        print("  WARNING: No wiki concept articles could be read")
+        return ""
+
+    context = "\n\n---\n\n".join(context_parts)
+    print(f"  Wiki context: {len(context_parts)} articles, ~{total_words} words")
+    return context
+
+
 def run(dry_run: bool = False) -> None:
     """Main worker loop: poll, download, (future: transcribe + score)."""
     if dry_run:
@@ -144,7 +332,19 @@ def run(dry_run: bool = False) -> None:
         )
         print(f"[DRY RUN] Transcription: {len(fixture_transcription.split())} words")
         print(f"[DRY RUN] '{fixture_transcription[:80]}...'")
-        print("[DRY RUN] V1-006 transcription step complete.")
+        # Wiki context retrieval (uses real wiki files even in dry-run)
+        fixture_urps_id = "URP1.4"
+        fixture_question = (
+            "Discuss your patient selection and counseling for sacrocolpopexy "
+            "versus uterosacral ligament suspension."
+        )
+        print(f"[DRY RUN] Retrieving wiki context for {fixture_urps_id}...")
+        wiki_context = retrieve_wiki_context(fixture_urps_id, fixture_question)
+        if wiki_context:
+            print(f"[DRY RUN] Wiki context retrieved: ~{len(wiki_context.split())} words")
+        else:
+            print("[DRY RUN] WARNING: No wiki context available")
+        print("[DRY RUN] V1-007 wiki context step complete.")
         return
 
     # Validate credentials
@@ -197,7 +397,27 @@ def run(dry_run: bool = False) -> None:
                 print(f"  Marked {rec.sid} as processed (skipped — too short).")
                 continue
 
-            # TODO: V1-007 will add wiki context retrieval here
+            # ── Look up question data ──
+            question_data = None
+            if attempt_id:
+                question_data = lookup_question_from_sync(client, attempt_id)
+            if question_data:
+                urps_id = question_data["urps_id"]
+                full_question = question_data["question_text"]
+                print(f"  Question: {question_data['question_id']} ({urps_id})")
+            else:
+                urps_id = ""
+                full_question = question_context
+                print("  WARNING: Could not identify question — using generic context")
+
+            # ── Wiki context retrieval ──
+            if urps_id:
+                wiki_context = retrieve_wiki_context(urps_id, full_question)
+            else:
+                wiki_context = ""
+            if not wiki_context:
+                print("  WARNING: Proceeding with reduced context (no wiki articles)")
+
             # TODO: V1-008 will add Claude Code scoring here
 
             mark_processed(rec.sid)
