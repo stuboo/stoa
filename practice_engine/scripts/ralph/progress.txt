@@ -22,6 +22,10 @@ Started: 2026-04-11
 - Worker supports --dry-run flag for testing without API calls
 - Whisper transcription uses `openai.audio.transcriptions.create()` with question text as prompt for medical term accuracy
 - OPENAI_API_KEY is validated at startup alongside Twilio credentials
+- Obsidian wikilinks in markdown tables use `\|` (escaped pipe) — parse with regex `[[slug\|Display]]`
+- QUESTIONS dict in worker.py must stay in sync with QUESTIONS array in index.html
+- Wiki concept articles are large (3000-7000 words) — context budget of 6000 words fits 1-2 articles typically
+- SYNC_SERVICE_SID is used by worker.py to look up staged question data from Twilio Sync
 
 ---
 
@@ -116,4 +120,24 @@ Started: 2026-04-11
   - Silent/too-short recordings should still be marked as processed to avoid re-polling on next run
   - V1-007 and V1-008 will insert wiki context retrieval and Claude scoring between transcription and mark_processed
   - The `transcription` variable is available in the run() loop for V1-007/008 to consume
+---
+
+## 2026-04-11 - V1-007
+- Implemented: Wiki context retrieval in worker.py
+- Files changed: practice_engine/worker.py, practice_engine/.env.example
+- Added URPS_CATEGORY_MAP mapping URP1-URP9 to wiki category names
+- Added QUESTIONS dict (mirrors index.html) for URPS ID lookup
+- parse_category_concepts() extracts concept slugs from wiki category .md table rows
+- score_concept_relevance() ranks concepts by keyword overlap with question text
+- retrieve_wiki_context() orchestrates: map category → find concepts → rank → read articles → budget
+- lookup_question_from_sync() fetches staged question data from Twilio Sync by attempt_id
+- Wiki context budgeted to ~6000 words (~8000 tokens)
+- Dry-run updated to exercise wiki context retrieval with fixture URP1.4 question
+- SYNC_SERVICE_SID added to worker.py env var loading
+- **Learnings for future iterations:**
+  - Obsidian wikilinks in tables use `\|` (escaped pipe) — regex must handle `[[slug\|Display Name]]` not just `[[slug|Display Name]]`
+  - Wiki concept articles can be very large (3000-7000 words each) — budget of 6000 words may only fit 1-2 articles
+  - The QUESTIONS dict in worker.py must stay in sync with QUESTIONS array in index.html
+  - SYNC_SERVICE_SID is needed by worker.py to look up staged question data via Twilio Sync API
+  - V1-008 will consume both `transcription` and `wiki_context` variables in the processing loop
 ---

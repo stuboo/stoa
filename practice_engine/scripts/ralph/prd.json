@@ -126,7 +126,7 @@
         "Wiki directory is READ-ONLY — worker NEVER writes to ../wiki/"
       ],
       "priority": 7,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The wiki at ../wiki/ is READ-ONLY. NEVER write, create, or modify any file in ../wiki/ or any other directory outside practice_engine/. Category files list all concepts in that category. The mapping from URPS categories to wiki categories: URP1 (Pelvic Organ Prolapse) -> procedures, anatomy, conditions; URP2 (Anorectal) -> conditions, procedures; URP3 (Masses) -> conditions, diagnostics; URP4 (Urinary Incontinence) -> conditions, procedures, pharmacology; URP5 (Neurogenic) -> conditions, diagnostics; URP6 (UTI/Hematuria) -> conditions, diagnostics; URP7 (Bladder Pain) -> conditions, pharmacology; URP8 (Urinary Tract Injury) -> procedures; URP9 (Special) -> procedures, conditions."
     },
     {
