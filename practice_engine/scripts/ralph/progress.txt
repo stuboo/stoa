@@ -15,6 +15,11 @@ Started: 2026-04-11
 - Twilio VoiceResponse TwiML: `new Twilio.twiml.VoiceResponse()` — use `.say()`, `.record()`, `.hangup()`
 - `context.DOMAIN_NAME` gives the Twilio Functions service domain for building callback URLs
 - Caller phone number is in `event.From` on incoming voice webhooks
+- worker.py uses python-dotenv to load practice_engine/.env — all worker env vars go there
+- scores/.processed is the dedup file — newline-delimited recording SIDs
+- Audio download uses requests lib with Basic Auth (TWILIO_ACCOUNT_SID:TWILIO_AUTH_TOKEN)
+- attempt_id is extracted from the recording's status_callback URL query params
+- Worker supports --dry-run flag for testing without API calls
 
 ---
 
@@ -73,4 +78,23 @@ Started: 2026-04-11
 - **Learnings for future iterations:**
   - V1-001 proactively built the full staging call flow — always check existing code before implementing
   - The CONFIG.STAGE_URL empty-string check doubles as an "unconfigured" fallback mode
+---
+
+## 2026-04-11 - V1-005
+- Implemented: Python worker that polls Twilio for new recordings and downloads audio
+- Files changed: practice_engine/worker.py (created), practice_engine/requirements.txt (created), practice_engine/.env.example (updated), practice_engine/scores/.gitkeep (created)
+- worker.py reads TWILIO_ACCOUNT_SID/TWILIO_AUTH_TOKEN from .env via python-dotenv
+- Fetches recordings from Twilio REST API sorted by date descending
+- Skips recordings already listed in scores/.processed (newline-delimited SID list)
+- Downloads .wav audio to a temp directory, extracts attempt_id from status callback URL query params
+- Handles zero recordings gracefully, handles API errors with clear messages
+- --dry-run flag uses fixture data, no real API calls
+- requirements.txt includes twilio, openai, python-dotenv, requests (NOT anthropic)
+- **Learnings for future iterations:**
+  - Recording status callback URL is where attempt_id lives — use urlparse + parse_qs to extract it
+  - Twilio REST API audio download URL pattern: `https://api.twilio.com/2010-04-01/Accounts/{SID}/Recordings/{RecordingSID}.wav`
+  - Use requests lib for audio download (twilio SDK doesn't provide direct audio download)
+  - scores/.processed is the dedup mechanism — append SID after successful processing
+  - Future stories (V1-006/007/008) will insert transcription, wiki context, and scoring between download and mark_processed
+  - venv/ is already gitignored by the parent .gitignore
 ---

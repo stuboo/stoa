@@ -93,7 +93,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 5,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. Use the twilio Python SDK. The .env file should be at practice_engine/.env (gitignored). The scores/.processed file is a simple newline-delimited list of recording SIDs. Create scores/ directory if it doesn't exist. Use python-dotenv to load .env. Do NOT include anthropic in requirements.txt — scoring uses claude CLI, not the API."
     },
     {
