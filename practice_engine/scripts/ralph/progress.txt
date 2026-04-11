@@ -20,6 +20,8 @@ Started: 2026-04-11
 - Audio download uses requests lib with Basic Auth (TWILIO_ACCOUNT_SID:TWILIO_AUTH_TOKEN)
 - attempt_id is extracted from the recording's status_callback URL query params
 - Worker supports --dry-run flag for testing without API calls
+- Whisper transcription uses `openai.audio.transcriptions.create()` with question text as prompt for medical term accuracy
+- OPENAI_API_KEY is validated at startup alongside Twilio credentials
 
 ---
 
@@ -97,4 +99,21 @@ Started: 2026-04-11
   - scores/.processed is the dedup mechanism — append SID after successful processing
   - Future stories (V1-006/007/008) will insert transcription, wiki context, and scoring between download and mark_processed
   - venv/ is already gitignored by the parent .gitignore
+---
+
+## 2026-04-11 - V1-006
+- Implemented: Whisper transcription step in worker.py
+- Files changed: practice_engine/worker.py
+- Added `transcribe_audio()` function using OpenAI Whisper API
+- Whisper prompt parameter receives question context to improve medical term accuracy
+- Empty/silent recordings (< 10 words) are flagged with a warning and skipped
+- OPENAI_API_KEY read from .env and validated at startup
+- Dry-run updated with fixture transcription (95-word sacrocolpopexy answer)
+- Transcription integrated into the main processing loop between download and mark_processed
+- **Learnings for future iterations:**
+  - OpenAI Whisper API: `client.audio.transcriptions.create(model="whisper-1", file=audio_file, prompt=question_text)`
+  - The `prompt` parameter significantly improves accuracy for domain-specific medical terms (e.g., "sacrocolpopexy", "onabotulinumtoxinA")
+  - Silent/too-short recordings should still be marked as processed to avoid re-polling on next run
+  - V1-007 and V1-008 will insert wiki context retrieval and Claude scoring between transcription and mark_processed
+  - The `transcription` variable is available in the run() loop for V1-007/008 to consume
 ---

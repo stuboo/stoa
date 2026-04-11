@@ -109,7 +109,7 @@
         "API errors are caught and logged with clear messages"
       ],
       "priority": 6,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. Whisper's prompt parameter accepts text that guides the transcription model. Passing the question text (which contains medical terms like 'sacrocolpopexy', 'onabotulinumtoxinA') dramatically improves accuracy for domain-specific vocabulary. Use the openai Python SDK."
     },
     {
