@@ -26,6 +26,10 @@ Started: 2026-04-11
 - QUESTIONS dict in worker.py must stay in sync with QUESTIONS array in index.html
 - Wiki concept articles are large (3000-7000 words) — context budget of 6000 words fits 1-2 articles typically
 - SYNC_SERVICE_SID is used by worker.py to look up staged question data from Twilio Sync
+- Claude CLI scoring: use `claude -p --model sonnet <prompt>` (pass prompt as positional arg, NOT stdin — avoids 3s stdin timeout)
+- Do NOT use `--bare` flag with claude CLI — it requires explicit API key auth, incompatible with Claude Max plan
+- Score files go to scores/{question_id}-{recording_sid}.md with YAML frontmatter
+- subprocess.run timeout for claude CLI should be 180s (scoring a long answer with wiki context takes time)
 
 ---
 
@@ -140,4 +144,23 @@ Started: 2026-04-11
   - The QUESTIONS dict in worker.py must stay in sync with QUESTIONS array in index.html
   - SYNC_SERVICE_SID is needed by worker.py to look up staged question data via Twilio Sync API
   - V1-008 will consume both `transcription` and `wiki_context` variables in the processing loop
+---
+
+## 2026-04-11 - V1-008
+- Implemented: Claude Code CLI scoring in worker.py
+- Files changed: practice_engine/worker.py
+- Added `build_scoring_prompt()` that constructs a structured examiner prompt with question, transcription, and wiki context
+- Added `score_with_claude()` that invokes `claude -p --model sonnet <prompt>` via subprocess
+- Added `write_score_file()` that writes scores/{question_id}-{recording_sid}.md with YAML frontmatter
+- Scoring evaluates: completeness, accuracy, clinical reasoning, use of evidence, areas for improvement (all 1-5 scale)
+- Claude is instructed to say "insufficient source material" rather than fabricating when wiki context doesn't cover a topic
+- Wired scoring into both dry-run path and live processing loop
+- Dry-run tested end-to-end: wiki context retrieval → prompt building → claude CLI invocation → score file writing
+- **Learnings for future iterations:**
+  - `claude -p` with prompt as positional argument works; piping via stdin triggers a 3s timeout warning
+  - `--bare` flag requires explicit API key auth — do NOT use with Claude Max plan (uses OAuth)
+  - `--model sonnet` is cheaper/faster for scoring; opus would work but is overkill for structured evaluation
+  - subprocess timeout should be 180s — Claude needs time to process 6000+ word wiki context plus formulate detailed feedback
+  - Score files use YAML frontmatter for Obsidian compatibility (question_id, recording_sid, attempt_id, urps_id, date)
+  - The prompt explicitly instructs "never invent trial names" to comply with parent CLAUDE.md fidelity rules
 ---
