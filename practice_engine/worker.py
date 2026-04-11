@@ -12,8 +12,10 @@ Usage:
 import argparse
 import os
 import re
+import subprocess
 import sys
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
@@ -309,8 +311,113 @@ def retrieve_wiki_context(urps_id: str, question_text: str) -> str:
     return context
 
 
+def build_scoring_prompt(
+    question_text: str,
+    heading: str,
+    urps_id: str,
+    transcription: str,
+    wiki_context: str,
+) -> str:
+    """Build the prompt sent to Claude Code CLI for examiner-style scoring."""
+    context_block = wiki_context if wiki_context else "(No wiki context available for this topic.)"
+    return f"""You are a URPS (Urogynecology Recertification and Proficiency Standards) oral board examiner.
+A candidate has answered the following question out loud. Their spoken answer was transcribed below.
+
+## Question
+**{urps_id}: {heading}**
+
+{question_text}
+
+## Candidate's Answer (transcribed from audio)
+{transcription}
+
+## Reference Material from Knowledge Base
+{context_block}
+
+## Instructions
+Score and evaluate this answer as a URPS oral board examiner would. Provide structured feedback with these sections:
+
+### Overall Assessment
+One paragraph summary of the candidate's performance.
+
+### Completeness (1-5)
+Did the candidate address all key aspects of the question? List specific topics that were covered and any that were missed.
+
+### Accuracy (1-5)
+Were the clinical details and recommendations correct? Note any inaccuracies.
+
+### Clinical Reasoning (1-5)
+Did the candidate demonstrate sound clinical decision-making and a logical approach?
+
+### Use of Evidence (1-5)
+Did the candidate reference evidence-based guidelines, outcomes data, or key studies?
+
+### Areas for Improvement
+Specific, actionable feedback on what the candidate should study or practice.
+
+### Key Points Missed
+Bullet list of important topics or details the candidate did not address.
+
+IMPORTANT: Only reference information from the Reference Material above. If the reference material does not cover a topic relevant to the question, say "insufficient source material to evaluate this aspect" rather than fabricating information. Never invent trial names, study acronyms, or statistics."""
+
+
+def score_with_claude(prompt: str) -> str:
+    """Invoke the claude CLI to score an answer. Returns Claude's response text."""
+    result = subprocess.run(
+        ["claude", "-p", "--model", "sonnet", prompt],
+        capture_output=True,
+        text=True,
+        timeout=180,
+    )
+    if result.returncode != 0:
+        raise RuntimeError(
+            f"claude CLI exited with code {result.returncode}: {result.stderr.strip()}"
+        )
+    return result.stdout.strip()
+
+
+def write_score_file(
+    question_id: str,
+    recording_sid: str,
+    question_text: str,
+    heading: str,
+    urps_id: str,
+    attempt_id: str | None,
+    transcription: str,
+    feedback: str,
+) -> Path:
+    """Write the examiner feedback to scores/{question_id}-{recording_sid}.md."""
+    SCORES_DIR.mkdir(parents=True, exist_ok=True)
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    filename = f"{question_id}-{recording_sid}.md"
+    filepath = SCORES_DIR / filename
+
+    content = f"""---
+question_id: {question_id}
+recording_sid: {recording_sid}
+attempt_id: {attempt_id or "unknown"}
+urps_id: {urps_id}
+date: {now}
+---
+
+# {urps_id}: {heading}
+
+## Question
+{question_text}
+
+## Candidate's Answer (transcribed)
+{transcription}
+
+## Examiner Feedback
+{feedback}
+"""
+    filepath.write_text(content)
+    print(f"  Score written to {filepath.name}")
+    return filepath
+
+
 def run(dry_run: bool = False) -> None:
-    """Main worker loop: poll, download, (future: transcribe + score)."""
+    """Main worker loop: poll, download, transcribe, retrieve context, and score."""
     if dry_run:
         print("[DRY RUN] Using fixture data — no Twilio API calls.")
         print("[DRY RUN] Found 1 new recording (fixture)")
@@ -344,7 +451,42 @@ def run(dry_run: bool = False) -> None:
             print(f"[DRY RUN] Wiki context retrieved: ~{len(wiki_context.split())} words")
         else:
             print("[DRY RUN] WARNING: No wiki context available")
-        print("[DRY RUN] V1-007 wiki context step complete.")
+        # ── Claude Code scoring ──
+        fixture_heading = "Pelvic Organ Prolapse: Apical Surgical Management"
+        fixture_question_id = "q1"
+        fixture_recording_sid = "RE_fixture_001"
+        fixture_attempt_id = "00000000-0000-4000-8000-000000000001"
+
+        print("[DRY RUN] Building scoring prompt...")
+        prompt = build_scoring_prompt(
+            question_text=fixture_question,
+            heading=fixture_heading,
+            urps_id=fixture_urps_id,
+            transcription=fixture_transcription,
+            wiki_context=wiki_context,
+        )
+        print(f"[DRY RUN] Prompt length: ~{len(prompt.split())} words")
+
+        print("[DRY RUN] Invoking claude CLI for scoring...")
+        try:
+            feedback = score_with_claude(prompt)
+            print(f"[DRY RUN] Claude response: ~{len(feedback.split())} words")
+        except Exception as e:
+            print(f"[DRY RUN] ERROR from claude CLI: {e}")
+            return
+
+        score_path = write_score_file(
+            question_id=fixture_question_id,
+            recording_sid=fixture_recording_sid,
+            question_text=fixture_question,
+            heading=fixture_heading,
+            urps_id=fixture_urps_id,
+            attempt_id=fixture_attempt_id,
+            transcription=fixture_transcription,
+            feedback=feedback,
+        )
+        print(f"[DRY RUN] Score file: {score_path}")
+        print("[DRY RUN] V1-008 scoring pipeline complete.")
         return
 
     # Validate credentials
@@ -418,7 +560,36 @@ def run(dry_run: bool = False) -> None:
             if not wiki_context:
                 print("  WARNING: Proceeding with reduced context (no wiki articles)")
 
-            # TODO: V1-008 will add Claude Code scoring here
+            # ── Score with Claude Code CLI ──
+            question_id = question_data["question_id"] if question_data else "unknown"
+            heading = question_data["heading"] if question_data else "Unknown"
+
+            print("  Scoring with Claude Code CLI...")
+            prompt = build_scoring_prompt(
+                question_text=full_question,
+                heading=heading,
+                urps_id=urps_id,
+                transcription=transcription,
+                wiki_context=wiki_context,
+            )
+
+            try:
+                feedback = score_with_claude(prompt)
+                print(f"  Claude response: ~{len(feedback.split())} words")
+            except Exception as e:
+                print(f"  ERROR scoring {rec.sid}: {e}")
+                continue
+
+            write_score_file(
+                question_id=question_id,
+                recording_sid=rec.sid,
+                question_text=full_question,
+                heading=heading,
+                urps_id=urps_id,
+                attempt_id=attempt_id,
+                transcription=transcription,
+                feedback=feedback,
+            )
 
             mark_processed(rec.sid)
             print(f"  Marked {rec.sid} as processed.")
