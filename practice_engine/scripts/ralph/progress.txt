@@ -164,3 +164,16 @@ Started: 2026-04-11
   - Score files use YAML frontmatter for Obsidian compatibility (question_id, recording_sid, attempt_id, urps_id, date)
   - The prompt explicitly instructs "never invent trial names" to comply with parent CLAUDE.md fidelity rules
 ---
+
+## 2026-04-11 - V1-009
+- Implemented: Environment and gitignore setup
+- Files changed: practice_engine/.env.example (updated with TWILIO_NUMBER, STAGE_URL), practice_engine/.gitignore (created), practice_engine/README.md (created)
+- .env.example now lists all 8 env vars with placeholder values and comments indicating which component uses each
+- .gitignore covers .env, scores/*.md, scores/.processed, __pycache__/, *.pyc, .DS_Store
+- README.md includes setup instructions: env vars table, Twilio Function deployment, index.html CONFIG, worker usage with --dry-run
+- scores/.gitkeep already existed from V1-005
+- **Learnings for future iterations:**
+  - Parent .gitignore already covers venv/ and .gstack/ — no need to duplicate in practice_engine/.gitignore
+  - .env.example serves as documentation of required env vars — keep comments noting which component uses each var
+  - No ANTHROPIC_API_KEY needed — this is a key differentiator to document clearly in README
+---
