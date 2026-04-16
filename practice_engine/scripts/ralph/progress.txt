@@ -36,7 +36,8 @@ Started: 2026-04-11
 - V2: Data channel name must be 'oai-events' — this is how OpenAI Realtime sends/receives events
 - V2: Transcript events are 'conversation.item.input_audio_transcription.completed' (user speech) and 'response.audio_transcript.done' (model speech)
 - V2: session config body format: {session: {type: 'realtime', model: 'gpt-realtime', audio: {output: {voice: 'ash'}}, instructions: '...', input_audio_transcription: {model: 'gpt-4o-mini-transcribe'}}}
-- V2: Response from client_secrets endpoint contains {client_secret: {value: 'ek_...'}} — extract the value field
+- V2: Response from client_secrets endpoint has token at data["value"] (NOT data["client_secret"]["value"] as some docs suggest)
+- V2: Transcription config goes under session.audio.input.transcription, NOT session.input_audio_transcription
 - V2: Cap system prompt at 5-8 cases per session — large prompts degrade instruction-following
 - V2: Annotated CSVs are comma-delimited with quoted fields containing commas, semicolons, and [[wikilinks]] — use csv.DictReader with default settings
 - V2: EXAMINER_PROBES column is a single prose blob using semicolons as punctuation — pass verbatim, never split
@@ -215,4 +216,21 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - Parent .gitignore already covers venv/ and .gstack/ — no need to duplicate in practice_engine/.gitignore
   - .env.example serves as documentation of required env vars — keep comments noting which component uses each var
   - No ANTHROPIC_API_KEY needed — this is a key differentiator to document clearly in README
+---
+
+## 2026-04-16 - V2-002
+- Implemented: Token server with ephemeral key minting
+- Files changed: practice_engine/server.py (created)
+- server.py uses Python stdlib http.server + urllib.request (no Flask/FastAPI)
+- Binds to 127.0.0.1:8080 (localhost only)
+- fcntl.flock PID file lock at .server.lock prevents duplicate instances
+- GET /token?category=X loads cases via case_loader, builds system prompt, mints ephemeral token via OpenAI Realtime client_secrets API
+- Returns JSON with token, case_count, category, cases_loaded
+- Validates category (prolapse/incontinence/nultd/all), returns clear JSON errors
+- Serves static files from practice_engine/ directory (GET / serves index.html etc.)
+- **Learnings for future iterations:**
+  - OpenAI client_secrets response structure: token is at data["value"], NOT data["client_secret"]["value"] — the PRD note was wrong
+  - Transcription config must be at session.audio.input.transcription, NOT session.input_audio_transcription — the latter gives 400 error
+  - SimpleHTTPRequestHandler's `directory` kwarg (Python 3.7+) makes static serving easy without changing cwd
+  - When testing server endpoints with curl in zsh, quote URLs containing `?` to avoid glob expansion
 ---

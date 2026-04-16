@@ -44,7 +44,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 2,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The ephemeral token API pattern is verified from the openai/openai-realtime-console repo: POST to https://api.openai.com/v1/realtime/client_secrets with Authorization: Bearer $OPENAI_API_KEY and Content-Type: application/json. The body is {session: {type: 'realtime', model: 'gpt-realtime', audio: {output: {voice: 'ash'}}, instructions: '<system_prompt>', input_audio_transcription: {model: 'gpt-4o-mini-transcribe'}}}. Response contains {client_secret: {value: 'ek_...'}}. Extract the value field as the ephemeral token. The PID lock pattern is a project requirement — see global CLAUDE.md rule about fcntl.flock for long-running processes. OPENAI_API_KEY is already in practice_engine/.env."
     },
     {
