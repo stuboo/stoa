@@ -105,7 +105,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 5,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The data channel receives many event types — only capture the two transcript events listed above. Other events (response.created, response.done, etc.) can be logged to console for debugging but don't need UI display. The localStorage key should be something like 'urps_quiz_transcript_backup'. Clear it after successful server save. The session complete screen should show the evaluate command with the actual filename so the user can copy-paste it. The cases_loaded array from the token response should be stored and included in the save-transcript POST."
     },
     {

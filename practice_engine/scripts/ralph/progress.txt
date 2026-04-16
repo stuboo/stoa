@@ -46,6 +46,7 @@ Started: 2026-04-11
 - V2: quiz.html design language: blue (#0000FF) background, yellow (#FFFF00) accents, white text — match index.html
 - V2: localStorage auto-save transcript every 30s during active session — never lose data on tab crash
 - V2: cases_loaded array passed from server to browser to transcript metadata — evaluate.py matches against this, not regex
+- V2: window.quizState exposes endSession(), saveToLocalStorage(), getTranscript(), getSessionId() for V2-006 error handling
 - V2: case_loader.py uses FIELD_MAP dict to map CSV column names (with spaces/special chars) to clean Python keys
 - V2: practice_engine/ is gitignored in parent .gitignore — must use `git add -f` to commit files
 - V2: Always commit from the parent repo dir and stage only specific files to avoid picking up unrelated staged changes
@@ -269,4 +270,24 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - Data channel 'oai-events' onopen fires when session is ready — good place to trigger examiner greeting via response.create
   - Expose shared state via window.quizState object so V2-005/V2-006 can access pc, dc, sessionData without restructuring
   - Error handling at each async step (token fetch, getUserMedia, SDP exchange) prevents silent failures
+---
+
+## 2026-04-16 - V2-005
+- Implemented: Live transcript display and session controls in quiz.html
+- Files changed: practice_engine/quiz.html (modified)
+- Active session screen: transcript panel (50vh scrollable), MM:SS timer, case counter, red "End Session" button
+- Data channel message routing: conversation.item.input_audio_transcription.completed → candidate, response.audio_transcript.done → examiner
+- Each transcript entry stores role, text, and elapsed-seconds timestamp
+- Transcript panel auto-scrolls to bottom on new entries
+- localStorage auto-saves transcript every 30 seconds (key: urps_quiz_transcript_backup)
+- Recovery banner on page load if unsaved transcript found — "Save to Server" or "Dismiss"
+- End Session: closes WebRTC/mic, POSTs to /save-transcript, transitions to complete screen
+- Session complete screen: category, duration, cases covered, saved file path, copy-able evaluate command
+- "Start New Session" button resets all state and returns to category selection
+- window.quizState expanded with endSession(), saveToLocalStorage(), getTranscript(), getSessionId() for V2-006
+- **Learnings for future iterations:**
+  - The transcript array is shared between rendering and server save — never mutate entries after push
+  - Recovery banner renders into #recoveryBanner div on the category screen — must exist before the IIFE runs
+  - endSession() is reusable from V2-006 error handlers — accepts 'complete' or 'incomplete' status
+  - navigator.clipboard.writeText() requires user gesture context — attach to onclick not programmatically
 ---
