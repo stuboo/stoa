@@ -30,7 +30,46 @@ Started: 2026-04-11
 - Do NOT use `--bare` flag with claude CLI — it requires explicit API key auth, incompatible with Claude Max plan
 - Score files go to scores/{question_id}-{recording_sid}.md with YAML frontmatter
 - subprocess.run timeout for claude CLI should be 180s (scoring a long answer with wiki context takes time)
+- V2 Voice Quiz: OpenAI Realtime API via WebRTC for live voice conversation
+- V2: Ephemeral token endpoint is POST https://api.openai.com/v1/realtime/client_secrets with session config in body
+- V2: SDP exchange is POST https://api.openai.com/v1/realtime/calls?model=gpt-realtime with raw SDP body and ephemeral token in Authorization: Bearer header
+- V2: Data channel name must be 'oai-events' — this is how OpenAI Realtime sends/receives events
+- V2: Transcript events are 'conversation.item.input_audio_transcription.completed' (user speech) and 'response.audio_transcript.done' (model speech)
+- V2: session config body format: {session: {type: 'realtime', model: 'gpt-realtime', audio: {output: {voice: 'ash'}}, instructions: '...', input_audio_transcription: {model: 'gpt-4o-mini-transcribe'}}}
+- V2: Response from client_secrets endpoint contains {client_secret: {value: 'ek_...'}} — extract the value field
+- V2: Cap system prompt at 5-8 cases per session — large prompts degrade instruction-following
+- V2: Annotated CSVs are comma-delimited with quoted fields containing commas, semicolons, and [[wikilinks]] — use csv.DictReader with default settings
+- V2: EXAMINER_PROBES column is a single prose blob using semicolons as punctuation — pass verbatim, never split
+- V2: server.py must use fcntl.flock PID file lock at practice_engine/.server.lock (project rule for long-running processes)
+- V2: server.py must bind to 127.0.0.1 only (local study tool, no external access)
+- V2: quiz.html design language: blue (#0000FF) background, yellow (#FFFF00) accents, white text — match index.html
+- V2: localStorage auto-save transcript every 30s during active session — never lose data on tab crash
+- V2: cases_loaded array passed from server to browser to transcript metadata — evaluate.py matches against this, not regex
+- V2: case_loader.py uses FIELD_MAP dict to map CSV column names (with spaces/special chars) to clean Python keys
+- V2: practice_engine/ is gitignored in parent .gitignore — must use `git add -f` to commit files
+- V2: Always commit from the parent repo dir and stage only specific files to avoid picking up unrelated staged changes
 
+---
+
+## V2 Voice Quiz Agent
+Started: 2026-04-16
+Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
+
+---
+
+## 2026-04-16 - V2-001
+- Implemented: CSV case loader and system prompt builder
+- Files changed: practice_engine/case_loader.py (created)
+- load_cases() supports 4 categories + sample/full modes + proportional sampling for 'all'
+- build_system_prompt() generates examiner prompt with behavior rules, case data, probes, what-ifs, and internal rubric
+- All 105 cases (34+46+25) parse correctly
+- EXAMINER_PROBES passed verbatim (no semicolon splitting)
+- "NEVER reveal" guardrail included in system prompt
+- **Learnings for future iterations:**
+  - CSV column '#' maps to 'id' key — use FIELD_MAP for clean mapping
+  - practice_engine/ is gitignored by parent — always use `git add -f` and commit from parent dir
+  - Stage only specific files before committing to avoid picking up unrelated unstaged/staged changes from the parent wiki repo
+  - The venv at practice_engine/venv/ has python3 — system `python` is 2.7
 ---
 
 ## 2026-04-11 - V1-001
