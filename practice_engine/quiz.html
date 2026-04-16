@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>URPS Voice Quiz</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: #0000FF;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    min-height: 100vh;
+  }
+  .screen { display: none; max-width: 640px; width: 100%; text-align: center; }
+  .screen.active { display: block; }
+  h1 {
+    color: #FFFF00;
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+  }
+  .category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .category-btn {
+    background: #FFFF00;
+    color: #0000FF;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 18px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .category-btn:active { opacity: 0.8; }
+  .category-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  .category-btn.full-width {
+    grid-column: 1 / -1;
+  }
+  .status-text {
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+  }
+  .spinner {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-top-color: #FFFF00;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 16px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .error-msg {
+    color: #FF4444;
+    font-size: 0.95rem;
+    margin-top: 16px;
+    background: rgba(255,68,68,0.1);
+    border-radius: 8px;
+    padding: 12px 16px;
+  }
+  .session-info {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.85rem;
+    margin-top: 8px;
+  }
+  .btn-back {
+    display: inline-block;
+    background: transparent;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-back:active { opacity: 0.6; }
+  .connected-indicator {
+    color: #00FF00;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Screen 1: Category Selection -->
+<div class="screen active" id="screenCategory">
+  <h1>Voice Quiz</h1>
+  <div class="subtitle">Select a case category to begin</div>
+  <div class="category-grid">
+    <button class="category-btn" data-category="prolapse">Prolapse</button>
+    <button class="category-btn" data-category="incontinence">Incontinence</button>
+    <button class="category-btn" data-category="nultd">NULTD</button>
+    <button class="category-btn full-width" data-category="all">All Categories</button>
+  </div>
+  <div id="categoryError"></div>
+</div>
+
+<!-- Screen 2: Connecting -->
+<div class="screen" id="screenConnecting">
+  <div class="spinner"></div>
+  <div class="status-text" id="connectStatus">Connecting to examiner...</div>
+  <div class="session-info" id="connectInfo"></div>
+  <div id="connectError"></div>
+</div>
+
+<!-- Screen 3: Active Session (placeholder for V2-005) -->
+<div class="screen" id="screenSession">
+  <div class="connected-indicator">Connected</div>
+  <div class="status-text" style="margin-top:12px;">Session active</div>
+  <div class="session-info" id="sessionInfo"></div>
+</div>
+
+<audio id="remoteAudio" autoplay></audio>
+
+<script>
+(function() {
+  // --- State ---
+  var pc = null;
+  var dc = null;
+  var localStream = null;
+  var sessionData = null; // {token, case_count, category, cases_loaded}
+
+  // --- Screen management ---
+  function showScreen(id) {
+    document.querySelectorAll('.screen').forEach(function(el) {
+      el.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+  }
+
+  function showCategoryError(msg) {
+    var el = document.getElementById('categoryError');
+    el.innerHTML = '<div class="error-msg">' + escapeHtml(msg) + '</div>';
+  }
+
+  function clearCategoryError() {
+    document.getElementById('categoryError').innerHTML = '';
+  }
+
+  function showConnectError(msg) {
+    var el = document.getElementById('connectError');
+    el.innerHTML = '<div class="error-msg">' + escapeHtml(msg) + '</div>' +
+      '<button class="btn-back" id="btnBackFromConnect">Return to Categories</button>';
+    document.getElementById('btnBackFromConnect').addEventListener('click', function() {
+      cleanup();
+      showScreen('screenCategory');
+      enableCategoryButtons(true);
+    });
+  }
+
+  function escapeHtml(str) {
+    var div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  function enableCategoryButtons(enabled) {
+    document.querySelectorAll('.category-btn').forEach(function(btn) {
+      btn.disabled = !enabled;
+    });
+  }
+
+  // --- Cleanup ---
+  function cleanup() {
+    if (pc) {
+      pc.close();
+      pc = null;
+    }
+    if (localStream) {
+      localStream.getTracks().forEach(function(t) { t.stop(); });
+      localStream = null;
+    }
+    dc = null;
+  }
+
+  // --- Category button click ---
+  document.querySelectorAll('.category-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var category = btn.dataset.category;
+      startSession(category);
+    });
+  });
+
+  async function startSession(category) {
+    clearCategoryError();
+    enableCategoryButtons(false);
+    showScreen('screenConnecting');
+    document.getElementById('connectStatus').textContent = 'Connecting to examiner...';
+    document.getElementById('connectInfo').textContent = 'Category: ' + category;
+    document.getElementById('connectError').innerHTML = '';
+
+    // Step 1: Fetch token
+    var tokenData;
+    try {
+      var resp = await fetch('/token?category=' + encodeURIComponent(category));
+      tokenData = await resp.json();
+      if (!resp.ok) {
+        throw new Error(tokenData.error || 'Token server error (' + resp.status + ')');
+      }
+    } catch (e) {
+      showConnectError('Failed to get session token: ' + e.message);
+      enableCategoryButtons(true);
+      return;
+    }
+
+    sessionData = tokenData;
+    document.getElementById('connectInfo').textContent =
+      'Category: ' + category + ' | Cases: ' + tokenData.case_count;
+    document.getElementById('connectStatus').textContent = 'Getting microphone access...';
+
+    // Step 2: Get microphone
+    try {
+      localStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    } catch (e) {
+      showConnectError('Microphone access denied. Please allow microphone access and try again.');
+      enableCategoryButtons(true);
+      return;
+    }
+
+    document.getElementById('connectStatus').textContent = 'Establishing WebRTC connection...';
+
+    // Step 3: Create RTCPeerConnection
+    try {
+      pc = new RTCPeerConnection();
+
+      // Add mic track
+      localStream.getTracks().forEach(function(track) {
+        pc.addTrack(track, localStream);
+      });
+
+      // Remote audio playback
+      var audioEl = document.getElementById('remoteAudio');
+      pc.ontrack = function(event) {
+        audioEl.srcObject = event.streams[0];
+      };
+
+      // Create data channel
+      dc = pc.createDataChannel('oai-events');
+
+      dc.onopen = function() {
+        console.log('[quiz] Data channel open — session ready');
+        showScreen('screenSession');
+        document.getElementById('sessionInfo').textContent =
+          'Category: ' + category + ' | Cases: ' + tokenData.case_count +
+          ' | IDs: ' + tokenData.cases_loaded.join(', ');
+
+        // Kick off the examiner greeting
+        dc.send(JSON.stringify({
+          type: 'response.create',
+          response: {
+            modalities: ['audio', 'text'],
+          }
+        }));
+      };
+
+      dc.onmessage = function(event) {
+        try {
+          var msg = JSON.parse(event.data);
+          console.log('[quiz] Event:', msg.type);
+        } catch (e) {
+          // ignore non-JSON
+        }
+      };
+
+      dc.onerror = function(err) {
+        console.error('[quiz] Data channel error:', err);
+      };
+
+      // Step 4: Create SDP offer
+      var offer = await pc.createOffer();
+      await pc.setLocalDescription(offer);
+
+      // Step 5: POST SDP to OpenAI
+      var sdpResp = await fetch(
+        'https://api.openai.com/v1/realtime/calls?model=gpt-realtime',
+        {
+          method: 'POST',
+          headers: {
+            'Authorization': 'Bearer ' + tokenData.token,
+            'Content-Type': 'application/sdp',
+          },
+          body: offer.sdp,
+        }
+      );
+
+      if (!sdpResp.ok) {
+        var errText = await sdpResp.text();
+        throw new Error('SDP exchange failed (' + sdpResp.status + '): ' + errText);
+      }
+
+      var answerSdp = await sdpResp.text();
+      await pc.setRemoteDescription({ type: 'answer', sdp: answerSdp });
+
+      console.log('[quiz] WebRTC connection established');
+
+    } catch (e) {
+      showConnectError('Connection failed: ' + e.message);
+      cleanup();
+      enableCategoryButtons(true);
+      return;
+    }
+  }
+
+  // Expose for V2-005/V2-006 to access
+  window.quizState = {
+    getPC: function() { return pc; },
+    getDC: function() { return dc; },
+    getSessionData: function() { return sessionData; },
+    getLocalStream: function() { return localStream; },
+    cleanup: cleanup,
+    showScreen: showScreen,
+    enableCategoryButtons: enableCategoryButtons,
+  };
+})();
+</script>
+</body>
+</html>
