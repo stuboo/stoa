@@ -354,10 +354,20 @@
     document.getElementById('categoryError').innerHTML = '';
   }
 
-  function showConnectError(msg) {
+  function showConnectError(msg, retryFn) {
     var el = document.getElementById('connectError');
-    el.innerHTML = '<div class="error-msg">' + escapeHtml(msg) + '</div>' +
-      '<button class="btn-back" id="btnBackFromConnect">Return to Categories</button>';
+    var html = '<div class="error-msg">' + escapeHtml(msg) + '</div>';
+    if (retryFn) {
+      html += '<button class="btn-back" id="btnRetryConnect" style="margin-right:8px;">Retry</button>';
+    }
+    html += '<button class="btn-back" id="btnBackFromConnect">Return to Categories</button>';
+    el.innerHTML = html;
+    if (retryFn) {
+      document.getElementById('btnRetryConnect').addEventListener('click', function() {
+        el.innerHTML = '';
+        retryFn();
+      });
+    }
     document.getElementById('btnBackFromConnect').addEventListener('click', function() {
       cleanup();
       showScreen('screenCategory');
@@ -466,8 +476,10 @@
   async function endSession(status) {
     status = status || 'complete';
     var btn = document.getElementById('btnEndSession');
-    btn.disabled = true;
-    btn.textContent = 'Saving...';
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Saving...';
+    }
 
     stopTimer();
     stopAutoSave();
@@ -570,6 +582,28 @@
     enableCategoryButtons(true);
   });
 
+  // --- Connection error handler (V2-006) ---
+  var connectionErrorFired = false;
+  function handleConnectionError(reason) {
+    // Prevent multiple fires (ICE + dc close can both trigger)
+    if (connectionErrorFired) return;
+    connectionErrorFired = true;
+    console.error('[quiz] Connection error:', reason);
+
+    // Save partial transcript to localStorage immediately
+    saveToLocalStorage();
+
+    // If we have transcript entries, attempt server save with incomplete status
+    if (transcript.length > 0) {
+      endSession('incomplete');
+    } else {
+      // No transcript yet — just clean up and show error on connecting screen
+      cleanup();
+      showConnectError(reason);
+      enableCategoryButtons(true);
+    }
+  }
+
   async function startSession(category) {
     clearCategoryError();
     enableCategoryButtons(false);
@@ -578,9 +612,10 @@
     document.getElementById('connectInfo').textContent = 'Category: ' + category;
     document.getElementById('connectError').innerHTML = '';
 
-    // Reset transcript state
+    // Reset transcript and error state
     transcript = [];
     sessionId = generateSessionId();
+    connectionErrorFired = false;
     document.getElementById('transcriptPanel').innerHTML = '';
 
     // Step 1: Fetch token
@@ -628,6 +663,15 @@
         audioEl.srcObject = event.streams[0];
       };
 
+      // Monitor ICE connection state
+      pc.oniceconnectionstatechange = function() {
+        var state = pc.iceConnectionState;
+        console.log('[quiz] ICE state:', state);
+        if (state === 'disconnected' || state === 'failed') {
+          handleConnectionError('Connection ' + state + ' — session ended');
+        }
+      };
+
       // Create data channel
       dc = pc.createDataChannel('oai-events');
 
@@ -669,6 +713,12 @@
 
       dc.onerror = function(err) {
         console.error('[quiz] Data channel error:', err);
+        handleConnectionError('Data channel error');
+      };
+
+      dc.onclose = function() {
+        console.warn('[quiz] Data channel closed');
+        handleConnectionError('Data channel closed unexpectedly');
       };
 
       // Step 4: Create SDP offer
@@ -690,7 +740,13 @@
 
       if (!sdpResp.ok) {
         var errText = await sdpResp.text();
-        throw new Error('SDP exchange failed (' + sdpResp.status + '): ' + errText);
+        var sdpErr = 'SDP exchange failed (' + sdpResp.status + '): ' + errText;
+        cleanup();
+        showConnectError(sdpErr, function() {
+          startSession(category);
+        });
+        enableCategoryButtons(true);
+        return;
       }
 
       var answerSdp = await sdpResp.text();
