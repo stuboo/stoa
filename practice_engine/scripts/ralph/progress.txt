@@ -49,6 +49,8 @@ Started: 2026-04-11
 - V2: case_loader.py uses FIELD_MAP dict to map CSV column names (with spaces/special chars) to clean Python keys
 - V2: practice_engine/ is gitignored in parent .gitignore — must use `git add -f` to commit files
 - V2: Always commit from the parent repo dir and stage only specific files to avoid picking up unrelated staged changes
+- V2: server.py POST endpoints read Content-Length header then rfile.read(length) — no automatic body parsing in stdlib http.server
+- V2: save-transcript accepts optional 'status' field ('complete'/'incomplete') — defaults to 'complete'
 
 ---
 
@@ -233,4 +235,20 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - Transcription config must be at session.audio.input.transcription, NOT session.input_audio_transcription — the latter gives 400 error
   - SimpleHTTPRequestHandler's `directory` kwarg (Python 3.7+) makes static serving easy without changing cwd
   - When testing server endpoints with curl in zsh, quote URLs containing `?` to avoid glob expansion
+---
+
+## 2026-04-16 - V2-003
+- Implemented: POST /save-transcript endpoint in server.py
+- Files changed: practice_engine/server.py (modified)
+- save_transcript() function formats transcript as Obsidian-compatible markdown with YAML frontmatter
+- Frontmatter includes: session_id, category, date (UTC ISO), duration_seconds, cases_loaded, status
+- Transcript body uses **[HH:MM:SS] Examiner/Candidate:** format
+- do_POST handler routes /save-transcript, validates required fields and transcript array type
+- Creates scores/ directory if it doesn't exist (os.makedirs with exist_ok=True)
+- Supports status field ('complete' or 'incomplete') for V2-006 error handling
+- **Learnings for future iterations:**
+  - SimpleHTTPRequestHandler doesn't have do_POST by default — must define it explicitly
+  - Content-Length header must be read before rfile.read() — no automatic body parsing in stdlib
+  - save_transcript is a standalone function outside the handler class for testability
+  - The status field in save-transcript is forward-compatible with V2-006 (error handling story)
 ---
