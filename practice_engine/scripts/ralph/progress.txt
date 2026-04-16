@@ -53,6 +53,8 @@ Started: 2026-04-11
 - V2: Always commit from the parent repo dir and stage only specific files to avoid picking up unrelated staged changes
 - V2: server.py POST endpoints read Content-Length header then rfile.read(length) — no automatic body parsing in stdlib http.server
 - V2: save-transcript accepts optional 'status' field ('complete'/'incomplete') — defaults to 'complete'
+- V2: evaluate.py parses YAML frontmatter by splitting on '---' — cases_loaded is inline YAML list format [id1, id2]
+- V2: evaluate.py loads ALL cases via load_cases('all', sample=False) then filters to cases_loaded IDs — same pattern reusable for any case-subset operation
 
 ---
 
@@ -308,4 +310,23 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - connectionErrorFired flag is essential: ICE state change + dc close + dc error can all fire in rapid succession
   - showConnectError() retryFn pattern: pass a closure that re-calls startSession(category) — retry resets all state cleanly
   - endSession() can be called from any screen (session, connecting) — guard DOM access with null checks
+---
+
+## 2026-04-16 - V2-007
+- Implemented: Post-session Claude evaluation script
+- Files changed: practice_engine/evaluate.py (created)
+- parse_transcript() extracts YAML frontmatter (session_id, category, cases_loaded, status) and transcript body
+- load_rubric_cases() loads all 105 cases then filters to session's cases_loaded IDs
+- build_evaluation_prompt() constructs per-case rubric with SOC_NOTES, EXAMINER_PROBES, WHAT_IF
+- evaluate_transcript() orchestrates: parse → load rubric → Claude CLI scoring → write eval file
+- Claude CLI invocation: `claude -p --model sonnet <prompt>` with 180s timeout (same pattern as worker.py)
+- Evaluation saved to scores/eval-{session_id}.md with YAML frontmatter
+- Per-case scoring: Completeness, Accuracy, Clinical Reasoning, Evidence Awareness (all 1-5)
+- Overall session: Strengths, Critical Gaps, Topics to Review
+- CLI handles missing file and wrong usage with clear error messages
+- **Learnings for future iterations:**
+  - YAML frontmatter parsing via split('---', 2) is simple but fragile — works for this use case but won't handle nested YAML
+  - cases_loaded in frontmatter uses inline YAML list format [id1, id2] — parse by stripping brackets and splitting on comma
+  - load_cases('all', sample=False) returns all 105 cases — filter with dict comprehension for O(1) lookup by case ID
+  - The evaluate command shown on quiz.html session complete screen must match: `python evaluate.py scores/voice-XXX.md`
 ---

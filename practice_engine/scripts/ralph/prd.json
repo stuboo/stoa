@@ -145,7 +145,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 7,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The Claude CLI pattern from worker.py: use subprocess.run(['claude', '-p', '--model', 'sonnet', prompt], capture_output=True, text=True, timeout=180). Do NOT use --bare flag (incompatible with Claude Max plan). Do NOT use stdin piping (causes 3s timeout). Pass prompt as positional argument. The evaluation prompt should instruct Claude to say 'insufficient source material' rather than fabricating when the rubric doesn't cover a topic. Never fabricate trial names per parent CLAUDE.md rules. The session_id is extracted from the transcript filename (voice-XXXXX.md -> XXXXX)."
     }
   ]
