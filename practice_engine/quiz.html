@@ -104,6 +104,139 @@
     font-weight: 600;
     margin-top: 8px;
   }
+  /* Active session styles */
+  .session-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .session-timer {
+    color: #FFFF00;
+    font-size: 1.4rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+  }
+  .session-cases {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.85rem;
+  }
+  .transcript-panel {
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    padding: 16px;
+    height: 50vh;
+    overflow-y: auto;
+    text-align: left;
+    margin-bottom: 16px;
+  }
+  .transcript-entry {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .transcript-entry .ts {
+    color: rgba(255,255,255,0.4);
+    font-size: 0.75rem;
+  }
+  .transcript-entry.examiner .speaker {
+    color: #FFFF00;
+    font-weight: 700;
+  }
+  .transcript-entry.candidate .speaker {
+    color: #00FF00;
+    font-weight: 700;
+  }
+  .transcript-entry .text {
+    color: #FFFFFF;
+  }
+  .btn-end {
+    background: #FF4444;
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn-end:active { opacity: 0.8; }
+  .btn-end:disabled { opacity: 0.4; cursor: not-allowed; }
+  /* Session complete styles */
+  .complete-card {
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    margin: 16px 0;
+  }
+  .complete-card dt {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 12px;
+  }
+  .complete-card dt:first-child { margin-top: 0; }
+  .complete-card dd {
+    color: #FFFFFF;
+    font-size: 1rem;
+    margin-top: 2px;
+  }
+  .eval-command {
+    background: rgba(0,0,0,0.5);
+    color: #FFFF00;
+    font-family: monospace;
+    font-size: 0.85rem;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 12px 0;
+    word-break: break-all;
+    text-align: left;
+    cursor: pointer;
+    position: relative;
+  }
+  .eval-command:hover::after {
+    content: 'click to copy';
+    position: absolute;
+    top: -22px;
+    right: 0;
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.5);
+  }
+  /* Recovery banner */
+  .recovery-banner {
+    background: rgba(255,255,0,0.15);
+    border: 1px solid rgba(255,255,0,0.4);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    text-align: left;
+  }
+  .recovery-banner p {
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  .recovery-banner button {
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 8px;
+  }
+  .btn-recover {
+    background: #FFFF00;
+    color: #0000FF;
+  }
+  .btn-dismiss {
+    background: transparent;
+    color: rgba(255,255,255,0.7);
+    border: 1px solid rgba(255,255,255,0.3) !important;
+  }
 </style>
 </head>
 <body>
@@ -112,6 +245,7 @@
 <div class="screen active" id="screenCategory">
   <h1>Voice Quiz</h1>
   <div class="subtitle">Select a case category to begin</div>
+  <div id="recoveryBanner"></div>
   <div class="category-grid">
     <button class="category-btn" data-category="prolapse">Prolapse</button>
     <button class="category-btn" data-category="incontinence">Incontinence</button>
@@ -129,22 +263,79 @@
   <div id="connectError"></div>
 </div>
 
-<!-- Screen 3: Active Session (placeholder for V2-005) -->
+<!-- Screen 3: Active Session -->
 <div class="screen" id="screenSession">
-  <div class="connected-indicator">Connected</div>
-  <div class="status-text" style="margin-top:12px;">Session active</div>
-  <div class="session-info" id="sessionInfo"></div>
+  <div class="session-header">
+    <div>
+      <div class="connected-indicator">● Connected</div>
+      <div class="session-cases" id="sessionCases"></div>
+    </div>
+    <div class="session-timer" id="sessionTimer">00:00</div>
+  </div>
+  <div class="transcript-panel" id="transcriptPanel"></div>
+  <button class="btn-end" id="btnEndSession">End Session</button>
+</div>
+
+<!-- Screen 4: Session Complete -->
+<div class="screen" id="screenComplete">
+  <h1>Session Complete</h1>
+  <dl class="complete-card">
+    <dt>Category</dt>
+    <dd id="completeCategory"></dd>
+    <dt>Duration</dt>
+    <dd id="completeDuration"></dd>
+    <dt>Cases Covered</dt>
+    <dd id="completeCases"></dd>
+    <dt>Saved To</dt>
+    <dd id="completePath"></dd>
+  </dl>
+  <div class="subtitle" style="margin-bottom:8px;">Evaluate your session:</div>
+  <div class="eval-command" id="evalCommand"></div>
+  <button class="btn-back" id="btnNewSession">Start New Session</button>
 </div>
 
 <audio id="remoteAudio" autoplay></audio>
 
 <script>
 (function() {
+  // --- Constants ---
+  var LS_KEY = 'urps_quiz_transcript_backup';
+
   // --- State ---
   var pc = null;
   var dc = null;
   var localStream = null;
   var sessionData = null; // {token, case_count, category, cases_loaded}
+  var transcript = []; // [{role, text, timestamp}]
+  var sessionStartTime = null;
+  var timerInterval = null;
+  var autoSaveInterval = null;
+  var sessionId = null;
+
+  // --- Utility ---
+  function generateSessionId() {
+    if (typeof crypto !== 'undefined' && crypto.randomUUID) {
+      return crypto.randomUUID().split('-')[0];
+    }
+    return Math.random().toString(36).substring(2, 10);
+  }
+
+  function escapeHtml(str) {
+    var div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  function formatTimer(seconds) {
+    var m = Math.floor(seconds / 60);
+    var s = seconds % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function getElapsedSeconds() {
+    if (!sessionStartTime) return 0;
+    return Math.floor((Date.now() - sessionStartTime) / 1000);
+  }
 
   // --- Screen management ---
   function showScreen(id) {
@@ -174,20 +365,92 @@
     });
   }
 
-  function escapeHtml(str) {
-    var div = document.createElement('div');
-    div.textContent = str;
-    return div.innerHTML;
-  }
-
   function enableCategoryButtons(enabled) {
     document.querySelectorAll('.category-btn').forEach(function(btn) {
       btn.disabled = !enabled;
     });
   }
 
+  // --- Transcript ---
+  function addTranscriptEntry(role, text) {
+    var entry = {
+      role: role,
+      text: text,
+      timestamp: getElapsedSeconds(),
+    };
+    transcript.push(entry);
+    renderTranscriptEntry(entry);
+  }
+
+  function renderTranscriptEntry(entry) {
+    var panel = document.getElementById('transcriptPanel');
+    var div = document.createElement('div');
+    div.className = 'transcript-entry ' + entry.role;
+    var m = Math.floor(entry.timestamp / 60);
+    var s = entry.timestamp % 60;
+    var ts = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    var label = entry.role === 'examiner' ? 'Examiner' : 'Candidate';
+    div.innerHTML = '<span class="ts">' + ts + '</span> ' +
+      '<span class="speaker">' + label + ':</span> ' +
+      '<span class="text">' + escapeHtml(entry.text) + '</span>';
+    panel.appendChild(div);
+    panel.scrollTop = panel.scrollHeight;
+  }
+
+  // --- Timer ---
+  function startTimer() {
+    sessionStartTime = Date.now();
+    timerInterval = setInterval(function() {
+      document.getElementById('sessionTimer').textContent = formatTimer(getElapsedSeconds());
+    }, 1000);
+  }
+
+  function stopTimer() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+  }
+
+  // --- localStorage auto-save ---
+  function startAutoSave() {
+    autoSaveInterval = setInterval(function() {
+      saveToLocalStorage();
+    }, 30000);
+  }
+
+  function stopAutoSave() {
+    if (autoSaveInterval) {
+      clearInterval(autoSaveInterval);
+      autoSaveInterval = null;
+    }
+  }
+
+  function saveToLocalStorage() {
+    if (transcript.length === 0) return;
+    var backup = {
+      sessionId: sessionId,
+      category: sessionData ? sessionData.category : 'unknown',
+      cases_loaded: sessionData ? sessionData.cases_loaded : [],
+      transcript: transcript,
+      startTime: sessionStartTime,
+      savedAt: Date.now(),
+    };
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify(backup));
+    } catch (e) {
+      console.warn('[quiz] localStorage save failed:', e);
+    }
+  }
+
+  function clearLocalStorage() {
+    try { localStorage.removeItem(LS_KEY); } catch(e) {}
+  }
+
   // --- Cleanup ---
   function cleanup() {
+    stopTimer();
+    stopAutoSave();
     if (pc) {
       pc.close();
       pc = null;
@@ -199,12 +462,112 @@
     dc = null;
   }
 
+  // --- End session ---
+  async function endSession(status) {
+    status = status || 'complete';
+    var btn = document.getElementById('btnEndSession');
+    btn.disabled = true;
+    btn.textContent = 'Saving...';
+
+    stopTimer();
+    stopAutoSave();
+    var duration = getElapsedSeconds();
+
+    // Close WebRTC
+    if (pc) {
+      pc.close();
+      pc = null;
+    }
+    if (localStream) {
+      localStream.getTracks().forEach(function(t) { t.stop(); });
+      localStream = null;
+    }
+    dc = null;
+
+    // POST transcript to server
+    var payload = {
+      session_id: sessionId,
+      category: sessionData ? sessionData.category : 'unknown',
+      transcript: transcript,
+      duration_seconds: duration,
+      cases_loaded: sessionData ? sessionData.cases_loaded : [],
+      status: status,
+    };
+
+    var savedPath = null;
+    try {
+      var resp = await fetch('/save-transcript', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      var result = await resp.json();
+      if (result.ok) {
+        savedPath = result.path;
+        clearLocalStorage();
+      }
+    } catch (e) {
+      console.error('[quiz] Save transcript failed:', e);
+      // Keep localStorage backup if server save fails
+      saveToLocalStorage();
+    }
+
+    // Show complete screen
+    showSessionComplete(payload.category, duration, payload.cases_loaded, savedPath);
+  }
+
+  function showSessionComplete(category, duration, casesLoaded, savedPath) {
+    document.getElementById('completeCategory').textContent = category;
+    document.getElementById('completeDuration').textContent = formatTimer(duration);
+    document.getElementById('completeCases').textContent =
+      casesLoaded.length + ' cases — IDs: ' + casesLoaded.join(', ');
+
+    if (savedPath) {
+      document.getElementById('completePath').textContent = savedPath;
+      var evalCmd = 'python evaluate.py ' + savedPath;
+      var evalEl = document.getElementById('evalCommand');
+      evalEl.textContent = evalCmd;
+      evalEl.style.display = 'block';
+      evalEl.onclick = function() {
+        navigator.clipboard.writeText(evalCmd).then(function() {
+          evalEl.textContent = 'Copied!';
+          setTimeout(function() { evalEl.textContent = evalCmd; }, 1500);
+        });
+      };
+    } else {
+      document.getElementById('completePath').textContent = 'Save failed — check localStorage backup';
+      document.getElementById('evalCommand').style.display = 'none';
+    }
+
+    showScreen('screenComplete');
+  }
+
   // --- Category button click ---
   document.querySelectorAll('.category-btn').forEach(function(btn) {
     btn.addEventListener('click', function() {
       var category = btn.dataset.category;
       startSession(category);
     });
+  });
+
+  // --- End session button ---
+  document.getElementById('btnEndSession').addEventListener('click', function() {
+    endSession('complete');
+  });
+
+  // --- New session button ---
+  document.getElementById('btnNewSession').addEventListener('click', function() {
+    // Reset state
+    transcript = [];
+    sessionData = null;
+    sessionId = null;
+    sessionStartTime = null;
+    document.getElementById('transcriptPanel').innerHTML = '';
+    document.getElementById('sessionTimer').textContent = '00:00';
+    document.getElementById('btnEndSession').disabled = false;
+    document.getElementById('btnEndSession').textContent = 'End Session';
+    showScreen('screenCategory');
+    enableCategoryButtons(true);
   });
 
   async function startSession(category) {
@@ -214,6 +577,11 @@
     document.getElementById('connectStatus').textContent = 'Connecting to examiner...';
     document.getElementById('connectInfo').textContent = 'Category: ' + category;
     document.getElementById('connectError').innerHTML = '';
+
+    // Reset transcript state
+    transcript = [];
+    sessionId = generateSessionId();
+    document.getElementById('transcriptPanel').innerHTML = '';
 
     // Step 1: Fetch token
     var tokenData;
@@ -265,10 +633,15 @@
 
       dc.onopen = function() {
         console.log('[quiz] Data channel open — session ready');
+
+        // Set up session screen
+        document.getElementById('sessionCases').textContent =
+          tokenData.category + ' — ' + tokenData.case_count + ' cases';
         showScreen('screenSession');
-        document.getElementById('sessionInfo').textContent =
-          'Category: ' + category + ' | Cases: ' + tokenData.case_count +
-          ' | IDs: ' + tokenData.cases_loaded.join(', ');
+
+        // Start timer and auto-save
+        startTimer();
+        startAutoSave();
 
         // Kick off the examiner greeting
         dc.send(JSON.stringify({
@@ -282,6 +655,12 @@
       dc.onmessage = function(event) {
         try {
           var msg = JSON.parse(event.data);
+          // Route transcript events
+          if (msg.type === 'conversation.item.input_audio_transcription.completed') {
+            addTranscriptEntry('candidate', msg.transcript || '');
+          } else if (msg.type === 'response.audio_transcript.done') {
+            addTranscriptEntry('examiner', msg.transcript || '');
+          }
           console.log('[quiz] Event:', msg.type);
         } catch (e) {
           // ignore non-JSON
@@ -327,13 +706,77 @@
     }
   }
 
-  // Expose for V2-005/V2-006 to access
+  // --- Recovery: check for unsaved transcript on page load ---
+  (function checkRecovery() {
+    try {
+      var raw = localStorage.getItem(LS_KEY);
+      if (!raw) return;
+      var backup = JSON.parse(raw);
+      if (!backup.transcript || backup.transcript.length === 0) {
+        clearLocalStorage();
+        return;
+      }
+      var banner = document.getElementById('recoveryBanner');
+      var age = Math.floor((Date.now() - backup.savedAt) / 60000);
+      banner.innerHTML =
+        '<div class="recovery-banner">' +
+        '<p>Unsaved transcript found (' + backup.transcript.length + ' entries, ' +
+        backup.category + ', ' + age + ' min ago)</p>' +
+        '<button class="btn-recover" id="btnRecover">Save to Server</button>' +
+        '<button class="btn-dismiss" id="btnDismiss">Dismiss</button>' +
+        '</div>';
+      document.getElementById('btnRecover').addEventListener('click', async function() {
+        var duration = 0;
+        if (backup.startTime && backup.savedAt) {
+          duration = Math.floor((backup.savedAt - backup.startTime) / 1000);
+        }
+        var payload = {
+          session_id: backup.sessionId || generateSessionId(),
+          category: backup.category,
+          transcript: backup.transcript,
+          duration_seconds: duration,
+          cases_loaded: backup.cases_loaded || [],
+          status: 'incomplete',
+        };
+        try {
+          var resp = await fetch('/save-transcript', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          var result = await resp.json();
+          if (result.ok) {
+            clearLocalStorage();
+            banner.innerHTML =
+              '<div class="recovery-banner"><p>Saved to ' + escapeHtml(result.path) + '</p></div>';
+            setTimeout(function() { banner.innerHTML = ''; }, 4000);
+          }
+        } catch (e) {
+          banner.innerHTML =
+            '<div class="recovery-banner"><p>Save failed: ' + escapeHtml(e.message) + '</p></div>';
+        }
+      });
+      document.getElementById('btnDismiss').addEventListener('click', function() {
+        clearLocalStorage();
+        banner.innerHTML = '';
+      });
+    } catch (e) {
+      // corrupt localStorage, clear it
+      clearLocalStorage();
+    }
+  })();
+
+  // Expose for V2-006 to access
   window.quizState = {
     getPC: function() { return pc; },
     getDC: function() { return dc; },
     getSessionData: function() { return sessionData; },
     getLocalStream: function() { return localStream; },
+    getTranscript: function() { return transcript; },
+    getSessionId: function() { return sessionId; },
     cleanup: cleanup,
+    endSession: endSession,
+    saveToLocalStorage: saveToLocalStorage,
     showScreen: showScreen,
     enableCategoryButtons: enableCategoryButtons,
   };
