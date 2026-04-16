@@ -6,6 +6,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 from urllib.parse import parse_qs, urlparse
 
@@ -76,8 +77,66 @@ def mint_ephemeral_token(category):
     }
 
 
+SCORES_DIR = os.path.join(BASE_DIR, "scores")
+
+
+def save_transcript(data):
+    """Save a voice session transcript as Obsidian-compatible markdown."""
+    session_id = data["session_id"]
+    category = data["category"]
+    transcript = data["transcript"]
+    duration_seconds = data.get("duration_seconds", 0)
+    cases_loaded = data.get("cases_loaded", [])
+    status = data.get("status", "complete")
+
+    os.makedirs(SCORES_DIR, exist_ok=True)
+
+    date_str = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    lines = [
+        "---",
+        f"session_id: {session_id}",
+        f"category: {category}",
+        f"date: {date_str}",
+        f"duration_seconds: {duration_seconds}",
+        f"cases_loaded: [{', '.join(str(c) for c in cases_loaded)}]",
+        f"status: {status}",
+        "---",
+        "",
+        f"# Voice Quiz Session — {category}",
+        "",
+    ]
+
+    for entry in transcript:
+        role = entry.get("role", "unknown")
+        text = entry.get("text", "")
+        ts = entry.get("timestamp", 0)
+        # Format timestamp as HH:MM:SS relative to session start
+        total_secs = int(ts)
+        h = total_secs // 3600
+        m = (total_secs % 3600) // 60
+        s = total_secs % 60
+        ts_str = f"{h:02d}:{m:02d}:{s:02d}"
+
+        if role == "examiner":
+            lines.append(f"**[{ts_str}] Examiner:** {text}")
+        elif role == "candidate":
+            lines.append(f"**[{ts_str}] Candidate:** {text}")
+        else:
+            lines.append(f"**[{ts_str}] {role}:** {text}")
+        lines.append("")
+
+    filename = f"voice-{session_id}.md"
+    filepath = os.path.join(SCORES_DIR, filename)
+
+    with open(filepath, "w") as f:
+        f.write("\n".join(lines))
+
+    return {"ok": True, "path": f"scores/{filename}"}
+
+
 class QuizHandler(SimpleHTTPRequestHandler):
-    """HTTP handler: serves static files and the /token endpoint."""
+    """HTTP handler: serves static files, /token, and /save-transcript endpoints."""
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=BASE_DIR, **kwargs)
@@ -89,6 +148,14 @@ class QuizHandler(SimpleHTTPRequestHandler):
             self._handle_token(parsed)
         else:
             super().do_GET()
+
+    def do_POST(self):
+        parsed = urlparse(self.path)
+
+        if parsed.path == "/save-transcript":
+            self._handle_save_transcript()
+        else:
+            self._json_error(404, "Not found")
 
     def _handle_token(self, parsed):
         if not OPENAI_API_KEY:
@@ -110,6 +177,31 @@ class QuizHandler(SimpleHTTPRequestHandler):
             self._json_error(502, f"OpenAI API error {e.code}: {err_body}")
         except urllib.error.URLError as e:
             self._json_error(502, f"OpenAI connection error: {e.reason}")
+        except Exception as e:
+            self._json_error(500, f"Server error: {e}")
+
+    def _handle_save_transcript(self):
+        try:
+            length = int(self.headers.get("Content-Length", 0))
+            body = self.rfile.read(length)
+            data = json.loads(body)
+        except (json.JSONDecodeError, ValueError) as e:
+            self._json_error(400, f"Invalid JSON: {e}")
+            return
+
+        required = ("session_id", "category", "transcript")
+        missing = [k for k in required if k not in data]
+        if missing:
+            self._json_error(400, f"Missing required fields: {', '.join(missing)}")
+            return
+
+        if not isinstance(data["transcript"], list):
+            self._json_error(400, "transcript must be an array")
+            return
+
+        try:
+            result = save_transcript(data)
+            self._json_response(200, result)
         except Exception as e:
             self._json_error(500, f"Server error: {e}")
 
