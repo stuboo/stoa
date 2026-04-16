@@ -48,6 +48,7 @@ Started: 2026-04-11
 - V2: cases_loaded array passed from server to browser to transcript metadata — evaluate.py matches against this, not regex
 - V2: window.quizState exposes endSession(), saveToLocalStorage(), getTranscript(), getSessionId() for V2-006 error handling
 - V2: case_loader.py uses FIELD_MAP dict to map CSV column names (with spaces/special chars) to clean Python keys
+- V2: connectionErrorFired flag prevents multiple error handlers (ICE + dc close + dc error) from racing — reset it in startSession()
 - V2: practice_engine/ is gitignored in parent .gitignore — must use `git add -f` to commit files
 - V2: Always commit from the parent repo dir and stage only specific files to avoid picking up unrelated staged changes
 - V2: server.py POST endpoints read Content-Length header then rfile.read(length) — no automatic body parsing in stdlib http.server
@@ -290,4 +291,21 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - Recovery banner renders into #recoveryBanner div on the category screen — must exist before the IIFE runs
   - endSession() is reusable from V2-006 error handlers — accepts 'complete' or 'incomplete' status
   - navigator.clipboard.writeText() requires user gesture context — attach to onclick not programmatically
+---
+
+## 2026-04-16 - V2-006
+- Implemented: WebRTC error handling and graceful degradation in quiz.html
+- Files changed: practice_engine/quiz.html (modified)
+- Added pc.oniceconnectionstatechange handler: 'disconnected' and 'failed' trigger handleConnectionError()
+- Added dc.onclose handler alongside enhanced dc.onerror — both trigger partial transcript save
+- handleConnectionError() deduplicates via connectionErrorFired flag, saves to localStorage immediately, then calls endSession('incomplete') if transcript exists
+- showConnectError() now accepts optional retryFn — SDP exchange failure shows Retry + Return to Categories buttons
+- endSession() made safe for calls from error state (null-checks btnEndSession element)
+- Token fetch and mic denial errors already handled from V2-004 — no changes needed
+- All error paths save transcript data (localStorage or server) before showing error UI
+- **Learnings for future iterations:**
+  - ICE 'disconnected' is often transient but 'failed' is terminal — both save transcript as precaution (no reconnect logic)
+  - connectionErrorFired flag is essential: ICE state change + dc close + dc error can all fire in rapid succession
+  - showConnectError() retryFn pattern: pass a closure that re-calls startSession(category) — retry resets all state cleanly
+  - endSession() can be called from any screen (session, connecting) — guard DOM access with null checks
 ---

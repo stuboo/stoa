@@ -123,7 +123,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 6,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The key principle: never lose transcript data. Any error path should attempt to save what we have. The save-transcript POST should include a 'status' field ('complete' or 'incomplete') that gets written to the frontmatter. The ICE connection state 'disconnected' is often transient (network blip) — but 'failed' is terminal. Both should save the transcript as a precaution. Don't add reconnection logic — if the connection drops, save and restart is simpler and more reliable."
     },
     {
