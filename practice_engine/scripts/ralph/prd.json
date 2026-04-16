@@ -83,7 +83,7 @@
         "NO files are created outside practice_engine/"
       ],
       "priority": 4,
-      "passes": false,
+      "passes": true,
       "notes": "CONTAINMENT: All files MUST be inside practice_engine/. The WebRTC flow is verified from the openai/openai-realtime-console source code. Key details: data channel name must be 'oai-events'. SDP offer body is raw text (offer.sdp), not JSON. The response is raw SDP text, not JSON. Set it as {type: 'answer', sdp: responseText}. The ephemeral token goes in the Authorization: Bearer header on the SDP POST, NOT on the data channel. After connection, the data channel's 'open' event fires — that's when the session is ready. You can optionally send a response.create event on the data channel to kick off the examiner's greeting."
     },
     {

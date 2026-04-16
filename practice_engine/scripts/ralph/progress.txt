@@ -252,3 +252,21 @@ Design doc: /Users/jrs/.claude/plans/valiant-orbiting-wind.md
   - save_transcript is a standalone function outside the handler class for testability
   - The status field in save-transcript is forward-compatible with V2-006 (error handling story)
 ---
+
+## 2026-04-16 - V2-004
+- Implemented: WebRTC voice quiz UI — category selection and connection
+- Files changed: practice_engine/quiz.html (created)
+- Category selection screen with 4 buttons: Prolapse, Incontinence, NULTD, All
+- Matches existing design: blue #0000FF background, yellow #FFFF00 accents, white text, system font
+- Full WebRTC flow: fetch /token → getUserMedia → RTCPeerConnection → data channel 'oai-events' → SDP offer → POST to OpenAI → setRemoteDescription
+- Audio plays through <audio autoplay> element via pc.ontrack
+- Mic denial shows clear error message
+- 'Connecting to examiner...' intermediate state with spinner
+- Sends response.create on data channel open to kick off examiner greeting
+- window.quizState exposes pc/dc/sessionData/cleanup for V2-005/V2-006 to use
+- **Learnings for future iterations:**
+  - WebRTC SDP exchange: POST raw SDP text (not JSON) to /v1/realtime/calls?model=gpt-realtime, response is raw SDP text
+  - Data channel 'oai-events' onopen fires when session is ready — good place to trigger examiner greeting via response.create
+  - Expose shared state via window.quizState object so V2-005/V2-006 can access pc, dc, sessionData without restructuring
+  - Error handling at each async step (token fetch, getUserMedia, SDP exchange) prevents silent failures
+---
